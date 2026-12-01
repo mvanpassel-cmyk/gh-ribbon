@@ -274,7 +274,7 @@ footer {
 .week-strip .wk-all { color:var(--muted); text-decoration:none; flex-shrink:0; }
 .week-strip .wk-all:hover { color:var(--accent); }
 
-/* ── Vandaag: de selectie van de dagelijkse redactietaak (data/brief.json) ── */
+/* ── Vandaag: data/brief.json, bij elke oogst gekozen (kies_brief in fetch_feeds.py) ── */
 .today { border:1px solid var(--border); border-left:2px solid var(--accent); background:var(--surface); padding:14px 18px 10px; margin-bottom:22px; }
 .today[hidden] { display:none; }
 .today-hd { display:flex; justify-content:space-between; align-items:baseline; gap:10px; margin-bottom:8px; }
@@ -892,7 +892,7 @@ async function loadWeek() {
   } catch (e) { /* geen agenda: dan geen strook */ }
 }
 
-// ── Vandaag: data/brief.json, geschreven door de dagelijkse redactietaak ────
+// ── Vandaag: data/brief.json, bij elke oogst geschreven door fetch_feeds.py ───
 // Alleen tonen als hij vers is (minder dan 30 uur oud); anders blijft het blok weg.
 async function loadBrief() {
   const el = document.getElementById('today');

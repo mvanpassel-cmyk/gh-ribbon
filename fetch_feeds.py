@@ -1565,6 +1565,84 @@ def herbeoordeel(items: list) -> tuple[list, dict]:
     return schoon, weg
 
 
+# ---------------------------------------------------------------------------
+# Vandaag: data/brief.json. Vijf verhalen van de laatste 30 uur, gekozen zonder
+# AI: hoeveel outlets een verhaal brengen weegt zwaar (dat is de beste maat voor
+# internationale impact die we gratis hebben), daarna de relevantiescore.
+# Hoogstens twee per onderwerp en één per uitgever, zodat het geen WHO-lijstje
+# wordt. Wordt bij elke oogst opnieuw geschreven, dus is altijd vers.
+# ---------------------------------------------------------------------------
+BRIEF_OUT      = pathlib.Path("data/brief.json")
+BRIEF_UREN     = 30
+BRIEF_AANTAL   = 5
+BRIEF_PER_CAT  = 2
+CAT_LABEL = {"who": "WHO", "promed": "Outbreaks", "emerg": "Emergency", "global": "Global Health",
+             "amr": "AMR", "ntd": "NTDs", "pandemic": "Pandemic accord", "srhr": "SRHR",
+             "eu": "EU & NL", "journal": "Journals", "policy": "Policy", "news": "News"}
+
+
+def kies_brief(items: list, nu: datetime | None = None) -> list:
+    nu = nu or datetime.now(timezone.utc)
+    def leeftijd_uren(i):
+        try:
+            return (nu - datetime.fromisoformat(i.get("date") or "")).total_seconds() / 3600
+        except Exception:
+            return 1e9
+    kandidaten = []
+    for i in items:
+        if i.get("lead") or not i.get("title") or not re.match(r"^https?://", i.get("url") or ""):
+            continue
+        if not (0 <= leeftijd_uren(i) <= BRIEF_UREN):
+            continue
+        extra = len(i.get("also") or [])
+        if i.get("cat") == "journal" and extra < 2:
+            continue                          # losse artikelen zijn geen nieuws van de dag
+        gewicht = (i.get("score") or 0) + 2.5 * min(extra, 6)
+        kandidaten.append((gewicht, extra, i))
+    kandidaten.sort(key=lambda t: (t[0], t[1], t[2].get("date") or ""), reverse=True)
+
+    gekozen, per_cat, uitgevers = [], Counter(), set()
+    for gewicht, extra, i in kandidaten:
+        uitgever = (i.get("domain") or host_van(i.get("url") or "") or i.get("src") or "").lower()
+        if per_cat[i.get("cat")] >= BRIEF_PER_CAT or (uitgever and uitgever in uitgevers):
+            continue
+        label = CAT_LABEL.get(i.get("cat"), "")
+        if extra:
+            namen = []
+            for a in i.get("also") or []:
+                s = a.get("src") or ""
+                if s and s != i.get("src") and s not in namen:
+                    namen.append(s)
+            waarom = f"Covered by {extra + 1} outlets" + (": " + ", ".join(namen[:3]) if namen else "")
+            if len(namen) > 3:
+                waarom += f" and {len(namen) - 3} more"
+        else:
+            waarom = f"Top {label} story" if label else "Top story"
+            waarom += " of the last day"
+        gekozen.append({"title": i["title"], "url": i["url"], "src": i.get("src") or "",
+                        "cat": i.get("cat") or "", "why": waarom, "outlets": extra + 1})
+        per_cat[i.get("cat")] += 1
+        if uitgever:
+            uitgevers.add(uitgever)
+        if len(gekozen) == BRIEF_AANTAL:
+            break
+    return gekozen
+
+
+def schrijf_brief(items: list) -> None:
+    try:
+        keuze = kies_brief(items)
+        BRIEF_OUT.write_text(json.dumps({
+            "generated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+            "method": f"automatic: most widely covered and highest-scored stories of the last {BRIEF_UREN} hours, "
+                      f"at most {BRIEF_PER_CAT} per topic and one per publisher",
+            "items": keuze,
+        }, ensure_ascii=False, indent=1))
+        print(f"  vandaag: {len(keuze)} verhalen in {BRIEF_OUT}")
+    except Exception as e:                    # de brief mag de oogst nooit breken
+        print(f"  vandaag: overgeslagen ({type(e).__name__}: {e})", file=sys.stderr)
+
+
 def main() -> int:
     fresh, status = [], {}
     for feed in FEEDS:
@@ -1668,6 +1746,7 @@ def main() -> int:
         "status":    status,
         "items":     merged,
     }, ensure_ascii=False, indent=1))
+    schrijf_brief(merged)
 
     toegevoegd = append_archive(fresh)
 

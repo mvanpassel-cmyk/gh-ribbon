@@ -1,4 +1,4 @@
-// GH Ribbon — hourly harvest trigger.
+// GH Ribbon — hourly harvest trigger (superseded by the toolbox clock, see README.md).
 // GitHub's own cron for this repo fires only every 4–8 hours in practice, so this
 // Cloudflare Worker starts the "Harvest feeds" workflow every hour instead.
 // Setup: see cloudflare/README.md. Needs one secret, GITHUB_TOKEN.
