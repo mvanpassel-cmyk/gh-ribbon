@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T14:32:19+00:00",
+ "generated": "2026-12-05T22:27:35+00:00",
  "feeds_ok": 62,
  "feeds_tot": 62,
  "status": {
@@ -26,11 +26,10 @@
   },
   "UN News Health": {
    "ok": true,
-   "msg": "12 items (via kandidaat 2)",
+   "msg": "12 items",
    "cat": "who",
-   "via": 2,
-   "fallback": true,
-   "errors": "[1] ValueError: 0 entries"
+   "via": 1,
+   "fallback": false
   },
   "PAHO": {
    "ok": true,
@@ -90,7 +89,7 @@
   },
   "ReliefWeb Health": {
    "ok": true,
-   "msg": "8 items (via kandidaat 2)",
+   "msg": "7 items (via kandidaat 2)",
    "cat": "emerg",
    "via": 2,
    "fallback": true,
@@ -162,10 +161,11 @@
   },
   "UNAIDS": {
    "ok": true,
-   "msg": "10 items",
+   "msg": "7 items (via kandidaat 2)",
    "cat": "global",
-   "via": 1,
-   "fallback": false
+   "via": 2,
+   "fallback": true,
+   "errors": "[1] HTTPError: HTTP Error 403: Forbidden"
   },
   "Lancet Countdown": {
    "ok": true,
@@ -237,10 +237,11 @@
   },
   "RIVM": {
    "ok": true,
-   "msg": "12 items",
+   "msg": "8 items (via kandidaat 2)",
    "cat": "eu",
-   "via": 1,
-   "fallback": false
+   "via": 2,
+   "fallback": true,
+   "errors": "[1] URLError: <urlopen error [Errno 101] Network is unreachable>"
   },
   "CIDRAP Stewardship": {
    "ok": true,
@@ -450,13 +451,174 @@
   },
   "Grand Challenges": {
    "ok": true,
-   "msg": "8 items",
+   "msg": "9 items",
    "cat": "news",
    "via": 1,
    "fallback": true
   }
  },
  "items": [
+  {
+   "title": "Global Health Security Agenda (GHSA) Program (2026) | Granted AI",
+   "url": "https://grantedai.com/grants/global-health-security-agenda-ghsa-program-department-of-state-f981c8ee",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2026-12-05T21:21:38+00:00",
+   "summary": "Global Health Security Agenda (GHSA) Program: Varies from Department of State. For universities & research institutions.",
+   "domain": "grantedai.com",
+   "inhoud": 10,
+   "score": 10
+  },
+  {
+   "title": "Tunisia leishmaniasis: 1 new crisis cell as cases rise",
+   "url": "https://africa.dailynewsegypt.com/tunisia-leishmaniasis/",
+   "src": "DNE Africa",
+   "feed": "NTD news",
+   "cat": "ntd",
+   "date": "2026-12-05T21:07:16+00:00",
+   "summary": "Tunisia leishmaniasis: 1 new crisis cell as cases rise DNE Africa",
+   "domain": "africa.dailynewsegypt.com",
+   "inhoud": 0,
+   "score": 2,
+   "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9OM3FvSDR0ZlNOOGFfTkxWSlZSY3Q5UlB6YmlwZUFtRFFmWU5OVmZJLU5FTnkyRGgwU050ZU4yR1E5ek9OLTRpbTBMLTdVRWNPb2pqdllEWGt4Y054UVV1NVB6bE81Sms?oc=5"
+  },
+  {
+   "title": "Indiana reports state's first measles-related death amid ongoing outbreak - The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/05/indiana-first-measles-death-outbreak",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-05T19:27:19+00:00",
+   "summary": "State health department says resident died from 'congenital measles ... World · Climate crisis · Middle East · Ukraine · US immigration · Soccer ...",
+   "domain": "theguardian.com",
+   "inhoud": 14,
+   "score": 19
+  },
+  {
+   "title": "AMR: Drug-Resistant Infections Kill 1.14m People Globally, Nigeria, Africa Face Rising Threat",
+   "url": "https://leadership.ng/amr-drug-resistant-infections-kill-1-14m-people-globally-nigeria-africa-face-rising-threat/",
+   "src": "LEADERSHIP Newspapers",
+   "feed": "AMR policy & research",
+   "cat": "amr",
+   "date": "2026-12-05T19:20:58+00:00",
+   "summary": "AMR: Drug-Resistant Infections Kill 1.14m People Globally, Nigeria, Africa Face Rising Threat LEADERSHIP Newspapers",
+   "domain": "leadership.ng",
+   "inhoud": 10,
+   "score": 12,
+   "gnews": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUFM1cDhUMldtVkVoZEJTeFBxeW02TzY5MjdPNTR6aWFwckdxZWNydWZNYmQ0ZWdORHNqbDFvbTR0Q1BfRi16cnhhdnNfU19aV2pKMG1CMVFQUXpmeVQ5MUg5ajJvbHNNTzR2OVZIcEpsUmJtOVR2Z3pJUXBZRzZVOFZRNnpNTHVkdFhyaDBBMlVObFpBdC1xbTFCVk5fMGhhTDF0V1JsOGtQQkVadm1aN0d5aw?oc=5"
+  },
+  {
+   "title": "Donor Funding Cuts Expose Nigeria’s Family Planning Financing Gaps",
+   "url": "https://leadership.ng/donor-funding-cuts-expose-nigerias-family-planning-financing-gaps/",
+   "src": "LEADERSHIP Newspapers",
+   "feed": "SRHR news",
+   "cat": "srhr",
+   "date": "2026-12-05T17:58:43+00:00",
+   "summary": "Donor Funding Cuts Expose Nigeria’s Family Planning Financing Gaps LEADERSHIP Newspapers",
+   "domain": "leadership.ng",
+   "inhoud": 0,
+   "score": 2,
+   "gnews": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNa1AzRElGNnhpMm13MGlKX2pnWHlEVGNjVzF6N0dyQUNSTG9MeUdZYm1qM01TQ3B4WjhwM0hpbkhIWEhGOGlBaUFKWC1aRlZtc1hCUWdOQ19fd1ZoZ0xMZE1QUlRaZnlXWjA1aXljcDBVZERRWXFIZVVmZTdHU0tyM0xjOHlHS2RHMHgwWm04ZXR2Zw?oc=5",
+   "lead": "https://www.the-independent.com/news/world/americas/us-politics/trump-family-planning-sexual-health-aid-contreceptives-b3096330.html"
+  },
+  {
+   "title": "Second child dies of congenital measles in the U.S. - NBC News",
+   "url": "https://www.nbcnews.com/news/us-news/second-child-dies-measles-new-york-us-death-toll-16-rcna612843",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-05T17:53:28+00:00",
+   "summary": "New York health officials on Friday also ... An independent commission of the Pan American Health Organization, the World Health Organization's ...",
+   "domain": "nbcnews.com",
+   "inhoud": 4,
+   "score": 4
+  },
+  {
+   "title": "Joint Statement from the International Contact Group for the Great Lakes Region",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/joint-statement-from-the-international-contact-group-for-the-great-lakes-region/",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2026-12-05T17:48:29+00:00",
+   "summary": "The Ebola epidemic constitutes a public health emergency of international concern. The current forced displacement and the disruption of health ...",
+   "domain": "state.gov",
+   "inhoud": 9,
+   "score": 12
+  },
+  {
+   "title": "Conflicts accelerate the rise of multidrug-resistant pathogens - Medical Xpress",
+   "url": "https://medicalxpress.com/news/2026-12-conflicts-multidrug-resistant-pathogens.html",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2026-12-05T17:33:52+00:00",
+   "summary": "Such pathogens are a global health challenge because they cause infections that are difficult to treat. Armed conflict amplifies both the ...",
+   "domain": "medicalxpress.com",
+   "inhoud": 4,
+   "score": 4
+  },
+  {
+   "title": "Flu surge prompts hospitals to reinstate mask requirements - NewsNation",
+   "url": "https://www.newsnationnow.com/health/flu-surge-hospitals-mask-requirements/",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-05T16:56:52+00:00",
+   "summary": "2.1, also known as “Perijove.” The World Health Organization currently assesses the global health risk posed by the variant as low. Philadelphia ...",
+   "domain": "newsnationnow.com",
+   "inhoud": 4,
+   "score": 4
+  },
+  {
+   "title": "Longitudinal analysis of reporting structure and thematic patterns in WHO World Health ...",
+   "url": "https://www.nature.com/articles/s41598-026-82187-1",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-05T16:50:11+00:00",
+   "summary": "The World Health Organization's World Health Statistics (WHS) reports are widely used for global health monitoring, but their text has rarely been ...",
+   "domain": "nature.com",
+   "inhoud": 4,
+   "score": 9
+  },
+  {
+   "title": "Nigerian States Seek Local Funding to Sustain Family Planning",
+   "url": "https://von.gov.ng/nigerian-states-seek-local-funding-to-sustain-family-planning/",
+   "src": "Voice of Nigeria",
+   "feed": "SRHR news",
+   "cat": "srhr",
+   "date": "2026-12-05T16:28:50+00:00",
+   "summary": "Nigerian States Seek Local Funding to Sustain Family Planning Voice of Nigeria",
+   "domain": "von.gov.ng",
+   "inhoud": 0,
+   "score": 2,
+   "gnews": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbUszaEg0VS1UNE9FT1YtWUliUkFSMExJY292RFVpSlFISGdfbHFXLWk3U3JGRUNaSGQ1U1c2Y2kxdjlqWmI3ckRpOGZQN3dGYldJMUp3bmR5TlZ4bVZtY3ZBaVNEQVlrWkszNjVaUzZZT1NEMWJidVpLYTAxMC1mZ2VHc0ZMbE4z?oc=5"
+  },
+  {
+   "title": "New guidelines will result in more Americans being diagnosed with iron deficiency",
+   "url": "https://www.the-independent.com/news/americans-new-york-texas-california-world-health-organization-b3097298.html",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-05T16:11:47+00:00",
+   "summary": "Many organizations have defined iron deficiency as less than 15 nanograms of ferritin per milliliter of blood. That's a standard the World Health ...",
+   "domain": "the-independent.com",
+   "inhoud": 4,
+   "score": 4
+  },
+  {
+   "title": "How a Wooden Bench and 14 Grandmothers Helped Transform Mental Health Care",
+   "url": "https://healthpolicy-watch.news/how-a-wooden-bench-and-14-grandmothers-helped-transform-mental-health-care/",
+   "src": "Health Policy Watch",
+   "feed": "Health Policy Watch",
+   "cat": "policy",
+   "date": "2026-12-05T14:53:34+00:00",
+   "summary": "In 2005, Zimbabwe had just six registered psychiatrists serving a population of 12 million. For Dr.Dixon Chibanda, one of those psychiatrists, the shortcomings of the country’s mental health system became painfully personal when a young patient died by suicide because her family could not afford the",
+   "domain": "healthpolicy-watch.news",
+   "inhoud": 4,
+   "score": 8
+  },
   {
    "title": "Family Planning: State Explore Alternative Funding As International Support Declines",
    "url": "https://nannews.ng/family-planning-state-explore-alternative-funding-as-international-support-declines/",
@@ -654,6 +816,18 @@
    "domain": "mercercluster.com",
    "inhoud": 8,
    "score": 8
+  },
+  {
+   "title": "Partners strengthen collaboration for more resilient health product markets",
+   "url": "https://www.who.int/news/item/04-12-2026-partners-strengthen-collaboration-for-more-resilient-health-product-markets",
+   "src": "WHO News",
+   "feed": "WHO News",
+   "cat": "who",
+   "date": "2026-12-04T23:00:00+00:00",
+   "summary": "",
+   "domain": "who.int",
+   "inhoud": 0,
+   "score": 4
   },
   {
    "title": "Health. Building the evidence on AI for primary healthcare. | Exemplars in Global Health - LinkedIn",
@@ -1073,6 +1247,20 @@
    "score": 16
   },
   {
+   "title": "Project Assistant (G3) - 2 Positions",
+   "url": "https://reliefweb.int/job/4241434/project-assistant-g3-2-positions",
+   "src": "ReliefWeb",
+   "feed": "ReliefWeb Health",
+   "cat": "emerg",
+   "date": "2026-12-04T15:43:00+00:00",
+   "summary": "Project Assistant (G3) - 2 Positions ReliefWeb",
+   "domain": "reliefweb.int",
+   "fallback": true,
+   "inhoud": -20,
+   "score": -16,
+   "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4YjhOeUdfcmZmMlEwS1c2VDUyeHBrT3lmb3JPZnRnTTJWOU5IRGY2Ml9reE9YMHFpNC1FbnI1Y1ZtbHNKMmwzRzhIUnVPY19OOXlIVms5ZW5ZZkppWllXYVBRYXZpYk1JelZMVUhiVTBBc1hQ?oc=5"
+  },
+  {
    "title": "Senate Health Committee Chair Calls for Boosted Funding and Stronger Accountability in Family Planning",
    "url": "https://naltf.gov.ng/senate-health-committee-chair-calls-for-boosted-funding-and-stronger-accountability-in-family-planning/",
    "src": "NALTF",
@@ -1084,7 +1272,7 @@
    "inhoud": 0,
    "score": 2,
    "gnews": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTUs4Yl9kM0tLLTNWb2hVLUoxRTFfSmpoa0d4RXVlSmFnbTdINjlFd3NIUmphTGVKaWtPR3Job3pNU0RDTEZkckQ3QXRwVmd0cGNyUUxkbVYxLWNNOW9YZVhRRllqbGF2SVBnN24yRHlNUGx6aDRNd21RMUktd1RyZzZwTXhFM25RbU1rVEFXM3VXQ1lVQk5hQWpaVzl4NC1yRnZ0NGJ3a1BORXFCNFY2M3RNZnQzOGh0OVA3TUJDcnFvdw?oc=5",
-   "lead": "https://www.premiumtimesng.com/health/health-news/929015-unfpa-warns-nigerias-family-planning-progress-remains-slow-calls-for-increased-funding.html"
+   "lead": "https://www.the-independent.com/news/world/americas/us-politics/trump-family-planning-sexual-health-aid-contreceptives-b3096330.html"
   },
   {
    "title": "Gaza: Suspected meningitis cases quadruple",
@@ -2196,7 +2384,7 @@
    "inhoud": 0,
    "score": 2,
    "gnews": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUWd5SVRndW9scC1OUlVHUWNqRGpkMS0wZXA3bEU4ZGxlTDZiODlpTk5wa3VJUk8yUC1vWV9aYVNtOFpPd09oSFdRdzFLblA4dmN3SGJoMnltZHNXY1NfUzZLWUV3bDJFaE5RSXFOVVhhUG14bG91UVYyMkVpSTdscWFoSVpkcVBIMUYxV1FrUkZUVk9Gd2F0Zlg4eVJJa0ZO?oc=5",
-   "lead": "https://www.premiumtimesng.com/health/health-news/929015-unfpa-warns-nigerias-family-planning-progress-remains-slow-calls-for-increased-funding.html"
+   "lead": "https://www.the-independent.com/news/world/americas/us-politics/trump-family-planning-sexual-health-aid-contreceptives-b3096330.html"
   },
   {
    "title": "The death rattle of the GMC: 33 years and counting",
@@ -2296,20 +2484,60 @@
    "summary": "The Netherlands is now the largest donor government to family planning – including sexual and reproductive health – with funding having dropped 43 ...",
    "domain": "the-independent.com",
    "inhoud": 21,
-   "score": 22,
+   "score": 23,
    "also": [
+    {
+     "src": "Premium Times Nigeria",
+     "title": "Expert says proposed health financing law could double Nigeria’s family planning funding",
+     "url": "https://www.premiumtimesng.com/news/top-news/929520-expert-says-proposed-health-financing-law-could-double-nigerias-family-planning-funding.html"
+    },
+    {
+     "src": "Tech Times",
+     "title": "Nigeria Family Planning Funding: Bill Would Double Health Fund; No Contraceptive Earmark Reported",
+     "url": "https://www.techtimes.com/articles/332055/20261202/nigeria-family-planning-funding-bill-would-double-health-fund-no-contraceptive-earmark-reported.htm"
+    },
+    {
+     "src": "The Guardian Nigeria News",
+     "title": "Nigeria's family planning crisis deepens as $24.7m funding gap threatens contraceptive supply",
+     "url": "https://guardian.ng/news/nigerias-family-planning-crisis-deepens-as-24-7m-funding-gap-threatens-contraceptive-supply/"
+    },
     {
      "src": "KFF",
      "title": "Donor Government Funding for Global Family Planning Fell 43% in 2025, Mostly Due to Declines in U.S. Funding",
      "url": "https://www.kff.org/global-health-policy/donor-government-funding-for-global-family-planning-fell-43-in-2025-mostly-due-to-declines-in-u-s-funding/"
     },
     {
+     "src": "NALTF",
+     "title": "Senate Health Committee Chair Calls for Boosted Funding and Stronger Accountability in Family Planning",
+     "url": "https://naltf.gov.ng/senate-health-committee-chair-calls-for-boosted-funding-and-stronger-accountability-in-family-planning/"
+    },
+    {
+     "src": "Peoples Gazette Nigeria",
+     "title": "Nigeria urged to secure sustainable funding to meet family planning targets",
+     "url": "https://gazettengr.com/nigeria-urged-to-secure-sustainable-funding-to-meet-family-planning-targets/"
+    },
+    {
+     "src": "THISDAYLIVE",
+     "title": "FG, Partners Seek Sustainable Funding to Attain 2030 Family Planning Target",
+     "url": "https://www.thisdaylive.com/2026/12/03/fg-partners-seek-sustainable-funding-to-attain-2030-family-planning-target/"
+    },
+    {
      "src": "UA.NEWS",
      "title": "Global funding for family planning falls by record 43% — The Independent",
      "url": "https://ua.news/en/dovkolo-svitu/svitove-finansuvannia-planuvannia-simyi-vpalo-na-rekordni-43-the-independent"
+    },
+    {
+     "src": "LEADERSHIP Newspapers",
+     "title": "Donor Funding Cuts Expose Nigeria’s Family Planning Financing Gaps",
+     "url": "https://leadership.ng/donor-funding-cuts-expose-nigerias-family-planning-financing-gaps/"
+    },
+    {
+     "src": "Voice of Nigeria",
+     "title": "Nigerian Government Pledges Sustainable Family Planning Funding",
+     "url": "https://von.gov.ng/nigerian-government-pledges-sustainable-family-planning-funding/"
     }
    ],
-   "outlets": 3
+   "outlets": 11
   },
   {
    "title": "Arboviral diseases (chikungunya, dengue, Zika) - Global",
@@ -2861,7 +3089,7 @@
    "inhoud": 0,
    "score": 2,
    "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNU1ZhOXQ0SW5KN3hUUVBnRHZpOXRfNDRreEM2UVVvOVVPQzhneDJHekhFLTdRaW5PVVA5SVJ1dXluVHQ4T0dRay1Vcy10R1ozUmJQQ0Q0bzc3Q2ZrRWJlWkRKMUk3alB2dUZZQVpNbXZrRldmOFM3TVdYSFpkTjBCWm1pQlg5MlBobFpPZXg5X0tOOUlEakJkMzFjMWtBR3Ryc0NVdk1rQ2NIcVMwd1JKMVYyZHg?oc=5",
-   "lead": "https://www.premiumtimesng.com/health/health-news/929015-unfpa-warns-nigerias-family-planning-progress-remains-slow-calls-for-increased-funding.html"
+   "lead": "https://www.the-independent.com/news/world/americas/us-politics/trump-family-planning-sexual-health-aid-contreceptives-b3096330.html"
   },
   {
    "title": "Young doctors slam French plan to tackle medical deserts",
@@ -2887,7 +3115,7 @@
    "inhoud": 6,
    "score": 8,
    "gnews": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNX253Z0Z1RWRtSHlIX0NPWGhEODU0Z1kzd1lrVmt0QkEzX25SOTdBYUNzdnBnTG13SXctY2g4Wi0wWnhicjQ5bHhTSHYtb0VkOURxTGFCR1RGTl9SclJPcGtrMS1wbHZYM1U2X3lfc1R3MERWblh5cmhNaG5OQ3VGT1VENDJwWW9LN0hXUmlzX05jWW5sZHZnMFFtb1VuTFUyWXgwajVsa0EyMkFsa1dHRVhkcUpYQU1Ib0dLRERqQ2tGV19xenVBWEFTaVRPM2dEc2dYZUljcWs3dWZNOU9uLUdRZ1E?oc=5",
-   "lead": "https://www.premiumtimesng.com/news/top-news/929520-expert-says-proposed-health-financing-law-could-double-nigerias-family-planning-funding.html"
+   "lead": "https://www.the-independent.com/news/world/americas/us-politics/trump-family-planning-sexual-health-aid-contreceptives-b3096330.html"
   },
   {
    "title": "Global Estimates and Availability of Opioids: A Control Tool Does Not Measure Need",
@@ -3200,15 +3428,7 @@
    "summary": "The director-general of the World Health Organization , Tedros Ghebreyesus, PhD, lauded the new testing as \"science and partnership in action\" in a ...",
    "domain": "medpagetoday.com",
    "inhoud": 14,
-   "score": 17,
-   "also": [
-    {
-     "src": "pbs.org",
-     "title": "A new vaccine being tested in Congo aims to halt the spread of Ebola, which has killed more ...",
-     "url": "https://www.pbs.org/newshour/science/a-new-vaccine-being-tested-in-congo-aims-to-halt-the-spread-of-ebola-which-has-killed-more-than-6000-people"
-    }
-   ],
-   "outlets": 2
+   "score": 17
   },
   {
    "title": "World News in Brief: More food than ever but hunger persists, Gaza floods, displacement in Mozambique",
@@ -3259,14 +3479,7 @@
    "inhoud": 6,
    "score": 8,
    "gnews": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaEpJUV94OHhPdm1tOFh2bXdDaEN5UTN4SldDdERDS01jNW1scEN6bElUQXpHN1o4Und3MGo5UzRWWXVpVUgxQzY3TzJKUFZRWWhNUkwyejBqSldhdTFtX3draWVXOF9TZFZ2RWxIdFZrYVdCSVpERkY4aXE4YWhacGUxZ1pBVDFVOFk0Sm1FM1dhZUo3VjNBb1VvRnNYS25ZbkgtUnB6UDBIVE5TMHQ1VW1JRWt3X2Jm?oc=5",
-   "also": [
-    {
-     "src": "Premium Times Nigeria",
-     "title": "Nigeria faces $24.7 million family planning funding gap amid declining donor support",
-     "url": "https://www.premiumtimesng.com/health/health-news/929483-nigeria-faces-24-7-million-family-planning-funding-gap-amid-declining-donor-support.html"
-    }
-   ],
-   "outlets": 2
+   "lead": "https://www.the-independent.com/news/world/americas/us-politics/trump-family-planning-sexual-health-aid-contreceptives-b3096330.html"
   },
   {
    "title": "Malaria prevention drug can clear common sexually transmitted infections in 28 days",
@@ -3384,7 +3597,7 @@
     {
      "src": "unaids.org",
      "title": "UNAIDS congratulates Guyana on eliminating mother-to-child transmission of HIV and syphilis",
-     "url": "http://www.unaids.org/en/resources/presscentre/pressreleaseandstatementarchive/2026/december/20261201_PS_Guyana_emtct"
+     "url": "https://www.unaids.org/en/resources/presscentre/pressreleaseandstatementarchive/2026/december/20261201_PS_Guyana_emtct"
     },
     {
      "src": "who.int",
@@ -3428,7 +3641,7 @@
    "inhoud": 0,
    "score": 2,
    "gnews": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZm9tNklNMXk4TWw1WnBVbkR1eWpHUHN6OHNxQ0RMWU1tQ3h5MjhTUmlOYmVEUDRMSTRsV3ZlblEyYXZRWl96bjBNcmF2aEp2RkoydWxnOXE4cGVWNHcwXzNGcFc5STRFblpnYTZfb1l5QmJUTHlJcFRuX3NSUF9IZnFTR2Z1LTdLX2dOZHUwdkxzMXVsSW9YZ2hB?oc=5",
-   "lead": "https://www.premiumtimesng.com/health/health-news/929015-unfpa-warns-nigerias-family-planning-progress-remains-slow-calls-for-increased-funding.html"
+   "lead": "https://www.the-independent.com/news/world/americas/us-politics/trump-family-planning-sexual-health-aid-contreceptives-b3096330.html"
   },
   {
    "title": "Security Council LIVE: Yemen’s renewed war drives record hunger and mass displacement",
@@ -3602,7 +3815,7 @@
    "inhoud": 0,
    "score": 5,
    "gnews": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRmlxR1J3OExwV3NLWU5YdnBocjlHSEpmNjZVNmZnVndlY3dIX25sdDdzUDZaMzFrbFRFTklQbjN2Q1ZRXzZsUU1JWUprTGNnaUJEaXhPQXVGSXpZMWptRmZacjZFa0tsck1sZkF4VGU3RjJOQjAtUjAtNFNxZFBHNEVCY2tmczN2eUYtOFRmcDFaTnVBb3BLODN3?oc=5",
-   "lead": "https://www.premiumtimesng.com/health/health-news/929015-unfpa-warns-nigerias-family-planning-progress-remains-slow-calls-for-increased-funding.html"
+   "lead": "https://www.the-independent.com/news/world/americas/us-politics/trump-family-planning-sexual-health-aid-contreceptives-b3096330.html"
   },
   {
    "title": "Donor Government Funding for Global Family Planning Fell 43% in 2025, Mostly Due to Declines in U.S. Funding",
@@ -3657,14 +3870,7 @@
    "inhoud": 10,
    "score": 12,
    "gnews": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOM0xpak55QlNHX3dtMzF5ck9CdVR4cjNkaVhiZkpJanVTWG9TMUl5Vk1WVVdZNElabjBQRnJlb05pOUxKM09menowdHhJYUcyd1MzR3ZGSHI4LTBYbzJVaHpjTEFJeXFaUUlqV1RXaXZRZzhQTGR3S1oxN3Zka1gwUmhyUl9PbWxQUnBkTlNDQUJWMTlScmlwaXlsU2VnNUF0YzZ6TmY0UlJ2TVpFdjVFMWJBVEQ3Q3VxM2VSUHZWU2tzX0FZdFRLeG1xOFdISnA4Z1FhVTZvOW00OU9X?oc=5",
-   "also": [
-    {
-     "src": "Tech Times",
-     "title": "Nigeria Family Planning Funding: Bill Would Double Health Fund; No Contraceptive Earmark Reported",
-     "url": "https://www.techtimes.com/articles/332055/20261202/nigeria-family-planning-funding-bill-would-double-health-fund-no-contraceptive-earmark-reported.htm"
-    }
-   ],
-   "outlets": 2
+   "lead": "https://www.the-independent.com/news/world/americas/us-politics/trump-family-planning-sexual-health-aid-contreceptives-b3096330.html"
   },
   {
    "title": "EU health ministers to discuss response to US drug pricing pressure",
@@ -3748,7 +3954,7 @@
    "inhoud": 0,
    "score": 2,
    "gnews": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQaHZxNjRBNXVtMHN6M0JBRkxSbWpQcl9DODZzQ29fUngycGhGeFgyRUk3RWM0TmxSdTlUSURlRWE2Zk9Lc3FUNVoxQjRRZXJIRWdpYUVDRGpNVXZSZ3h1UjNnM1lrbzUwX0JFYWlxVGhxSWlWQTVBQ3NsbHgxTDJ6N0RjcnFsWnlRaDd0ZWpyci1DczNYR3FuQUpxbUR6UTdaamxLcTdyamRyWUQ5U0lWakVXS2Nha1pRdWFnbzZjaWlWTkFSTXpkOFQwSUZQUVh2TWZzSFRKbU5XdVVwa2c?oc=5",
-   "lead": "https://guardian.ng/news/nigerias-family-planning-crisis-deepens-as-24-7m-funding-gap-threatens-contraceptive-supply/"
+   "lead": "https://www.the-independent.com/news/world/americas/us-politics/trump-family-planning-sexual-health-aid-contreceptives-b3096330.html"
   },
   {
    "title": "Overgang nog steeds vaak onbesproken op het werk",
@@ -3962,42 +4168,6 @@
    "score": 5
   },
   {
-   "title": "World Health Organization Warns Sudan's Health Crisis Worsens in Blue Nile and White Nile",
-   "url": "https://newscord.org/article/world-health-organization-warns-sudans-health-crisis-worsens-in-blue-nile-and-wh--Story_20261130_Fightingintensifiesa65582231_793c47e9a23c",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-02T00:29:30+00:00",
-   "summary": "6 sources compared: Other (2), West Asian (2), African (1). The World Health Organization warned that conflict and displacement are worsening ...",
-   "domain": "newscord.org",
-   "inhoud": 6,
-   "score": 6
-  },
-  {
-   "title": "Eight global health challenges for 2027 - Nature",
-   "url": "https://www.nature.com/articles/s44360-026-00225-8",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-02T00:22:12+00:00",
-   "summary": "Nature Health asks global health leaders to name their top challenges for 2027, from AI safety and trust in health to action on climate change and ...",
-   "domain": "nature.com",
-   "inhoud": 12,
-   "score": 17
-  },
-  {
-   "title": "Risk of Ebola Bundibugyo importation and readiness gaps across African countries - Nature",
-   "url": "https://www.nature.com/articles/s44360-026-00217-8",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-02T00:18:56+00:00",
-   "summary": "... World Health Organization (WHO) and Africa CDC. In addition, since 14 July, two fellows from the European Centre for Disease Prevention and ...",
-   "domain": "nature.com",
-   "inhoud": 9,
-   "score": 14
-  },
-  {
    "title": "[Articles] Effect of metronidazole plus intermittent preventive treatment of malaria using sulfadoxine–pyrimethamine or dihydroartemisinin–piperaquine on adverse pregnancy outcomes",
    "url": "https://www.thelancet.com/journals/langlo/article/PIIS2214-109X(26)00268-8/fulltext?rss=yes",
    "src": "Lancet Global Health",
@@ -4043,18 +4213,6 @@
    "score": 8
   },
   {
-   "title": "Dengue infections surge more than 12-fold as world falls behind on 2030 health targets",
-   "url": "https://medicalxpress.com/news/2026-12-dengue-infections-surge-world-falls.html",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-01T23:32:46+00:00",
-   "summary": "... World Health Organization (WHO). Global dengue infections are rising faster than deaths. Between 1990 and 2023, symptomatic dengue infections ...",
-   "domain": "medicalxpress.com",
-   "inhoud": 5,
-   "score": 5
-  },
-  {
    "title": "[Comment] Lula's victory is a defeat for neofascism and a guarantee for democracy and the universal right to health",
    "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02350-0/fulltext?rss=yes",
    "src": "The Lancet",
@@ -4077,19 +4235,6 @@
    "domain": "statnews.com",
    "inhoud": 8,
    "score": 11
-  },
-  {
-   "title": "A new vaccine being tested in Congo aims to halt the spread of Ebola, which has killed more ...",
-   "url": "https://www.pbs.org/newshour/science/a-new-vaccine-being-tested-in-congo-aims-to-halt-the-spread-of-ebola-which-has-killed-more-than-6000-people",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-01T23:15:03+00:00",
-   "summary": "The director-general of the World Health Organization , Tedros Ghebreyesus, lauded the new testing as \"science and partnership in action\" in a message ...",
-   "domain": "pbs.org",
-   "inhoud": 14,
-   "score": 17,
-   "lead": "https://www.medpagetoday.com/infectiousdisease/ebola/124112"
   },
   {
    "title": "María Fernanda Espinosa exits UN secretary-general race",
@@ -4386,18 +4531,6 @@
    "score": 11
   },
   {
-   "title": "Increasing Access to New Prevention Drugs to End the HIV Epidemic - CSIS",
-   "url": "https://www.csis.org/analysis/increasing-access-new-prevention-drugs-end-hiv-epidemic-early-lessons-south-africa",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-01T16:23:58+00:00",
-   "summary": "Global Health Policy Center · Humanitarian ... Director and Senior Fellow, Immunizations and Health Systems Resilience, Global Health Policy Center.",
-   "domain": "csis.org",
-   "inhoud": 12,
-   "score": 12
-  },
-  {
    "title": "'This feels like early COVID': Spread of measles felt in Wisconsin hospitals - WPR",
    "url": "https://www.wpr.org/news/spread-of-measles-in-wisconsin-hospitals",
    "src": "Health Emergency",
@@ -4460,18 +4593,6 @@
    "inhoud": 4,
    "score": 7,
    "gnews": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOM2tUQzFEZTJiSWtDSjB1U1RQeWtuOWhVeUxyTDA1WnYxcWwxOW9oMUVfN1J4RExOdGFfOV8weHd1TkF5bVV4ZDcyV1NJYVBSMU5EajExUjVEUWM5TFc1LTBfNndLd2FHZVdrQjJjblBmRThnOTg4ck1yLWZ2ZHhrdHZULVRxRXBsVVNURGYydzVtZUtsSWYwTWlzUjVaLVh2NUJNbjNGOS1xcWthTGlRTl9KQVlkUjBpMG5v?oc=5"
-  },
-  {
-   "title": "HIV was on the decline in the world's poorest countries. Then came DOGE's chainsaw.",
-   "url": "https://www.ms.now/opinion/world-aids-day-hiv-doge-pepfar-elon-musk",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-01T15:32:18+00:00",
-   "summary": "We can end this awful chapter in global health and human history and finally beat back the HIV virus in the world, and the DOGE virus in our politics.",
-   "domain": "ms.now",
-   "inhoud": 6,
-   "score": 6
   },
   {
    "title": "WHO launches new learning programme on heat and other environmental risks for health",
@@ -4849,15 +4970,17 @@
   },
   {
    "title": "UNAIDS congratulates Guyana on eliminating mother-to-child transmission of HIV and syphilis",
-   "url": "http://www.unaids.org/en/resources/presscentre/pressreleaseandstatementarchive/2026/december/20261201_PS_Guyana_emtct",
+   "url": "https://www.unaids.org/en/resources/presscentre/pressreleaseandstatementarchive/2026/december/20261201_PS_Guyana_emtct",
    "src": "UNAIDS",
    "feed": "UNAIDS",
    "cat": "global",
    "date": "2026-12-01T09:29:27+00:00",
-   "summary": "UNAIDS congratulates Guyana on eliminating mother-to-child transmission of HIV and syphilis UNAIDS congratulates Guyana on being certified by the World Health Organization for the elimination of mother-to-child transmission of HIV and syphilis. The achievement reflects years of sustained political c",
+   "summary": "UNAIDS congratulates Guyana on eliminating mother-to-child transmission of HIV and syphilis UNAIDS",
    "domain": "unaids.org",
-   "inhoud": 15,
+   "fallback": true,
+   "inhoud": 10,
    "score": 18,
+   "gnews": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMG8yOVktQ2NzM3ZQSVI4Vk15WVpXVFVBclpBOVpLQ1VkdWZhQVpIUGhFR3N5WUk5MnpEeFo5RFF2cmdEUERIVXBZeVRtRFNLV3VRcS1qZFptejNhOUN5M0xnOFlVZHhqM3RIaERBZFZYRV92NkJEQU93ZFA2RnhOcFRfaXFfYnlULVFnRURLbHctNVhPckhWek50UFpORjBDbmlIdGJNaFJvcEhhTll5Z2U0RlNJcms4UGc?oc=5",
    "lead": "https://healthpolicy-watch.news/guyana-eliminates-mother-to-child-hiv-transmission-eswatini-makes-progress/"
   },
   {
@@ -4985,18 +5108,6 @@
    "domain": "afro.who.int",
    "inhoud": 8,
    "score": 11
-  },
-  {
-   "title": "How Australian organisations are supporting the response to the world's fastest growing HIV ...",
-   "url": "https://www.doherty.edu.au/articles/how-australian-organisations-are-supporting-the-response-to-the-worlds-fastest-growing-hiv-epidemic/",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-01T03:28:26+00:00",
-   "summary": "Global Health . HIV. Viral Infectious Diseases. How Australian ... Global Health · Public Health. +1. SPARKLE One Health Day Symposium 2026: regional ...",
-   "domain": "doherty.edu.au",
-   "inhoud": 14,
-   "score": 17
   },
   {
    "title": "Natural Hazards Monitoring - 30 November 2026 - PAHO/WHO",
@@ -5210,7 +5321,7 @@
    "inhoud": 0,
    "score": 2,
    "gnews": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLURGb1VUcVJaZFVneWJRZ0NsQlNpR2RGU1gxTk1heS1yMDhubUdQOE0xUUJwajZmeDRXeG9kWmtkNTNRMWRIS1Z0MWM1NDVBN0JpQVBxUXhSYlN0cEFVQUg5TUdJdElRcTBnQnNKM3NYZ0Zzb3VUemQ5NHZJcFhiNTF6NnEyMjlyWW54a3VTcVc1SHVZNVFQb3V3NTh4amp6M1hBZ3hBSzZCZlJBN1hsUjZwSUctbTkwT2lZTmRyVGUwMUJValBBQzdNTmhVY2daQW5ueF94RC0?oc=5",
-   "lead": "https://www.premiumtimesng.com/health/health-news/929015-unfpa-warns-nigerias-family-planning-progress-remains-slow-calls-for-increased-funding.html"
+   "lead": "https://www.the-independent.com/news/world/americas/us-politics/trump-family-planning-sexual-health-aid-contreceptives-b3096330.html"
   },
   {
    "title": "Health Policy 101 Introduction",
@@ -5259,6 +5370,20 @@
    "domain": "healthpolicy-watch.news",
    "inhoud": 0,
    "score": 4
+  },
+  {
+   "title": "COL_RFP_BOG1_ Consultoría Implementación SAMI Mexico_20261130",
+   "url": "https://reliefweb.int/job/4240555/colrfpbog1-consultoria-implementacion-sami-mexico20261130",
+   "src": "ReliefWeb",
+   "feed": "ReliefWeb Health",
+   "cat": "emerg",
+   "date": "2026-11-30T16:33:44+00:00",
+   "summary": "COL_RFP_BOG1_ Consultoría Implementación SAMI Mexico_20261130 ReliefWeb",
+   "domain": "reliefweb.int",
+   "fallback": true,
+   "inhoud": -20,
+   "score": -16,
+   "gnews": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTlFvbXBwWERxMThMNGQxVUFDUDlQTThtQlBRb1VOS1hONEtydzh1OVQ4UE9mWkhmU2lFbWI1dUp1QkxRT2Z2VG5XcDNvbE1pTWVlWk1ZM0F1VmM4eU1sM0lObXJVZzVLX2tnd2N5dC1DYXI0bDV5aDlxdFpTN0RlZFRIeUsxMmE0TzhCanFOVFhZM1Rkdmc?oc=5"
   },
   {
    "title": "Nationalist Polish president vetoes liberalising abortion",
@@ -5412,7 +5537,7 @@
    "inhoud": 0,
    "score": 2,
    "gnews": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYmJxNlp0MXNyS0E1MDFGd0o4enhuLUo5Z0hQYnVmTDh2Y3dWOWQtVV9IMVFQMTNJUmdhQmd4bllLRERnTUU3ekh4cF9hblRUNl9TN1l1YkE5bWIwOE9HaWJQenFuRlh1dUhXeExvZjRVb3hKY3c1enJNVVRVUE5CSXlvWXhCNFA1UEE4?oc=5",
-   "lead": "https://www.premiumtimesng.com/health/health-news/929015-unfpa-warns-nigerias-family-planning-progress-remains-slow-calls-for-increased-funding.html"
+   "lead": "https://www.the-independent.com/news/world/americas/us-politics/trump-family-planning-sexual-health-aid-contreceptives-b3096330.html"
   },
   {
    "title": "Florida Attorney General Says Doctor Performed Illegal Abortions - KFF Health News",
@@ -5576,36 +5701,9 @@
    "summary": "UNFPA warns Nigeria’s family planning progress remains slow, calls for increased funding Premium Times Nigeria",
    "domain": "premiumtimesng.com",
    "inhoud": 6,
-   "score": 10,
+   "score": 8,
    "gnews": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNT1oxMXZwejFkLUg4Sm82Tm94Z2VOVkJxeWlmTy15dEwxOG1nR3I4Z0YzTTR2QWFaVzMzbENIM3dVRUJQSnRWaG5mWFdaWHRJelhyNmZOYjlNLS1mTDN3Z19aeE5HU0N2dGpwU1ROUzEyRDl2WjduRFZWNkU2aHJjQVBiWjVZRC1rV3ZCc1Vodk9kWnk4N2dzY2U4b0lKMVg5bGVyQXRmT3pYRm9WRDhXUVlUamZMZUZuQ18yY3M3U2djOHpmOGs2bE5wbC1Lc3g5ZHhleHVaTmIwQXJBTXNhckxn?oc=5",
-   "also": [
-    {
-     "src": "KFF",
-     "title": "Donor Government Funding for Family Planning in 2025",
-     "url": "https://www.kff.org/global-health-policy/donor-government-funding-for-family-planning-in-2025/"
-    },
-    {
-     "src": "NALTF",
-     "title": "Senate Health Committee Chair Calls for Boosted Funding and Stronger Accountability in Family Planning",
-     "url": "https://naltf.gov.ng/senate-health-committee-chair-calls-for-boosted-funding-and-stronger-accountability-in-family-planning/"
-    },
-    {
-     "src": "Peoples Gazette Nigeria",
-     "title": "Nigeria urged to secure sustainable funding to meet family planning targets",
-     "url": "https://gazettengr.com/nigeria-urged-to-secure-sustainable-funding-to-meet-family-planning-targets/"
-    },
-    {
-     "src": "THISDAYLIVE",
-     "title": "FG, Partners Seek Sustainable Funding to Attain 2030 Family Planning Target",
-     "url": "https://www.thisdaylive.com/2026/12/03/fg-partners-seek-sustainable-funding-to-attain-2030-family-planning-target/"
-    },
-    {
-     "src": "Voice of Nigeria",
-     "title": "Nigerian Government Pledges Sustainable Family Planning Funding",
-     "url": "https://von.gov.ng/nigerian-government-pledges-sustainable-family-planning-funding/"
-    }
-   ],
-   "outlets": 6
+   "lead": "https://www.the-independent.com/news/world/americas/us-politics/trump-family-planning-sexual-health-aid-contreceptives-b3096330.html"
   },
   {
    "title": "World News in Brief: Türk condemns Myanmar airstrikes, Ebola deaths top 6,000 in DR Congo, deadly school blast in Afghanistan",
@@ -6314,19 +6412,6 @@
    "lead": "https://www.gavi.org/news/media-room/major-new-funding-announced-gavis-malaria-vaccine-programme"
   },
   {
-   "title": "Westfield Health Bulletin: Antimicrobial resistance causes, risks, and what to do",
-   "url": "https://www.masslive.com/westfieldnews/2026/11/westfield-health-bulletin-antimicrobial-resistance-causes-risks-and-what-to-do.html",
-   "src": "MassLive",
-   "feed": "AMR policy & research",
-   "cat": "amr",
-   "date": "2026-11-28T11:00:00+00:00",
-   "summary": "Westfield Health Bulletin: Antimicrobial resistance causes, risks, and what to do MassLive",
-   "domain": "masslive.com",
-   "inhoud": 0,
-   "score": 2,
-   "gnews": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdUg3YXQzSktzZDlFX29vR29PLV9IcTZVaXc4bDZvYTNsMEFmbkpVbTZjeDBQUFc2LWVKNWRiZUF2ZmgtNGRJNGQ1N1lJSmpKcDNCZEZlbHRFSllWQU1tWVZqWi1UVG5qZWVGOGlzZnJQeUI2VkkwM3NselFWcVdheXpXUDNnWWl2NkFMS2xfZjc4dzR1Q1EzeWlEN1BxY1NIcGowRFYteE14X0tRUTVHWWRaV2EwQ0tUQWtxMFJzTXBUWVRXNE5naUln?oc=5"
-  },
-  {
    "title": "Survey Finds Severe Knowledge Deficits Regarding Urinary Schistosomiasis Among Abuja Adolescents",
    "url": "https://bioengineer.org/survey-finds-severe-knowledge-deficits-regarding-urinary-schistosomiasis-among-abuja-adolescents/",
    "src": "Bioengineer.org",
@@ -6801,18 +6886,6 @@
    "lead": "https://www.gavi.org/news/media-room/major-new-funding-announced-gavis-malaria-vaccine-programme"
   },
   {
-   "title": "World AIDS Day 2026 - Statement by Winnie Byanyima, Executive Director of UNAIDS",
-   "url": "http://www.unaids.org/en/resources/presscentre/pressreleaseandstatementarchive/2026/november/2026-world-aids-day-message-from-executive-director-winnie-byanyima",
-   "src": "UNAIDS",
-   "feed": "UNAIDS",
-   "cat": "global",
-   "date": "2026-11-27T11:27:53+00:00",
-   "summary": "World AIDS Day 2026 - Statement by Winnie Byanyima, Executive Director of UNAIDS World AIDS Day 2026 is my last as Executive Director of UNAIDS. Today, we remember the nearly 45 million people we have lost to AIDS and we stand in solidarity with the 41 million people living with HIV and with the com",
-   "domain": "unaids.org",
-   "inhoud": 12,
-   "score": 15
-  },
-  {
    "title": "Regional Communications Coordinator - Africa",
    "url": "https://reliefweb.int/job/4240279/regional-communications-coordinator-africa",
    "src": "ReliefWeb",
@@ -6937,7 +7010,7 @@
    "src": "Gavi, the Vaccine Alliance",
    "feed": "Gavi / Global Fund / CEPI",
    "cat": "global",
-   "date": "2026-11-27T07:44:48+00:00",
+   "date": "2026-11-27T08:00:00+00:00",
    "summary": "Major new funding announced for Gavi’s malaria vaccine programme Gavi, the Vaccine Alliance",
    "domain": "gavi.org",
    "inhoud": 14,
@@ -7044,6 +7117,18 @@
    "inhoud": 8,
    "score": 12,
    "lead": "https://news.un.org/feed/view/en/story/2026/11/1168894"
+  },
+  {
+   "title": "World AIDS Day 2026",
+   "url": "https://www.ecdc.europa.eu/en/news-events/world-aids-day-2026",
+   "src": "ECDC",
+   "feed": "ECDC",
+   "cat": "global",
+   "date": "2026-11-27T00:00:00+00:00",
+   "summary": "World AIDS Day, observed every year on 1 December since 1988, is an opportunity to reflect on progress against HIV and the work still to be done. This year, ECDC’s theme, 'HIV Today: Understand your risk, know your status', focuses on challenging misconceptions about HIV and encouraging people to re",
+   "domain": "ecdc.europa.eu",
+   "inhoud": 9,
+   "score": 15
   },
   {
    "title": "World AIDS Day 2026 statements",
@@ -7270,20 +7355,6 @@
    "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04TDFGVkNPcHUxdGlEQ0dVOXpHaXhabUJzNG5wR0NlTXVBVFVTOF9iZkJveVkwd0d4MFNMZVhLY3NhSEdKQW9BeEQ2N3o1Z2hxX015YW1TclNUTU0?oc=5"
   },
   {
-   "title": "Monitoring, Evaluation, Accountability and Learning (MEAL) Manager",
-   "url": "https://reliefweb.int/job/4240003/monitoring-evaluation-accountability-and-learning-meal-manager",
-   "src": "ReliefWeb",
-   "feed": "ReliefWeb Health",
-   "cat": "emerg",
-   "date": "2026-11-26T13:11:41+00:00",
-   "summary": "Monitoring, Evaluation, Accountability and Learning (MEAL) Manager ReliefWeb",
-   "domain": "reliefweb.int",
-   "fallback": true,
-   "inhoud": -20,
-   "score": -16,
-   "gnews": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOF9tSXJ2eWR4ZUdjQ2VyakJwbjFlV0ZkYThOeTVqVE1SUE5sYXBUNEpjSUlhS3VwcVFyNklOajNfcHltbzNpSEVqLTBmLVdBUF9ISUY2OU0tYkNCczFXbjdCU2N2MVVpbXROOWhSNXc3dGdvTUtya3I2ajlvczRueTJZc2hZekpKV0xVVC03Wk1zWHVXYmF1ekZtVng?oc=5"
-  },
-  {
    "title": "WHO and partners sustain lifesaving surgical care as conflict escalates in Yemen",
    "url": "https://reliefweb.int/report/yemen/who-and-partners-sustain-lifesaving-surgical-care-conflict-escalates-yemen",
    "src": "ReliefWeb",
@@ -7427,20 +7498,6 @@
    "gnews": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vX3cyTmhxd2VzTF9XckpJaFRFandEb1VTVmtpWFYzYmpXZVY4MzVvM3pUNjJhNHJDQjBNX3dLT3gtZTRrc1ZiNkdlM0tBMXBDNGExeGx1QXZaeG1BLTFnRFZ3?oc=5"
   },
   {
-   "title": "24266 Regional Human Resources Business Partner (P)",
-   "url": "https://reliefweb.int/job/4240132/24266-regional-human-resources-business-partner-p",
-   "src": "ReliefWeb",
-   "feed": "ReliefWeb Health",
-   "cat": "emerg",
-   "date": "2026-11-26T11:11:33+00:00",
-   "summary": "24266 Regional Human Resources Business Partner (P) ReliefWeb",
-   "domain": "reliefweb.int",
-   "fallback": true,
-   "inhoud": -20,
-   "score": -16,
-   "gnews": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV2YzSjVZVHZIR1kwdHhveWRwalA4WDV1QlBYN1B3YlBaQ2NNaXZXaHBybXFMajNlODFlb2dvRUdYeGh3ejl5bTZkalgyM1otT1dpWGV6UnlQMHhkMVpJZUFhXzg0R2xuekhtZzQ0ek1tSkZjdmpHQlNWYzZOS0lJd0RzYjJQeW54SnFJ?oc=5"
-  },
-  {
    "title": "UN chief calls for global approach to pandemic threats",
    "url": "https://ddnews.gov.in/en/un-chief-calls-for-global-approach-to-pandemic-threats/",
    "src": "DD News",
@@ -7467,54 +7524,18 @@
    "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1iQlJnb1BPM3pLMFNBNWtGZ2NFTGV2aVZ1Q2dpOFBDVWpVVmpENmlVQ08zU29qcU5JYk5IOXNRTWFsZmRRd1hhd1YwOUdxZjRUcW9jNkVIaGp1c3NxckJ6akc3OHY2R1hpQ1RBcE10MFE0QjVP?oc=5"
   },
   {
-   "title": "Mentor mothers in Nigeria help women living with HIV protect their babies, often at their own cost",
-   "url": "http://www.unaids.org/en/resources/presscentre/featurestories/2026/november/20261126_mentor_mothers",
-   "src": "UNAIDS",
-   "feed": "UNAIDS",
-   "cat": "global",
-   "date": "2026-11-26T09:50:40+00:00",
-   "summary": "Mentor mothers in Nigeria help women living with HIV protect their babies, often at their own cost On the last Saturday of every month, pregnant women living with HIV gather at a community clinic in Gwagwalada, about 40 kilometers from Abuja, Nigeria's capital. They come for the latest information o",
-   "domain": "unaids.org",
-   "inhoud": 4,
-   "score": 7
-  },
-  {
-   "title": "Czechia to test new approach to pancreatic cancer detection [Partner Content]",
-   "url": "https://www.rapporteur.com/news/czechia-to-test-new-approach-to-pancreatic-cancer-detection/",
-   "src": "Rapporteur (ex-Euractiv)",
-   "feed": "Rapporteur (ex-Euractiv)",
-   "cat": "policy",
-   "date": "2026-11-26T09:00:57+00:00",
-   "summary": "Up to 500 GPs will be invited to participate in the pilot project, with a target of examining 5,000 people previously diagnosed with diabetes",
-   "domain": "rapporteur.com",
-   "inhoud": 0,
-   "score": 5
-  },
-  {
-   "title": "V2 - C - Links-WAD2026-links",
-   "url": "http://www.unaids.org/en/Links-WAD2026-links",
-   "src": "UNAIDS",
-   "feed": "UNAIDS",
-   "cat": "global",
-   "date": "2026-11-26T08:13:48+00:00",
-   "summary": "V2 - C - Links-WAD2026-links Download B-Roll UNAIDS Global AIDS Update 2026 - Ending AIDS starts with access Imberss Thu, 11/26/2026 - 09:13",
-   "domain": "unaids.org",
-   "inhoud": 6,
-   "score": 9
-  },
-  {
-   "title": "With the influenza season under way, WHO urges those at most risk to get vaccinated",
-   "url": "https://www.who.int/europe/news/item/26-11-2026-with-the-influenza-season-under-way--who-urges-those-at-most-risk-to-get-vaccinated",
-   "src": "World Health Organization (WHO)",
-   "feed": "WHO Europe",
-   "cat": "who",
+   "title": "Hielprikpakket van 1974 tot heden",
+   "url": "https://draaiboekhielprikscreening.rivm.nl/over-nhs/hielprikpakket-van-1974-tot-heden",
+   "src": "Draaiboek Hielprikscreening",
+   "feed": "RIVM",
+   "cat": "eu",
    "date": "2026-11-26T08:00:00+00:00",
-   "summary": "With the influenza season under way, WHO urges those at most risk to get vaccinated World Health Organization (WHO)",
-   "domain": "who.int",
+   "summary": "Hielprikpakket van 1974 tot heden Draaiboek Hielprikscreening",
+   "domain": "draaiboekhielprikscreening.rivm.nl",
    "fallback": true,
-   "inhoud": 13,
-   "score": 18,
-   "gnews": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWUs2aF9tUmJyRkRJRDJTcTh5eXUzNHlOemJVQXZlb2lsQVVpaC1RWlhYckppZHJveDFiclJVLWc4MUF2TG9WOWVRLWxKM2lPNzVRblgtanV5bWJuZVkxWEZTb3FtOGFoWVM3QUlFendMbE1lTkF1U1pWeXBmR0tyZmtRcl9HVm9QdEZsQkthRkRDbk9RNW9GaEJ2OFdqQ3hXOUhwYV8xRFRIZEYzQmE0VlVfTmZ3R2ZmNGQ5UG84SzVCT0VmalFPMDc5RQ?oc=5"
+   "inhoud": 0,
+   "score": 5,
+   "gnews": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOajNYSDl2ald0ZWdYWXlPSzdWbHZfV1B2cnRwdGFVZlZZOXFZeTBJOVVJZWZ1RjRNenh3OHpKMWFhQTJ3QjgtbDNhV3pJcHB4dThaYjNwLTNZN3hDbFYyOE9tMHFBZ25teWFueVpoVDdYdlJ4NkRrN0VvVV8xTkJScVdBY2NlS0NHckhjNVNB?oc=5"
   },
   {
    "title": "Interim resource guides infection prevention amid chlorhexidine supply shortages",
@@ -8435,19 +8456,6 @@
    "inhoud": 0,
    "score": -4,
    "gnews": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVExtR092VlczandPNlNtR1NQUG1PdVh2SzJoZndCbFoxajlKNEtSUjdCUTI2M01LMVJtVkppNjVEREJ5bTVOWFFwbUNsSmh1czdLTHlVN3hpcHk3VkFWeGQzUWxhTzI2UHd0SE5ZZk9kR1JwYXJSM0czX3Jqb0RuQlB0djFJNmNadUJPUkRQNFNrbzVrb1FXdEpn?oc=5"
-  },
-  {
-   "title": "COVID-19 Amplified Pre-Existing Vulnerabilities in Zambia’s Neglected Tropical Disease Programmes",
-   "url": "https://bioengineer.org/covid-19-amplified-pre-existing-vulnerabilities-in-zambias-neglected-tropical-disease-programmes/",
-   "src": "Bioengineer.org",
-   "feed": "NTD news",
-   "cat": "ntd",
-   "date": "2026-11-19T01:01:30+00:00",
-   "summary": "COVID-19 Amplified Pre-Existing Vulnerabilities in Zambia’s Neglected Tropical Disease Programmes Bioengineer.org",
-   "domain": "bioengineer.org",
-   "inhoud": 0,
-   "score": -4,
-   "gnews": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVEZzeFhEakxsV3pKWjJiSm1zcjNIZFhyc1ZpRkp1V0k1aUZXZmNLVG4tcnNoQ205cURNNUlxdG9vQVpYNG5ncXZTVDVHT3ZQVGNDUDBHMXlOSUlXYU1SLTE3aUttejJDWlA1Vjl6LWRKZkdYQmNmVXFQeVdiUXdza0dPc25wR0JjVFN5MFBjR2RMb0NGRkI4cnhhdDdoRnZaQks4aFJ5Zndodm9aRXNCUm54Z01yMlprMl9ha05B?oc=5"
   },
   {
    "title": "Family Planning Investment Impact Calculator",
@@ -9374,19 +9382,6 @@
    "inhoud": 0,
    "score": 2,
    "gnews": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQXzdMVnZCUmFpcGZrdWp4T1gteGFhd3J6bnByUWNCWUlhSDdVemt5R3lPMFRaSW91RndnODRGSFI1dlFCcFpwYnk5alNfLVI3SXU2VDVaOWpIalFfY2ZqdXZ3Q3NMUldVNzNYRTE1R0lUUUNLQUFRZXRqOFN0OFNWbDBuNHdneGQ5NkpwdDN1UGVxM0NFZzdtcldiRVdfSUE1MFR2WkMxazFBamttaW80ZHdfdzU4Vy1iSmNXZEhlNF9hc2ZWaWxRSUhFWnAtb2tZYnhBbXdYaXh5Mlg0cXNkTzIxMkRmeWFFbzB4YmRVQ1gyTVpvNmdZSEtaY2ppQ1cxZm5HUWR3RWpCUG1ZZjlqM01XT3kwbUVGUGZuYzRGYndPWnNIZ0t3NG5nQUNsUENGcGYw?oc=5"
-  },
-  {
-   "title": "State Dept. to Shift Millions in Contraception Funding to Cover Energy Costs",
-   "url": "https://www.nytimes.com/2026/10/29/us/politics/foreign-aid-divert-energy-contraceptives.html",
-   "src": "The New York Times",
-   "feed": "SRHR news",
-   "cat": "srhr",
-   "date": "2026-10-29T07:00:00+00:00",
-   "summary": "State Dept. to Shift Millions in Contraception Funding to Cover Energy Costs The New York Times",
-   "domain": "nytimes.com",
-   "inhoud": 6,
-   "score": 10,
-   "gnews": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZDNRNXJoNkpaNGdzSkVHb3J3c1VKU2Q0ZjhkWjZGdEZ5ZHkzQVBsMVdNc1NVMUFYMDZwSGlid19BcTBhM3h6cWxIOGY2MTA5d2Fwd1hHMmZ5Z1NkWVZaRU0zeHVYbTQ1TTJpR1VnaVhJTEN0TGFGSU1CNDcxN3gwYTA3bmRISWF3aDQycU04eHZkZzJpZGdZ?oc=5"
   },
   {
    "title": "DNDi welcomes GHIT Fund’s support for innovative approaches to improve success in Chagas disease drug discovery with Nagasaki University, the University of Dundee, and Eisai",
