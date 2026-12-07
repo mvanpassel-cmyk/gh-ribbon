@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T03:41:31+00:00",
+ "generated": "2026-12-07T15:44:07+00:00",
  "feeds_ok": 62,
  "feeds_tot": 62,
  "status": {
@@ -26,10 +26,11 @@
   },
   "UN News Health": {
    "ok": true,
-   "msg": "12 items",
+   "msg": "12 items (via kandidaat 2)",
    "cat": "who",
-   "via": 1,
-   "fallback": false
+   "via": 2,
+   "fallback": true,
+   "errors": "[1] ValueError: 0 entries"
   },
   "PAHO": {
    "ok": true,
@@ -89,7 +90,7 @@
   },
   "ReliefWeb Health": {
    "ok": true,
-   "msg": "5 items (via kandidaat 2)",
+   "msg": "3 items (via kandidaat 2)",
    "cat": "emerg",
    "via": 2,
    "fallback": true,
@@ -161,11 +162,10 @@
   },
   "UNAIDS": {
    "ok": true,
-   "msg": "8 items (via kandidaat 2)",
+   "msg": "10 items",
    "cat": "global",
-   "via": 2,
-   "fallback": true,
-   "errors": "[1] HTTPError: HTTP Error 403: Forbidden"
+   "via": 1,
+   "fallback": false
   },
   "Lancet Countdown": {
    "ok": true,
@@ -214,7 +214,7 @@
   },
   "EU health policy": {
    "ok": true,
-   "msg": "12 items",
+   "msg": "11 items",
    "cat": "eu",
    "via": 1,
    "fallback": false,
@@ -237,11 +237,10 @@
   },
   "RIVM": {
    "ok": true,
-   "msg": "8 items (via kandidaat 2)",
+   "msg": "12 items",
    "cat": "eu",
-   "via": 2,
-   "fallback": true,
-   "errors": "[1] URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "via": 1,
+   "fallback": false
   },
   "CIDRAP Stewardship": {
    "ok": true,
@@ -283,7 +282,7 @@
   },
   "ReAct": {
    "ok": true,
-   "msg": "10 items",
+   "msg": "8 items",
    "cat": "amr",
    "via": 1,
    "fallback": true
@@ -373,7 +372,7 @@
   },
   "BMJ": {
    "ok": true,
-   "msg": "12 items (via kandidaat 3)",
+   "msg": "11 items (via kandidaat 3)",
    "cat": "journal",
    "via": 3,
    "fallback": true,
@@ -381,7 +380,7 @@
   },
   "BMJ Global Health": {
    "ok": true,
-   "msg": "4 items",
+   "msg": "6 items",
    "cat": "journal",
    "via": 1,
    "fallback": false
@@ -423,7 +422,7 @@
   },
   "Rapporteur (ex-Euractiv)": {
    "ok": true,
-   "msg": "7 items",
+   "msg": "6 items",
    "cat": "policy",
    "via": 1,
    "fallback": false
@@ -458,6 +457,676 @@
   }
  },
  "items": [
+  {
+   "title": "New independent scientific panel to inform global response to antimicrobial resistance threat",
+   "url": "https://www.woah.org/en/new-independent-scientific-panel-to-inform-global-response-to-antimicrobial-resistance-threat/",
+   "src": "WOAH",
+   "feed": "WOAH",
+   "cat": "promed",
+   "date": "2026-12-07T15:31:44+00:00",
+   "summary": "The initiative was launched at the 5th Global High-Level Ministerial Conference on AMR in Nigeria. Abuja, 7 December 2026 – The new Independent Panel on Evidence for Action against Antimicrobial Resistance (IPEA) was launched today in Abuja, Nigeria, to advance science-based action against antimicro",
+   "domain": "woah.org",
+   "inhoud": 17,
+   "score": 20
+  },
+  {
+   "title": "STAT+: Lilly’s triple-G drug beats Zepbound head-to-head",
+   "url": "https://www.statnews.com/2026/12/07/biotech-news-lilly-triple-g-drug-beats-zepbound-head-to-head/?utm_campaign=rss",
+   "src": "STAT News",
+   "feed": "STAT News",
+   "cat": "news",
+   "date": "2026-12-07T15:07:50+00:00",
+   "summary": "Eli Lilly shared that its next-gen obesity drug retatrutide led to more weight loss in a head-to-head trial against its blockbuster Zepbound.",
+   "domain": "statnews.com",
+   "inhoud": -9,
+   "score": -8
+  },
+  {
+   "title": "[Comment] Pathway to harm: health effects of third-country removals",
+   "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02404-9/fulltext?rss=yes",
+   "src": "The Lancet",
+   "feed": "The Lancet",
+   "cat": "journal",
+   "date": "2026-12-07T15:00:02+00:00",
+   "summary": "Since January, 2025, the US Government has expanded the removal of people seeking protection to third countries with which they have no previous connection, and several European governments are adopting similar measures. Under international law, people have the right to seek asylum, and no state may",
+   "domain": "thelancet.com",
+   "inhoud": 2,
+   "score": 3
+  },
+  {
+   "title": "Outcome-based approaches for funding reproductive health and HIV: a practitioner voice-led systematic review",
+   "url": "http://gh.bmj.com/cgi/content/short/11/12/e023834?rss=1",
+   "src": "BMJ Global Health",
+   "feed": "BMJ Global Health",
+   "cat": "journal",
+   "date": "2026-12-07T14:59:29+00:00",
+   "summary": "",
+   "domain": "gh.bmj.com",
+   "inhoud": 6,
+   "score": 9
+  },
+  {
+   "title": "Leveraging humanitarian health services to increase coverage of polio vaccination in Afghanistan: lessons from a multi-partner programme",
+   "url": "http://gh.bmj.com/cgi/content/short/11/12/e026111?rss=1",
+   "src": "BMJ Global Health",
+   "feed": "BMJ Global Health",
+   "cat": "journal",
+   "date": "2026-12-07T14:59:29+00:00",
+   "summary": "",
+   "domain": "gh.bmj.com",
+   "inhoud": 12,
+   "score": 15
+  },
+  {
+   "title": "Environment Critical To Combating Antimicrobial Resistance – Lawal",
+   "url": "https://nannews.ng/environment-critical-to-combating-antimicrobial-resistance-lawal/",
+   "src": "News Agency of Nigeria",
+   "feed": "AMR policy & research",
+   "cat": "amr",
+   "date": "2026-12-07T14:41:08+00:00",
+   "summary": "Environment Critical To Combating Antimicrobial Resistance – Lawal News Agency of Nigeria",
+   "domain": "nannews.ng",
+   "inhoud": 0,
+   "score": 2,
+   "gnews": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNU3RGMGdaMnk4ZnBMVTNELVZPQ1N6YkQzWTJWc0w1WEphc2hDcDdteEp0THdxUmM2VXdHOXNZbmpURHpuY0EzUm9TYjlWdHpfb2tBQUdsOTJjREtzWHBmb0lod3RxUGUxT04tWmo2ZDBwT3lnalQtZ3ZkQmdZcm0tYjNoaWstR1JFaXc3UQ?oc=5"
+  },
+  {
+   "title": "Global collaboration drives efforts to turn AI innovation into better healthcare",
+   "url": "https://www.openaccessgovernment.org/global-collaboration-drives-efforts-to-turn-ai-innovation-into-better-healthcare/217197/",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-07T14:33:28+00:00",
+   "summary": "The initiative is jointly convened by the International Telecommunication Union (ITU), the World Health Organisation (WHO) and the World Intellectual ...",
+   "domain": "openaccessgovernment.org",
+   "inhoud": 7,
+   "score": 1,
+   "lead": "https://www.who.int/news/item/07-12-2026-advancing-ai-for-health--from-innovation-to-impact-through-global-collaboration"
+  },
+  {
+   "title": "New grant to fund biosensor that could track HIV biomarkers, treatment response",
+   "url": "https://www.psu.edu/news/engineering/story/new-grant-fund-biosensor-could-track-hiv-biomarkers-treatment-response",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-07T14:31:06+00:00",
+   "summary": "... World Health Organization . Progress in HIV treatment and vaccine research has made the disease both preventable and manageable, according to ...",
+   "domain": "psu.edu",
+   "inhoud": 6,
+   "score": 9
+  },
+  {
+   "title": "Beyond vaccination: Protecting children from multiple health threats in eastern Syria - Unicef",
+   "url": "https://www.unicef.org/syria/stories/beyond-vaccination-protecting-children-multiple-health-threats-eastern-syria",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-07T14:30:25+00:00",
+   "summary": "In response to the outbreak, UNICEF, working closely with the World Health Organization (WHO), is supporting the Ministry of Health to reach children ...",
+   "domain": "unicef.org",
+   "inhoud": 7,
+   "score": 14
+  },
+  {
+   "title": "Why Africa’s solar development rule books need an overhaul",
+   "url": "https://www.devex.com/news/why-africa-s-solar-development-rule-books-need-an-overhaul-113995",
+   "src": "Devex Global Health",
+   "feed": "Devex Global Health",
+   "cat": "news",
+   "date": "2026-12-07T14:22:12+00:00",
+   "summary": "Africa’s solar power ambitions are running up against a familiar set of challenges: costly financing, inadequate infrastructure, and unpredictable government policies.",
+   "domain": "devex.com",
+   "inhoud": 0,
+   "score": 5
+  },
+  {
+   "title": "Nigeria Declared Ebola-Free: A Victory for Preparedness and Continental Solidarity",
+   "url": "https://africacdc.org/news-item/nigeria-declared-ebola-free-a-victory-for-preparedness-and-continental-solidarity/",
+   "src": "Africa CDC",
+   "feed": "Africa CDC",
+   "cat": "global",
+   "date": "2026-12-07T14:22:02+00:00",
+   "summary": "Addis Ababa, Ethiopia | 7 December 2026 The Africa Centres for Disease Control and Prevention (Africa CDC) congratulates the Government and people of Nigeria on the successful containment of the imported Bundibugyo Ebola virus disease case and the declaration of the country as Ebola-free on 7th Dece",
+   "domain": "africacdc.org",
+   "inhoud": 9,
+   "score": 12,
+   "also": [
+    {
+     "src": "bbc.com",
+     "title": "Nigeria declared free of Ebola after 42-day monitoring period - BBC",
+     "url": "https://www.bbc.com/news/articles/c8e39dwndrelo"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "title": "WHO and UNU Global Health sign memorandum of understanding on climate-resilient ...",
+   "url": "https://www.emro.who.int/media/news/who-and-unu-global-health-sign-memorandum-of-understanding-on-climate-resilient-health-systems-in-the-eastern-mediterranean-region.html",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-07T14:21:38+00:00",
+   "summary": "Cairo, Egypt, 7 December 2026 – The World Health Organization (WHO), through its Regional Office for the Eastern Mediterranean, and the United ...",
+   "domain": "emro.who.int",
+   "inhoud": 13,
+   "score": 20
+  },
+  {
+   "title": "Gaza: Water systems are collapsing under Israeli restrictions and destruction",
+   "url": "https://www.msf.org/gaza-water-systems-are-collapsing-under-israeli-restrictions-and-destruction",
+   "src": "MSF",
+   "feed": "MSF",
+   "cat": "emerg",
+   "date": "2026-12-07T14:10:10+00:00",
+   "summary": "In Gaza, Palestine, more than three years of destruction, as well as Israeli restrictions, have halted the ability to produce and distribute water.",
+   "domain": "msf.org",
+   "inhoud": 0,
+   "score": 2
+  },
+  {
+   "title": "STAT+: Pharmalittle: We’re reading about Sanofi ‘lagging,’ GLP-1 telehealth firms cutting corners, and more",
+   "url": "https://www.statnews.com/pharmalot/2026/12/07/sanofi-is-lagging-glp1-telehealth-firms-cutting-corners/?utm_campaign=rss",
+   "src": "STAT News",
+   "feed": "STAT News",
+   "cat": "news",
+   "date": "2026-12-07T14:00:12+00:00",
+   "summary": "Sanofi is \"lagging,” according to Paulo Fontoura, who took over R&D operations three months ago",
+   "domain": "statnews.com",
+   "inhoud": -6,
+   "score": -5
+  },
+  {
+   "title": "Nepal’s floods expose the gaps left by USAID cuts",
+   "url": "https://www.devex.com/news/nepal-s-floods-expose-the-gaps-left-by-usaid-cuts-113940",
+   "src": "Devex Global Health",
+   "feed": "Devex Global Health",
+   "cat": "news",
+   "date": "2026-12-07T13:51:50+00:00",
+   "summary": "As Nepalese communities recover from the deadly floods, the loss of USAID is being felt in the lack of emergency WASH facilities and the climbing rates of malnutrition.",
+   "domain": "devex.com",
+   "inhoud": 8,
+   "score": 13
+  },
+  {
+   "title": "Mental Health in Argentina: Reforms Advance, Liberties Retreat - Petrie-Flom Center",
+   "url": "https://petrieflom.law.harvard.edu/2026/12/07/mental-health-in-argentina-reforms-advance-liberties-retreat/",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-07T13:51:20+00:00",
+   "summary": "Argentina's reform moves away from both positions and brings back the logic of dangerousness, questioned even by the World Health Organization ...",
+   "domain": "petrieflom.law.harvard.edu",
+   "inhoud": 4,
+   "score": 7
+  },
+  {
+   "title": "State of Health Financing Globally 2026 - World Health Organization (WHO)",
+   "url": "https://www.who.int/news-room/events/detail/2026/12/12/default-calendar/stateofhealthfinancingprelaunch",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-07T13:50:02+00:00",
+   "summary": "Government revenue growth is falling behind GDP, debt-service costs are rising, and the priority for health in budgets remains low in many lower- ...",
+   "domain": "who.int",
+   "inhoud": 10,
+   "score": 17
+  },
+  {
+   "title": "OECD aid committee will seek outside consultation on all new policies",
+   "url": "https://www.devex.com/news/oecd-aid-committee-will-seek-outside-consultation-on-all-new-policies-114034",
+   "src": "Devex Global Health",
+   "feed": "Devex Global Health",
+   "cat": "news",
+   "date": "2026-12-07T13:33:39+00:00",
+   "summary": "The Development Assistance Committee has agreed to seek external input on all new policy products and change how it assesses countries for graduation from aid eligibility. Its members will retain the final say.",
+   "domain": "devex.com",
+   "inhoud": 0,
+   "score": 5
+  },
+  {
+   "title": "Tinubu orders annual reports on Nigeria’s antimicrobial resistance response",
+   "url": "https://www.premiumtimesng.com/health/health-interviews/930727-tinubu-orders-annual-reports-on-nigerias-antimicrobial-resistance-response.html",
+   "src": "Premium Times Nigeria",
+   "feed": "AMR policy & research",
+   "cat": "amr",
+   "date": "2026-12-07T13:30:00+00:00",
+   "summary": "Tinubu orders annual reports on Nigeria’s antimicrobial resistance response Premium Times Nigeria",
+   "domain": "premiumtimesng.com",
+   "inhoud": 0,
+   "score": 2,
+   "gnews": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUTJUQ2JKUjYtdEpySjVBTDhDSkp2YjVCMlJ1cTFiR0gwM243ZWtjQ29kQ2xTMDZ3R0NBQ09DREUtR3V1UUI3M3p5UXEwS0hUNXgzOGpnZVMxYkcwYVAtZ0t3di16bWJTYzVLbFc1SDZIMTB1Q094QlVwVzhKZkFEcXU3NnpWMzNvb25mYWN4VGEzTGhCSm9qa3phQTItRTVmWnRrWFVJT2U0NUpXMnRlS05lQmp1blBYTV9LanBZa25TdWl1aWtBQTRsNFhMMF9tNWRDYzh2QUZvZw?oc=5"
+  },
+  {
+   "title": "Operational readiness toolkit for filovirus disease outbreaks, including Bundibugyo, Ebola ...",
+   "url": "https://www.who.int/publications/i/item/9789240126893",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2026-12-07T13:29:48+00:00",
+   "summary": "Health emergency appeals · International Health Regulations · Independent Oversight and Advisory Committee · Data at WHO · Data hub · Global Health ...",
+   "domain": "who.int",
+   "inhoud": 22,
+   "score": 29
+  },
+  {
+   "title": "NY extends measles state of emergency after child's death: What to know",
+   "url": "https://www.democratandchronicle.com/story/news/2026/12/07/ny-measles-outbreak-state-emergency-vaccine-rules/93125616007/",
+   "src": "Health Emergency",
+   "feed": "Health Emergency",
+   "cat": "emerg",
+   "date": "2026-12-07T13:26:12+00:00",
+   "summary": "The updated executive order allows licensed midwives to administer MMR vaccines to patients under a non-patient-specific order without medical ...",
+   "domain": "democratandchronicle.com",
+   "inhoud": 6,
+   "score": 6
+  },
+  {
+   "title": "What counts as a measles death? An update today should align federal and state totals",
+   "url": "https://www.cnn.com/2026/12/07/health/measles-death-definition",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2026-12-07T13:15:27+00:00",
+   "summary": "Global health : She said Mexico and Guatemala had also seen surges of measles cases. “This is not a United States issue. This is a global health ...",
+   "domain": "cnn.com",
+   "inhoud": 4,
+   "score": 4
+  },
+  {
+   "title": "DEA limits kratom derivatives nationally",
+   "url": "https://www.statnews.com/2026/12/07/health-news-dea-limits-kratom-derivatives-nationally/?utm_campaign=rss",
+   "src": "STAT News",
+   "feed": "STAT News",
+   "cat": "news",
+   "date": "2026-12-07T13:07:22+00:00",
+   "summary": "Federal officials have temporarily designated kratom derivatives 7-OH and MGPI as Schedule I substances when over a certain threshold in a product.",
+   "domain": "statnews.com",
+   "inhoud": 0,
+   "score": 1
+  },
+  {
+   "title": "Buffett Billions: An Opportunity To Redefine Global Philanthropy And Advance The Right To Health",
+   "url": "https://healthpolicy-watch.news/buffett-billions-provide-opportunity/",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-07T13:06:46+00:00",
+   "summary": "The World Health Organisation has reported that funding cuts have reduced critical services by up to 70% in some countries. These include maternal ...",
+   "domain": "healthpolicy-watch.news",
+   "inhoud": 10,
+   "score": 16
+  },
+  {
+   "title": "Advancing AI for health: from innovation to impact through global collaboration",
+   "url": "https://www.who.int/news/item/07-12-2026-advancing-ai-for-health--from-innovation-to-impact-through-global-collaboration",
+   "src": "WHO News",
+   "feed": "WHO News",
+   "cat": "who",
+   "date": "2026-12-07T13:00:00+00:00",
+   "summary": "",
+   "domain": "who.int",
+   "inhoud": 6,
+   "score": 10,
+   "also": [
+    {
+     "src": "openaccessgovernment.org",
+     "title": "Global collaboration drives efforts to turn AI innovation into better healthcare",
+     "url": "https://www.openaccessgovernment.org/global-collaboration-drives-efforts-to-turn-ai-innovation-into-better-healthcare/217197/"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "title": "New Covid variant Perijove spreads to 24 countries: What to know - Gulf News",
+   "url": "https://gulfnews.com/world/americas/new-covid-variant-perijove-spreads-to-24-countries-what-to-know-1.500774317",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2026-12-07T12:59:50+00:00",
+   "summary": "The World Health Organisation (WHO) designated PJ.2.1 as a ... However, the global health body said that, based on available evidence ...",
+   "domain": "gulfnews.com",
+   "inhoud": 5,
+   "score": 8
+  },
+  {
+   "title": "Ebola, bombs, and migrants: Joanne Liu's reality check on governments' security obsession ...",
+   "url": "https://www.hilltimes.com/2026/12/07/ebola-bombs-and-migrants-dr-joanne-lius-thesis-on-governments-security-obsession-and-global-health-impact/528422/",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2026-12-07T12:57:22+00:00",
+   "summary": "Ebola, bombs, and migrants: Joanne Liu's reality check on governments' security obsession and global health impact. When governments in wealthy ...",
+   "domain": "hilltimes.com",
+   "inhoud": 4,
+   "score": 4
+  },
+  {
+   "title": "Hospitals weigh the side effects of AI adoption - Financial Times",
+   "url": "https://www.ft.com/content/bbf248ce-bf89-4242-b67f-9ff09f9eb90a?syn-25a6b1a6=1",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2026-12-07T12:32:20+00:00",
+   "summary": "Sarah Neville, Global Health Editor. Published December 6 2026. Jump to ... The Frank Gehry-designed Cleveland Clinic Lou Ruvo Center for Brain Health ...",
+   "domain": "ft.com",
+   "inhoud": 4,
+   "score": 9
+  },
+  {
+   "title": "Devex Newswire: Buffett's imprint on a new generation of billionaires",
+   "url": "https://www.devex.com/news/devex-newswire-buffett-s-imprint-on-a-new-generation-of-billionaires-114045",
+   "src": "Devex Global Health",
+   "feed": "Devex Global Health",
+   "cat": "news",
+   "date": "2026-12-07T12:32:16+00:00",
+   "summary": "Plus, USAID’s former leaders have a message about the \"USAID files.\"",
+   "domain": "devex.com",
+   "inhoud": 0,
+   "score": 5
+  },
+  {
+   "title": "Gates Foundation puts USD 9.6m behind Immorna's maternal RSV vaccine trials - AllSci",
+   "url": "https://allsci.com/news/biotech/rsv-vaccine-gates-foundation-awards-usd-96m-to/",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2026-12-07T12:25:19+00:00",
+   "summary": "BusinessFlagship Pioneering and Gates Foundation launch USD 25 million global health unitNov 12, 2026 · DevelopmentModerna takes RSV/hMPV vaccine ...",
+   "domain": "allsci.com",
+   "inhoud": 8,
+   "score": 8
+  },
+  {
+   "title": "[Articles] Safety of the RTS,S/AS01E malaria vaccine under routine use in Ghana, Kenya, and Malawi: final results from the EPI-MAL-003 phase 4 cohort event-monitoring study",
+   "url": "https://www.thelancet.com/journals/langlo/article/PIIS2214-109X(26)00297-4/fulltext?rss=yes",
+   "src": "Lancet Global Health",
+   "feed": "Lancet Global Health",
+   "cat": "journal",
+   "date": "2026-12-07T12:15:18+00:00",
+   "summary": "RTS,S/AS01E demonstrated an acceptable safety profile after full vaccination, with no evidence of increased risk for adverse events of special interest, meningitis, cerebral malaria, or mortality. These findings support continued use of RTS,S/AS01E within routine immunisation programmes.",
+   "domain": "thelancet.com",
+   "inhoud": 12,
+   "score": 16
+  },
+  {
+   "title": "Nigeria declared free of Ebola after 42-day monitoring period - BBC",
+   "url": "https://www.bbc.com/news/articles/c8e39dwndrelo",
+   "src": "Health Emergency",
+   "feed": "Health Emergency",
+   "cat": "emerg",
+   "date": "2026-12-07T12:07:31+00:00",
+   "summary": "... health workers. Nigeria detected its first Ebola case in more than a decade in October, triggering an emergency public health response. The ...",
+   "domain": "bbc.com",
+   "inhoud": 4,
+   "score": 9,
+   "lead": "https://africacdc.org/news-item/nigeria-declared-ebola-free-a-victory-for-preparedness-and-continental-solidarity/"
+  },
+  {
+   "title": "Addressing antimicrobial resistance",
+   "url": "https://afro.who.int/media-centre/video/addressing-antimicrobial-resistance",
+   "src": "WHO | Regional Office for Africa",
+   "feed": "AMR policy & research",
+   "cat": "amr",
+   "date": "2026-12-07T11:43:24+00:00",
+   "summary": "Addressing antimicrobial resistance WHO | Regional Office for Africa",
+   "domain": "afro.who.int",
+   "inhoud": 4,
+   "score": 10,
+   "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNa1ExcGxlUWRWeGxtQ2RQQkpMRHMyMEJuTUtGc0MtcVAteDNyRVJOb2hCUEhzaTQ3R0tjMG9ZRTVybUJBZTJ2dkthRGlVbWhJeUNYTTVCeUV4dUtHV3JDVnk2dGNaOXBtakZjOGVQSnlLUmx2QkxKM0JFSjF3V3hnag?oc=5"
+  },
+  {
+   "title": "How Wisconsin parents of infants can navigate measles outbreak - WPR",
+   "url": "https://www.wpr.org/news/how-to-handle-measles-outbreak-wisconsin",
+   "src": "Health Emergency",
+   "feed": "Health Emergency",
+   "cat": "emerg",
+   "date": "2026-12-07T11:34:59+00:00",
+   "summary": "Children's Health , Health , News ... For parents of sick kids this winter, Hennessy recommends avoiding urgent care and the emergency room unless it is a ...",
+   "domain": "wpr.org",
+   "inhoud": 10,
+   "score": 10
+  },
+  {
+   "title": "Special edition: Why care systems are the missing link in climate resilience",
+   "url": "https://www.devex.com/news/special-edition-why-care-systems-are-the-missing-link-in-climate-resilience-114012",
+   "src": "Devex Global Health",
+   "feed": "Devex Global Health",
+   "cat": "news",
+   "date": "2026-12-07T11:00:28+00:00",
+   "summary": "Three experts working at the intersection of climate and care talk to Devex’s Kate Warren about what climate adaptation actually looks like and why funding care systems and developing climate-resilient policies go hand in hand.",
+   "domain": "devex.com",
+   "inhoud": 0,
+   "score": 5
+  },
+  {
+   "title": "DNDi and MMV launch reproductive toxicology research collaboration",
+   "url": "https://dndi.org/news/2026/dndi-and-mmv-launch-reproductive-toxicology-research-collaboration/",
+   "src": "DNDi",
+   "feed": "DNDi",
+   "cat": "ntd",
+   "date": "2026-12-07T10:52:42+00:00",
+   "summary": "The collaboration will share molecules and reproductive toxicology data to test pre-clinical in vitro tools",
+   "domain": "dndi.org",
+   "inhoud": -4,
+   "score": -1
+  },
+  {
+   "title": "Frontiers | Suspected sporadic zoonotic spillover of mpox in northeastern Côte d'Ivoire",
+   "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1979753/full",
+   "src": "Health Emergency",
+   "feed": "Health Emergency",
+   "cat": "emerg",
+   "date": "2026-12-07T10:49:00+00:00",
+   "summary": "Emergency Preparedness and Response Program, World Health Organization - Regional Office for Africa, Brazzaville, Republic of Congo.",
+   "domain": "frontiersin.org",
+   "inhoud": 17,
+   "score": 20
+  },
+  {
+   "title": "Employment, Social Policy, Health and Consumer Affairs Council (Social policy), 28 June 2027",
+   "url": "https://www.consilium.europa.eu/en/meetings/epsco/2027/06/28/",
+   "src": "Council, European Union",
+   "feed": "Council of the EU (health)",
+   "cat": "eu",
+   "date": "2026-12-07T10:18:49+00:00",
+   "summary": "Employment, Social Policy, Health and Consumer Affairs Council (Social policy), 28 June 2027 Council, European Union",
+   "domain": "consilium.europa.eu",
+   "fallback": true,
+   "inhoud": 0,
+   "score": 5,
+   "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JaU5TMlJMbkktcjhFSGMxcHV5ZzJabXNVcEp4bXcyY1djS2xVdnFTMkxxbXhUbGpJeWpTOURWQkRVNENlcWxxVmNnSkF4akZtZjNuR21mblZ0VnVzdmc4bGd3T1NucDNuY1B2OHV3?oc=5"
+  },
+  {
+   "title": "Press Release : Nigeria hosts Africa’s first global ministerial conference on AMR",
+   "url": "https://www.afro.who.int/countries/nigeria/news/press-release-nigeria-hosts-africas-first-global-ministerial-conference-amr",
+   "src": "WHO Africa",
+   "feed": "WHO Africa",
+   "cat": "who",
+   "date": "2026-12-07T10:03:56+00:00",
+   "summary": "Press Release : Nigeria hosts Africa’s first global ministerial conference on AMR ochembac@who.int Mon, 07/12/2026 - 11:03 07 December 2026",
+   "domain": "afro.who.int",
+   "inhoud": 12,
+   "score": 15,
+   "also": [
+    {
+     "src": "TVC News",
+     "title": "Nigeria Hosts Africa’s First Global Ministerial Conference on Antimicrobial Resistance",
+     "url": "https://www.tvcnews.tv/nigeria-hosts-africas-first-global-ministerial-conference-on-antimicrobial-resistance/"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "title": "Food systems are more productive and vulnerable than ever, FAO says",
+   "url": "https://www.devex.com/news/food-systems-are-more-productive-and-vulnerable-than-ever-fao-says-114035",
+   "src": "Devex Global Health",
+   "feed": "Devex Global Health",
+   "cat": "news",
+   "date": "2026-12-07T09:53:05+00:00",
+   "summary": "The past 25 years have seen a major shift in food systems, which are producing more than ever while remaining vulnerable to climate and other shocks. A look into FAO's 2026 State of Food and Agriculture report.",
+   "domain": "devex.com",
+   "inhoud": 0,
+   "score": 5
+  },
+  {
+   "title": "[Articles] Effectiveness of the RTS,S/AS01E malaria vaccine under routine use in Ghana, Kenya, and Malawi: final results from the EPI-MAL-003 phase 4 cohort event-monitoring study",
+   "url": "https://www.thelancet.com/journals/langlo/article/PIIS2214-109X(26)00298-6/fulltext?rss=yes",
+   "src": "Lancet Global Health",
+   "feed": "Lancet Global Health",
+   "cat": "journal",
+   "date": "2026-12-07T09:41:40+00:00",
+   "summary": "Under routine programmatic implementation, RTS,S/AS01E vaccination provides sustained real-world protection against malaria and malaria-related complications among children younger than 5 years.",
+   "domain": "thelancet.com",
+   "inhoud": 10,
+   "score": 14
+  },
+  {
+   "title": "[Series] The effects of weaponising water, sanitation, and hygiene on communicable diseases",
+   "url": "https://www.thelancet.com/journals/langlo/article/PIIS2214-109X(26)00289-5/fulltext?rss=yes",
+   "src": "Lancet Global Health",
+   "feed": "Lancet Global Health",
+   "cat": "journal",
+   "date": "2026-12-07T09:30:02+00:00",
+   "summary": "The weaponisation of water, sanitation, and hygiene (WASH) services has become a mainstay in armed conflicts despite ostensible protections under international humanitarian law. This deliberate strategy, which includes (but is not restricted to) attacks on infrastructure, intentional contamination, ",
+   "domain": "thelancet.com",
+   "inhoud": 5,
+   "score": 9
+  },
+  {
+   "title": "[Series] Compounding risks: conflict, forced displacement, and infectious diseases",
+   "url": "https://www.thelancet.com/journals/langlo/article/PIIS2214-109X(26)00284-6/fulltext?rss=yes",
+   "src": "Lancet Global Health",
+   "feed": "Lancet Global Health",
+   "cat": "journal",
+   "date": "2026-12-07T09:30:02+00:00",
+   "summary": "Armed conflict amplifies the risk of infectious disease(s) through multiple pathways, transforming the ecology in which outbreaks occur. Conflicts intersect with global polycrises, which coalesce with political, demographic, economic, and environmental instability. These factors compound existing, c",
+   "domain": "thelancet.com",
+   "inhoud": 8,
+   "score": 12
+  },
+  {
+   "title": "Opinion: Six governors: ‘The federal government has abdicated its responsibility’ on measles",
+   "url": "https://www.statnews.com/2026/12/07/measles-outbreaks-response-governors-california-connecticut-new-jersey-north-carolina-delaware/?utm_campaign=rss",
+   "src": "STAT News",
+   "feed": "STAT News",
+   "cat": "news",
+   "date": "2026-12-07T09:30:00+00:00",
+   "summary": "“The federal government abdicated its responsibility” on measles, six governors write.",
+   "domain": "statnews.com",
+   "inhoud": 4,
+   "score": 5
+  },
+  {
+   "title": "Opinion: Baby diapers are preventive care. Medicaid should cover them",
+   "url": "https://www.statnews.com/2026/12/07/medicaid-baby-diapers-coverage-preventive-care/?utm_campaign=rss",
+   "src": "STAT News",
+   "feed": "STAT News",
+   "cat": "news",
+   "date": "2026-12-07T09:30:00+00:00",
+   "summary": "“At wholesale prices, a full year of diapers for a single child runs at about $800,” writes Arsella Burton.",
+   "domain": "statnews.com",
+   "inhoud": -6,
+   "score": -5
+  },
+  {
+   "title": "Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors",
+   "url": "https://www.statnews.com/2026/12/07/medical-school-ai-future-doctors-training/?utm_campaign=rss",
+   "src": "STAT News",
+   "feed": "STAT News",
+   "cat": "news",
+   "date": "2026-12-07T09:30:00+00:00",
+   "summary": "“I am a cautious optimist about the future benefits of AI for medical education and care,” writes Jeffrey Flier.",
+   "domain": "statnews.com",
+   "inhoud": 4,
+   "score": 5
+  },
+  {
+   "title": "STAT+: Inside Ro and Weight Watchers, race for profits is putting patients at risk, clinicians say",
+   "url": "https://www.statnews.com/2026/12/07/inside-ro-weight-watchers-glp1-profits-vs-patient-care/?utm_campaign=rss",
+   "src": "STAT News",
+   "feed": "STAT News",
+   "cat": "news",
+   "date": "2026-12-07T09:30:00+00:00",
+   "summary": "Two of the most well-known GLP-1 telehealth companies have been cutting costs and loosening clinical standards, current and former clinicians say.",
+   "domain": "statnews.com",
+   "inhoud": -6,
+   "score": -5
+  },
+  {
+   "title": "STAT+: Sanofi races to reinvent itself — and win back investor confidence — as patent cliff looms",
+   "url": "https://www.statnews.com/2026/12/07/sanofi-research-development-chief-paulo-fontoura-interview/?utm_campaign=rss",
+   "src": "STAT News",
+   "feed": "STAT News",
+   "cat": "news",
+   "date": "2026-12-07T09:30:00+00:00",
+   "summary": "Sanofi’s recent purchase of the biotech Insmed was a sign that the company, facing pressure to reinvent itself, means business.",
+   "domain": "statnews.com",
+   "inhoud": -9,
+   "score": -8
+  },
+  {
+   "title": "Humanitarians seek $37 billion for aid operations in 2027",
+   "url": "https://news.un.org/en/story/2026/12/1168943",
+   "src": "UN News",
+   "feed": "UN News Health",
+   "cat": "who",
+   "date": "2026-12-07T09:10:37+00:00",
+   "summary": "Humanitarians seek $37 billion for aid operations in 2027 UN News",
+   "domain": "news.un.org",
+   "fallback": true,
+   "inhoud": 0,
+   "score": 5,
+   "gnews": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE56MXZBUXpySzJLVElWcVExV1ZwQndZUkhlOGJoZWo5QzdTMi1hVVpaUlF4ZDZIUUdBajBkY3Q2a19xUjlKOWQtd2x0S3UtcnZncWN5a1E4WQ?oc=5"
+  },
+  {
+   "title": "Missive from Addis: Political Leadership Welcome, But Preserve Science [Guest Essay]",
+   "url": "https://newsletter.genevahealthfiles.com/missive-from-addis-political-leadership-welcome-but-preserve-science-guest-essay/",
+   "src": "Geneva Health Files",
+   "feed": "Geneva Health Files",
+   "cat": "policy",
+   "date": "2026-12-07T08:59:20+00:00",
+   "summary": "Newsletter Edition #406 [The Files Brief] Subscribe Now! Readers, I am very pleased to bring you today's guest essay, that takes a critical look at the recently concluded Conference on Public Health in Africa in Addis Ababa. Luchuo Engelbert Bain, an African global health scholar, celebrates the",
+   "domain": "newsletter.genevahealthfiles.com",
+   "inhoud": 4,
+   "score": 8
+  },
+  {
+   "title": "Devex Debrief: USAID files and the fallout",
+   "url": "https://www.devex.com/news/devex-debrief-usaid-files-and-the-fallout-114030",
+   "src": "Devex Global Health",
+   "feed": "Devex Global Health",
+   "cat": "news",
+   "date": "2026-12-07T08:58:09+00:00",
+   "summary": "The release of the \"USAID files\" has ignited another firestorm around the agency's work — while democracy and rights advocates brace for further disclosures.",
+   "domain": "devex.com",
+   "inhoud": 0,
+   "score": 5
+  },
+  {
+   "title": "Studies Associate Port Proximity With Aquatic Antimicrobial Resistance, Perspective Review Finds",
+   "url": "https://bioengineer.org/studies-associate-port-proximity-with-aquatic-antimicrobial-resistance-perspective-review-finds/",
+   "src": "Bioengineer.org",
+   "feed": "AMR policy & research",
+   "cat": "amr",
+   "date": "2026-12-07T07:45:46+00:00",
+   "summary": "Studies Associate Port Proximity With Aquatic Antimicrobial Resistance, Perspective Review Finds Bioengineer.org",
+   "domain": "bioengineer.org",
+   "inhoud": 0,
+   "score": -4,
+   "gnews": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNmhiTVpPTmRkMzdKa1VrWGo2aWdlNnp4QzNtVThiVndzYmlMekNCVTBBX1ZyNWNVZVN0SWdrem1WcGE3cE5fZ3kxNGRKWmo3dVc2ay1LdW43VE54eVVvcGUwb2ZPLVgtUFhzRXFsQ2JyTmViMmR4NTJXUUFicVdXOWhWX2kzM2R2RmxjTExBX202dzc0VElZaUprT0RheldRbW5iY0tuQkdhUGRaMjVKN19RMTFwS2xPenRyOA?oc=5"
+  },
+  {
+   "title": "Traditional medicine experts chart path for stronger evidence and regulation at WHO advisory meeting",
+   "url": "https://www.who.int/news/item/07-12-2026-traditional-medicine-experts-chart-path-for-stronger-evidence-and-regulation-at-who-advisory-meeting",
+   "src": "WHO News",
+   "feed": "WHO News",
+   "cat": "who",
+   "date": "2026-12-07T06:00:00+00:00",
+   "summary": "",
+   "domain": "who.int",
+   "inhoud": 6,
+   "score": 10
+  },
   {
    "title": "‘Time is not on our side,’ industry warns ahead of pharma rules roll out",
    "url": "https://www.rapporteur.com/news/time-is-not-on-our-side-industry-warns-ahead-of-pharma-rules-roll-out/",
@@ -602,7 +1271,8 @@
    "domain": "tvcnews.tv",
    "inhoud": 2,
    "score": 4,
-   "gnews": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLWpvWGRVNTJQNDVVRzRVZEIwdmpXcmRGZGxkdk5UQldYT2hJcDZ0aXZ2bXBnODl0d3c2Q2FJRmkwQksyaGVScU54VHV5eHdQNDFPU2pTQzVTMjlnbFZ3eUQ1RVk0TUl1YzVCbkw1S0Q3VzUyS21TcDQ3R0ZVcEVfdllJdEtZRmI1Tlc1MU14VXVHSGRpd3NvUGhOYlVJRmUyNVk1X05uR1liLU9xclE?oc=5"
+   "gnews": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLWpvWGRVNTJQNDVVRzRVZEIwdmpXcmRGZGxkdk5UQldYT2hJcDZ0aXZ2bXBnODl0d3c2Q2FJRmkwQksyaGVScU54VHV5eHdQNDFPU2pTQzVTMjlnbFZ3eUQ1RVk0TUl1YzVCbkw1S0Q3VzUyS21TcDQ3R0ZVcEVfdllJdEtZRmI1Tlc1MU14VXVHSGRpd3NvUGhOYlVJRmUyNVk1X05uR1liLU9xclE?oc=5",
+   "lead": "https://www.afro.who.int/countries/nigeria/news/press-release-nigeria-hosts-africas-first-global-ministerial-conference-amr"
   },
   {
    "title": "Mandatory HIV testing for travellers does not protect public health – WHO and UNAIDS",
@@ -627,18 +1297,6 @@
    "domain": "devpolicy.org",
    "inhoud": 9,
    "score": 9
-  },
-  {
-   "title": "Wellcome $2.5M Leishmaniasis Grant to Ohio State - CASRAI",
-   "url": "https://casrai.org/news/wellcome-trust-ohio-state-east-africa-leishmaniasis-grant-2026",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-06T20:07:27+00:00",
-   "summary": "Global Health Innovative Technology (GHIT) Fund, Wellcome Trust, Gennova Biopharmaceuticals, Nagasaki University, partner sites. As detailed in ...",
-   "domain": "casrai.org",
-   "inhoud": 4,
-   "score": 4
   },
   {
    "title": "The United States is driving a public health emergency of international concern - The BMJ",
@@ -739,6 +1397,19 @@
    "lead": "https://www.usnews.com/news/world/articles/2026-12-06/two-workers-transporting-ebola-supplies-killed-in-congo-attack-whos-tedros-says"
   },
   {
+   "title": "Wellcome $2.5M Leishmaniasis Grant to Ohio State",
+   "url": "https://casrai.org/news/wellcome-trust-ohio-state-east-africa-leishmaniasis-grant-2026",
+   "src": "CASRAI",
+   "feed": "NTD news",
+   "cat": "ntd",
+   "date": "2026-12-06T17:07:27+00:00",
+   "summary": "Wellcome $2.5M Leishmaniasis Grant to Ohio State CASRAI",
+   "domain": "casrai.org",
+   "inhoud": 0,
+   "score": 2,
+   "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSVJxaTl3YTVsUmFhU093MzVoVE1lY1JjZlpieFhLOGktVnFmbFROSHc1RXRDb0VVSVVLWGFKNlQ1WnMtejljUUJUeDhzQnBDUFFnc3FiNTgwNEhURDJkZEM2akJfNkFpLTZybW53Snh2dGotUEdPWU1TNU9PRU9xeW1JMl9zcjhxMUYxYjFRaw?oc=5"
+  },
+  {
    "title": "Extensive Aorto-Splanchnic Arterial Thrombosis in a Patient With Intestinal Schistosomiasis: A Case Report",
    "url": "https://www.cureus.com/articles/540827-extensive-aorto-splanchnic-arterial-thrombosis-in-a-patient-with-intestinal-schistosomiasis-a-case-report",
    "src": "Cureus",
@@ -750,6 +1421,20 @@
    "inhoud": -8,
    "score": -12,
    "gnews": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOV2ZBMTV4WnlJWmt4T1FOOUtNNWJuVzROZG8yZV80SFpxMGZ5SjJCQjIyb25GTlhzdnJyV0xkblB1eURpRlpGYTNsOEVuWl8wT1NoRGUxb3lLRHZ6Y0xjenBudmRPZUJ4QjlOVnIyZnA5dkRXZ1A0UGZvUGFtdFNka0FhOVpTU2RjTzRvRzlKNktfV1o0LTd1MWVITlpyY0tYYmJLOXhLWW0yOVN5cXlrd3hyVm1zZHI3N1hVLVVrSXJUM1FCUUhtQU91ai1SM2pRZndTQ0xWeVZ2WFVs?oc=5"
+  },
+  {
+   "title": "Deadly fighting derails Ebola response in DR Congo",
+   "url": "https://news.un.org/en/story/2026/12/1168941",
+   "src": "UN News",
+   "feed": "UN News Health",
+   "cat": "who",
+   "date": "2026-12-06T14:16:37+00:00",
+   "summary": "Deadly fighting derails Ebola response in DR Congo UN News",
+   "domain": "news.un.org",
+   "fallback": true,
+   "inhoud": 5,
+   "score": 10,
+   "gnews": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TbWFzTTdiMGh3d0MybXFhRGJzeC0zSVV1eEI1cGZWSUotcXREY0RVb200X2V4X2NLNTN6ZjBSMU56QU1wOFNQZTVwYUZxV2dJaGdNYzdQTQ?oc=5"
   },
   {
    "title": "WHO reports deaths of 2 workers transporting Ebola supplies in DR Congo - Anadolu Ajansı",
@@ -1149,6 +1834,20 @@
    "score": 10
   },
   {
+   "title": "World News in Brief: Violence returns to DR Congo, Russian attacks in Ukraine, Soil Day chocolate alert",
+   "url": "https://news.un.org/en/story/2026/12/1168938",
+   "src": "UN News",
+   "feed": "UN News Health",
+   "cat": "who",
+   "date": "2026-12-05T21:00:00+00:00",
+   "summary": "World News in Brief: Violence returns to DR Congo, Russian attacks in Ukraine, Soil Day chocolate alert UN News",
+   "domain": "news.un.org",
+   "fallback": true,
+   "inhoud": 0,
+   "score": 5,
+   "gnews": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9acmp0dTBlanFGblNXOVBwT0lHLVJSTmVBSUZnVFM2VWh2NXNzbk9lVzVWSjJJVzRadUNMcl9FdjdGUUZLM0tFQ21xYk5hWFhBdEc3OFF4dw?oc=5"
+  },
+  {
    "title": "Indiana reports state's first measles-related death amid ongoing outbreak - The Guardian",
    "url": "https://www.theguardian.com/us-news/2026/dec/05/indiana-first-measles-death-outbreak",
    "src": "WHO Alert",
@@ -1312,6 +2011,20 @@
    "score": 8
   },
   {
+   "title": "‘Paralysed’ Security Council stalls UN chief election",
+   "url": "https://news.un.org/en/story/2026/12/1168937",
+   "src": "UN News",
+   "feed": "UN News Health",
+   "cat": "who",
+   "date": "2026-12-05T14:19:34+00:00",
+   "summary": "‘Paralysed’ Security Council stalls UN chief election UN News",
+   "domain": "news.un.org",
+   "fallback": true,
+   "inhoud": 0,
+   "score": 5,
+   "gnews": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5RZW44NjNWYkN2cTJxemgyZlNRb1VmRDNHV3VmZmk1Z1ZtT2ZOVEtHbHhqM0ZjdHktamZhcGg3YVlDQklfQThqeXFXVDNCdGxZaG9zWUdnSQ?oc=5"
+  },
+  {
    "title": "Indonesia: HIV treatment coverage jumps by nearly 50%",
    "url": "https://news.un.org/feed/view/en/story/2026/12/1168940",
    "src": "UN News - Global perspective Human stories",
@@ -1461,18 +2174,6 @@
    "score": 8
   },
   {
-   "title": "HIV Response: Renewed global action is urgently needed - ACTSA",
-   "url": "https://actsa.org/hiv-response-renewed-global-action-is-urgently-needed/",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-05T01:54:09+00:00",
-   "summary": "The World Health Organization (WHO) is urging renewed global efforts to tackle HIV, warning that the world remains off track to end the epidemic ...",
-   "domain": "actsa.org",
-   "inhoud": 8,
-   "score": 8
-  },
-  {
    "title": "Working Party of Veterinary Experts - Animal Health, 21 May 2015",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWktIQ3JaWURvSzJkWXBnbENicEtma2sxdTVNd0VORU9GSWhGQ1NwcXQtVEFabEVvcXRkdzZqZG1CN19sZDFOV0JabVp0UHhrbkhCenRVcTc4eWhnbE94dDBjbHdOVWVvQjRJRTJ1RDdYVVEweFl2SlE4SFBJZHZkTWstVnRnVm15b3RNaHdfVGxIdXRZUF92WG1yXzZTbFpQeTlxdUF1b0pnRlIwLTY1d1lHZjV0Wi11TTN4cXpIbmI?oc=5",
    "src": "Council, European Union",
@@ -1484,18 +2185,6 @@
    "fallback": true,
    "inhoud": 0,
    "score": 5
-  },
-  {
-   "title": "Consolidating institutions without consolidating the room - The Lancet",
-   "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02287-7/abstract",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-04T23:58:10+00:00",
-   "summary": "2. WHO. Reform of the global health architecture and the UN80 Initiative: a joint process to support reforms. World Health Organization , Report by the ...",
-   "domain": "thelancet.com",
-   "inhoud": 9,
-   "score": 14
   },
   {
    "title": "Low Supply and Uncertainty: Lenacapavir Challenges in Nigeria | Think Global Health",
@@ -1571,55 +2260,6 @@
    "lead": "https://www.news10.com/capitol/hochul-extends-measles-disaster/"
   },
   {
-   "title": "WHO external quality assurance scheme for malaria nucleic acid amplification testing ...",
-   "url": "https://www.who.int/publications/m/item/WHO-external-quality-scheme-for-malaria-naat-operational-manual-v3",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-04T21:36:49+00:00",
-   "summary": "Overview ; WHO Team. Malaria and Neglected Tropical Diseases (MNT) ; Editors. World Health Organization ; Number of pages. 31.",
-   "domain": "who.int",
-   "inhoud": 9,
-   "score": 16
-  },
-  {
-   "title": "New COVID variant Perijove spreading in NC. Symptoms, vaccine details",
-   "url": "https://www.citizen-times.com/story/news/health/2026/12/04/what-is-perijove-new-covid-variant-hits-nc-symptoms/93089580007/",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-04T20:35:44+00:00",
-   "summary": "... World Health Organization . Scientists are now examining whether Perijove's genetic changes give it an advantage over other COVID variants, how ...",
-   "domain": "citizen-times.com",
-   "inhoud": 4,
-   "score": 4
-  },
-  {
-   "title": "Second child dies of measles in New York, bringing nationwide death toll to 16",
-   "url": "https://www.nbcwashington.com/news/national-international/second-child-dies-measles-new-york/4191776/",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-04T20:32:57+00:00",
-   "summary": "... health officials said the child was unvaccinated. ... An independent commission of the Pan American Health Organization, the World Health Organization's ...",
-   "domain": "nbcwashington.com",
-   "inhoud": 4,
-   "score": 4,
-   "lead": "https://www.news10.com/capitol/hochul-extends-measles-disaster/"
-  },
-  {
-   "title": "Much of Gaza's healthcare system is destroyed. Thousands seek help abroad. - CSMonitor.com",
-   "url": "https://www.csmonitor.com/World/Middle-East/2026/1203/Much-of-Gaza-s-healthcare-system-is-destroyed.-Thousands-seek-help-abroad",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-04T20:27:21+00:00",
-   "summary": "... World Health Organization (WHO). That is fewer than 10 people per day. COGAT, the Israeli office coordinating civilian affairs in Gaza, says Hamas ...",
-   "domain": "csmonitor.com",
-   "inhoud": 4,
-   "score": 4
-  },
-  {
    "title": "5 HIV organizations lose funding by federal health agency despite worrying infection rates",
    "url": "https://www.cbc.ca/news/canada/manitoba/hiv-funding-pulled-phac-9.7447775",
    "src": "Health Emergency",
@@ -1670,11 +2310,6 @@
    "score": 9,
    "also": [
     {
-     "src": "nbcwashington.com",
-     "title": "Second child dies of measles in New York, bringing nationwide death toll to 16",
-     "url": "https://www.nbcwashington.com/news/national-international/second-child-dies-measles-new-york/4191776/"
-    },
-    {
      "src": "whec.com",
      "title": "Unvaccinated child dies from measles in Seneca County, health officials say - WHEC.com",
      "url": "https://www.whec.com/top-news/unvaccinated-child-dies-from-measles-in-seneca-county-health-officials-say/"
@@ -1685,7 +2320,7 @@
      "url": "https://www.latintimes.com/unvaccinated-child-dies-new-york-measles-outbreak-602300"
     }
    ],
-   "outlets": 4
+   "outlets": 3
   },
   {
    "title": "Organismos internacionales lanzan proyecto PIVOT para anticipar amenazas sanitarias y fortalecer la prevención de futuras pandemias en América Latina y el Caribe",
@@ -1771,18 +2406,6 @@
    "domain": "wbng.com",
    "inhoud": 4,
    "score": 4
-  },
-  {
-   "title": "Somali Cholera and Diarrhoea Cases Hit Yearly High as El Niño Flooding Worsens Outbreaks",
-   "url": "https://www.usnews.com/news/world/articles/2026-12-04/somali-cholera-and-diarrhoea-cases-hit-yearly-high-as-el-nino-flooding-worsens-outbreaks",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-04T18:05:25+00:00",
-   "summary": "... World Health Organization ‌said on Friday. Somalia recorded more than ‌2,500 cases of acute watery diarrhoea and suspected cholera last week, a ...",
-   "domain": "usnews.com",
-   "inhoud": 10,
-   "score": 13
   },
   {
    "title": "UK’s new aid model could require more work, just as FCDO cuts jobs",
@@ -1991,21 +2614,6 @@
     }
    ],
    "outlets": 2
-  },
-  {
-   "title": "Gaza: Suspected meningitis cases quadruple",
-   "url": "https://news.un.org/en/story/2026/12/1168934",
-   "src": "UN News",
-   "feed": "UN News Health",
-   "cat": "who",
-   "date": "2026-12-04T15:06:53+00:00",
-   "summary": "Gaza: Suspected meningitis cases quadruple UN News",
-   "domain": "news.un.org",
-   "fallback": true,
-   "inhoud": 0,
-   "score": 5,
-   "gnews": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1xWGNuY0ZZc2w0TWVaNlJGWGIxMEJ2bkRuYWtBVWl6Mmd6UWhHdWJ3VkFaQ1ZiQlkzX09sT1RzUmtKWE5xd0VjSmhkaWQtdGtMUEtUdU9jSQ?oc=5",
-   "lead": "https://news.un.org/feed/view/en/story/2026/12/1168934"
   },
   {
    "title": "Pharmaceuticals: antimicrobial resistance, Advanz Pharma promotes awareness at Simit conference (2)",
@@ -2633,30 +3241,6 @@
    "score": 9
   },
   {
-   "title": "New cases of HIV/AIDS, 2023 | Global Health | Our World in Data",
-   "url": "https://ourworldindata.org/grapher/global-health?health_area=infectious_diseases&indicator=hiv_aids&metric=incidence_rate&source=ihme",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-04T09:06:21+00:00",
-   "summary": "... Global Health . Health Area. Infectious diseases. Child health, Maternal health, Deaths and DALYs, Life expectancy, Vaccination coverage, Infectious ...",
-   "domain": "ourworldindata.org",
-   "inhoud": 14,
-   "score": 17
-  },
-  {
-   "title": "Death rate from HIV/AIDS | Global Health | Our World in Data",
-   "url": "https://ourworldindata.org/grapher/global-health?health_area=infectious_diseases&indicator=hiv_aids&metric=death_rate&source=who_ghe",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-04T09:05:54+00:00",
-   "summary": "An interactive visualization from Our World in Data.",
-   "domain": "ourworldindata.org",
-   "inhoud": 8,
-   "score": 11
-  },
-  {
    "title": "Chief Of Party - Global Fund Project",
    "url": "https://reliefweb.int/job/4241332/chief-party-global-fund-project",
    "src": "ReliefWeb",
@@ -2718,50 +3302,6 @@
    "inhoud": 6,
    "score": 8,
    "gnews": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN0J3UTVTa24yQzg5Z2V4ai14WTlNZi1sV1F3a1VIN2M1dDJBTmpWaU5EekptSW54SXQzRUdSUTFQZDJWVFNZbTMzZmZ3dUlqa0pWUWhQRmhMd2JFR0F4TWlfRDZJVUxDb2JEbGNyQmxYLXlCUEdVRE9oaklCaEp3VXd6YVVNSGhONEE3U0ROSHhZQ1RiQWxz?oc=5"
-  },
-  {
-   "title": "US must continue valuable leadership on global health - Bangor Daily News",
-   "url": "https://www.bangordailynews.com/2026/12/04/opinion/opinion-contributor/us-must-continue-valuable-leadership-on-global-health-joam40zk0w/",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-04T06:18:05+00:00",
-   "summary": "Sustained U.S. federal funding for global health programs, including immunizations and malaria prevention, is key to the economy and health of our ...",
-   "domain": "bangordailynews.com",
-   "inhoud": 8,
-   "score": 8
-  },
-  {
-   "title": "CDC outlines plan to regain U.S. measles elimination status | Honolulu Star-Advertiser",
-   "url": "https://www.staradvertiser.com/2026/12/03/breaking-news/cdc-outlines-plan-to-regain-u-s-measles-elimination-status/",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-04T04:12:28+00:00",
-   "summary": "... global health body last month revoked the designation due to widespread and long-lasting outbreaks of the virus across the country. Schwartz said ...",
-   "domain": "staradvertiser.com",
-   "inhoud": 13,
-   "score": 13,
-   "also": [
-    {
-     "src": "statnews.com",
-     "title": "CDC director says agency will release plan to regain U.S. measles elimination status",
-     "url": "https://www.statnews.com/2026/12/02/cdc-director-measles-elimination-status-remarks/?utm_campaign=rss"
-    }
-   ],
-   "outlets": 2
-  },
-  {
-   "title": "NVIDIA's Rory Kelleher: In Healthcare , AI Agents Head to the Bedside and the Bench",
-   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-04T04:08:06+00:00",
-   "summary": "... healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C.. Kelleher, global director of healthcare and life sciences at NVIDIA, opened ...",
-   "domain": "blogs.nvidia.com",
-   "inhoud": 4,
-   "score": 4
   },
   {
    "title": "[Comment] Post-osimertinib standard of care for EGFR-mutated non-small-cell lung cancer",
@@ -3412,11 +3952,11 @@
   {
    "title": "UN condemns drone strike on humanitarian guesthouse in Sudan",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWXzVjWno5Y080MXBBZnpia2h2b3BLdkRzLWdNa2cwTUJVVFRXNHYxTy14V0l5dTFMXzFQd1BqaE5LS1k2azQxWkJ0N19Bd1p2WUZ2MlViOA?oc=5",
-   "src": "Welcome to the United Nations",
+   "src": "UN News",
    "feed": "UN News Health",
    "cat": "who",
    "date": "2026-12-03T13:19:46+00:00",
-   "summary": "UN condemns drone strike on humanitarian guesthouse in Sudan Welcome to the United Nations",
+   "summary": "UN condemns drone strike on humanitarian guesthouse in Sudan UN News",
    "domain": "news.un.org",
    "fallback": true,
    "inhoud": 0,
@@ -3445,18 +3985,6 @@
    "domain": "afro.who.int",
    "inhoud": 4,
    "score": 7
-  },
-  {
-   "title": "Rising health care costs are not affecting states equally",
-   "url": "https://www.statnews.com/2026/12/03/health-news-rising-health-care-costs-are-not-affecting-states-equally/?utm_campaign=rss",
-   "src": "STAT News",
-   "feed": "STAT News",
-   "cat": "news",
-   "date": "2026-12-03T13:05:02+00:00",
-   "summary": "Americans' likelihood to feel the strain of health costs varies dramatically by the state they live in, polling finds. That gap could widen with coming state policies.",
-   "domain": "statnews.com",
-   "inhoud": 0,
-   "score": 1
   },
   {
    "title": "Time, Not Money: The Real Cost of Europe’s Readiness Gap in Alzheimer’s Disease",
@@ -3534,30 +4062,6 @@
    "gnews": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcmMyWXdKbUhza21oLWt4OEtFQVB6blhKVFRjSVFrR0wxanVsWGhreFphb3dHdjVxQ0xhdEl0RklaUEJSakdlaW9mMU93Yk9jNThlMGdiXzd0RkVLVVd5ZjA0d2owSWtpV3Q0X1Uwd1dwX0ZBLU9pb3dkWkNTQU9xRFZsNFF5ZW1xdVE?oc=5"
   },
   {
-   "title": "STAT+: Biogen reports mixed outcomes from trials of lupus drug",
-   "url": "https://www.statnews.com/2026/12/03/biogen-lupus-drug-litifilimab-trial-mixed-results/?utm_campaign=rss",
-   "src": "STAT News",
-   "feed": "STAT News",
-   "cat": "news",
-   "date": "2026-12-03T11:55:00+00:00",
-   "summary": "Biogen reported mixed outcomes from late-stage clinical trials evaluating an experimental immunology drug seen as an important growth driver.",
-   "domain": "statnews.com",
-   "inhoud": -6,
-   "score": -5
-  },
-  {
-   "title": "STAT+: The fragility of ImmunityBio’s brain tumor survival data",
-   "url": "https://www.statnews.com/2026/12/03/immunitybio-patrick-soon-shiong-cancer-therapy-trial/?utm_campaign=rss",
-   "src": "STAT News",
-   "feed": "STAT News",
-   "cat": "news",
-   "date": "2026-12-03T11:30:00+00:00",
-   "summary": "Billionaire physician Patrick Soon-Shiong, the majority owner of ImmunityBio, has a theory on his company's cancer treatment. A closer look raises questions.",
-   "domain": "statnews.com",
-   "inhoud": -6,
-   "score": -5
-  },
-  {
    "title": "[Corrections] Correction to Lancet Glob Health 2026; published online Oct 7. https://doi.org/10.1016/j.langlo.2026.104072",
    "url": "https://www.thelancet.com/journals/langlo/article/PIIS2214-109X(26)00291-3/fulltext?rss=yes",
    "src": "Lancet Global Health",
@@ -3620,28 +4124,18 @@
    "score": 20
   },
   {
-   "title": "STAT+: Fiji, measles, and vaccines: the investigations Democrats are launching into RFK Jr.",
-   "url": "https://www.statnews.com/2026/12/03/democrats-probe-rfk-jr-ethics-vaccines-measles/?utm_campaign=rss",
-   "src": "STAT News",
-   "feed": "STAT News",
-   "cat": "news",
-   "date": "2026-12-03T09:30:00+00:00",
-   "summary": "Democrats are gearing up for tough probes of RFK Jr. when they return to power.",
-   "domain": "statnews.com",
-   "inhoud": 2,
-   "score": 3
-  },
-  {
-   "title": "Opinion: It’s too early to declare victory against the Trump administration’s war on science",
-   "url": "https://www.statnews.com/2026/12/03/war-on-science-biomedical-research-budgets-politics/?utm_campaign=rss",
-   "src": "STAT News",
-   "feed": "STAT News",
-   "cat": "news",
-   "date": "2026-12-03T09:30:00+00:00",
-   "summary": "“The absence of a complete takeover of U.S. biomedical research should not be misunderstood for détente,” researchers write.",
-   "domain": "statnews.com",
-   "inhoud": 0,
-   "score": 1
+   "title": "Chief of Party, USDA Food for Peace Non-Emergency Program",
+   "url": "https://reliefweb.int/job/4241114/chief-party-usda-food-peace-non-emergency-program",
+   "src": "ReliefWeb",
+   "feed": "ReliefWeb Health",
+   "cat": "emerg",
+   "date": "2026-12-03T09:13:30+00:00",
+   "summary": "Chief of Party, USDA Food for Peace Non-Emergency Program ReliefWeb",
+   "domain": "reliefweb.int",
+   "fallback": true,
+   "inhoud": -20,
+   "score": -16,
+   "gnews": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZE1yNG9LTEV3VXUtRVh5UmpQUGpjNkVmNExiR0xUdzZRX3lWSUQ2YnVtVzJIREM2Yl9BdTRTcUZjM0N2VGJTYkVLTW5PS3N4c0hoQnRjeWFnSHVrdl82aVYyRGExQ2t1Rm5hR2tYVC1yM2sxemM1WTNGOC1aRjhWUHdJTGtFUnpNYzRv?oc=5"
   },
   {
    "title": "DNDi thanks departing Executive Director Luis Pizarro",
@@ -3863,19 +4357,6 @@
    "score": 4
   },
   {
-   "title": "CDC director says agency will release plan to regain U.S. measles elimination status",
-   "url": "https://www.statnews.com/2026/12/02/cdc-director-measles-elimination-status-remarks/?utm_campaign=rss",
-   "src": "STAT News",
-   "feed": "STAT News",
-   "cat": "news",
-   "date": "2026-12-02T22:59:42+00:00",
-   "summary": "The CDC director said the agency would soon release a plan aimed at regaining measles elimination status in the United States.",
-   "domain": "statnews.com",
-   "inhoud": 10,
-   "score": 11,
-   "lead": "https://www.staradvertiser.com/2026/12/03/breaking-news/cdc-outlines-plan-to-regain-u-s-measles-elimination-status/"
-  },
-  {
    "title": "USAID emails: Lewin calls agency cuts DOGE's 'biggest win'",
    "url": "https://www.devex.com/news/usaid-emails-lewin-calls-agency-cuts-doge-s-biggest-win-114019",
    "src": "Devex Global Health",
@@ -3886,18 +4367,6 @@
    "domain": "devex.com",
    "inhoud": 0,
    "score": 5
-  },
-  {
-   "title": "Kennedy’s definition of ultra-processed foods is here at last",
-   "url": "https://www.statnews.com/2026/12/02/ultra-processed-food-definition-maha-movement-rfk-jr/?utm_campaign=rss",
-   "src": "STAT News",
-   "feed": "STAT News",
-   "cat": "news",
-   "date": "2026-12-02T22:08:36+00:00",
-   "summary": "After false starts and fierce opposition from the food industry, the Trump administration released the federal government’s first-ever definition of ultra-processed foods.",
-   "domain": "statnews.com",
-   "inhoud": 0,
-   "score": 1
   },
   {
    "title": "Sen. Booker Introduces SECURE Health Act to the Senate - Project HOPE",
@@ -3947,18 +4416,6 @@
    "fallback": true,
    "inhoud": 0,
    "score": 5
-  },
-  {
-   "title": "STAT+: RSNA 2026: FDA on generative AI in radiology, legal risks, and whole-body MRI anxiety",
-   "url": "https://www.statnews.com/2026/12/02/rsna-fda-generative-ai-radiology-liability-whole-body-mri-anxiety/?utm_campaign=rss",
-   "src": "STAT News",
-   "feed": "STAT News",
-   "cat": "news",
-   "date": "2026-12-02T20:23:44+00:00",
-   "summary": "In this edition of STAT's RSNA in 30 Seconds newsletter: FDA's approach to generative AI, legal liability, and the latest on whole body MRIs.",
-   "domain": "statnews.com",
-   "inhoud": -2,
-   "score": -1
   },
   {
    "title": "Nigeria's family planning crisis deepens as $24.7m funding gap threatens contraceptive supply",
@@ -4402,18 +4859,6 @@
    "score": 12
   },
   {
-   "title": "Devex Newswire: What prompted an FBI visit after the USAID files release?",
-   "url": "https://www.devex.com/news/devex-newswire-what-prompted-an-fbi-visit-after-the-usaid-files-release-114010",
-   "src": "Devex Global Health",
-   "feed": "Devex Global Health",
-   "cat": "news",
-   "date": "2026-12-02T12:07:34+00:00",
-   "summary": "A philanthropic giant leaves a legacy to his children. Plus, the USDA presents another sudden directive to its staff, and a key candidate withdraws from the U.N. secretary-general race.",
-   "domain": "devex.com",
-   "inhoud": 0,
-   "score": 5
-  },
-  {
    "title": "These 4 Superbugs Are Urgent Threats to Public Health. Here’s Why",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbkZreTdJWl9EWjNxTTlrdUNEb2ZQNFJ6N2xWcXc1OVp0TTk0S1k5RTVrWVVSOHNTR0tad3FIOGlxdk1aNW5MazRzeHlzcjVQemNzd0dmcDF3NDdKcHlZOFJjcXI3cDlzOEJSZjZBZy04WF9lZ2hRQ011S2F3TWJYTnVkT0tHQ29ObEROR1d0SXZBQU9sbU85ZA?oc=5",
    "src": "Tufts Now",
@@ -4707,18 +5152,6 @@
    "score": 1
   },
   {
-   "title": "María Fernanda Espinosa exits UN secretary-general race",
-   "url": "https://www.devex.com/news/maria-fernanda-espinosa-exits-un-secretary-general-race-114011",
-   "src": "Devex Global Health",
-   "feed": "Devex Global Health",
-   "cat": "news",
-   "date": "2026-12-01T23:06:31+00:00",
-   "summary": "The campaign to select one of the world's most visible diplomats enters crunch time.",
-   "domain": "devex.com",
-   "inhoud": 0,
-   "score": 5
-  },
-  {
    "title": "EU greenlights joint takeover of Jersey firm in health and beauty sector",
    "url": "https://www.brusselstimes.com/eu-affairs/2431702/eu-greenlights-joint-takeover-of-jersey-firm-in-health-and-beauty-sector",
    "src": "The Brussels Times",
@@ -4754,54 +5187,6 @@
    "domain": "guttmacher.org",
    "inhoud": 7,
    "score": 9
-  },
-  {
-   "title": "Exclusive: USDA staff get 2 weeks to relocate to Beltsville, Maryland",
-   "url": "https://www.devex.com/news/exclusive-usda-staff-get-2-weeks-to-relocate-to-beltsville-maryland-114008",
-   "src": "Devex Global Health",
-   "feed": "Devex Global Health",
-   "cat": "news",
-   "date": "2026-12-01T21:09:49+00:00",
-   "summary": "More than 100 employees are being required to pack up their offices — at the same time that a strained staff works to finalize millions of dollars in food aid awards.",
-   "domain": "devex.com",
-   "inhoud": 0,
-   "score": 5
-  },
-  {
-   "title": "'USAID files' release prompts FBI visit",
-   "url": "https://www.devex.com/news/usaid-files-release-prompts-fbi-visit-114009",
-   "src": "Devex Global Health",
-   "feed": "Devex Global Health",
-   "cat": "news",
-   "date": "2026-12-01T20:23:41+00:00",
-   "summary": "Agents with the Federal Bureau of Investigation visited a former senior USAID official following last week's release of internal documents with personally identifiable information. It was not immediately clear why.",
-   "domain": "devex.com",
-   "inhoud": 0,
-   "score": 5
-  },
-  {
-   "title": "EU ministers defend development aid as budget cuts loom",
-   "url": "https://www.devex.com/news/eu-ministers-defend-development-aid-as-budget-cuts-loom-114007",
-   "src": "Devex Global Health",
-   "feed": "Devex Global Health",
-   "cat": "news",
-   "date": "2026-12-01T19:43:04+00:00",
-   "summary": "Development funding faces pressure in negotiations over the bloc's next long-term budget, despite calls from ministers to maintain Europe's role as a global partner.",
-   "domain": "devex.com",
-   "inhoud": 0,
-   "score": 5
-  },
-  {
-   "title": "Shared classification can improve digital health and AI funding",
-   "url": "https://www.devex.com/news/shared-classification-can-improve-digital-health-and-ai-funding-113968",
-   "src": "Devex Global Health",
-   "feed": "Devex Global Health",
-   "cat": "news",
-   "date": "2026-12-01T18:59:47+00:00",
-   "summary": "Opinion: With universal health coverage still out of reach for billions of people, the catalytic potential of digital tools and AI to get this on track is undermined by an opaque, fragmented, untracked, and uneven funding ecosystem.",
-   "domain": "devex.com",
-   "inhoud": 8,
-   "score": 13
   },
   {
    "title": "Shionogi to acquire UK biotech firm, rights to novel antifungal",
@@ -4928,18 +5313,6 @@
    "score": 15
   },
   {
-   "title": "Devex Invested: Development finance or damage control?",
-   "url": "https://www.devex.com/news/devex-invested-development-finance-or-damage-control-113998",
-   "src": "Devex Global Health",
-   "feed": "Devex Global Health",
-   "cat": "news",
-   "date": "2026-12-01T16:38:56+00:00",
-   "summary": "Plus, Africa’s pharmaceutical manufacturers face hurdles to scaling up and new digital investments expose food systems to cyber risks.",
-   "domain": "devex.com",
-   "inhoud": 0,
-   "score": 5
-  },
-  {
    "title": "Mary Robinson and Irish Doctors Launch Calls to Recognise Climate Change as a Health ...",
    "url": "https://universitytimes.ie/2026/12/mary-robinson-and-irish-doctors-launch-calls-to-recognise-climate-change-as-a-health-emergency/",
    "src": "Health Emergency",
@@ -4987,19 +5360,6 @@
    "domain": "wpr.org",
    "inhoud": 4,
    "score": 4
-  },
-  {
-   "title": "A Potential New Tool Against Drug-Resistant Fungal Infections",
-   "url": "https://medicine.yale.edu/news-article/new-tool-drug-resistant-fungal-infections/",
-   "src": "Yale School of Medicine",
-   "feed": "AMR policy & research",
-   "cat": "amr",
-   "date": "2026-12-01T16:16:17+00:00",
-   "summary": "A Potential New Tool Against Drug-Resistant Fungal Infections Yale School of Medicine",
-   "domain": "medicine.yale.edu",
-   "inhoud": 0,
-   "score": 2,
-   "gnews": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQazVPQjBtVUFCbVBSMkQ2U25YZ21TOWFoemhaUWZsSUxGQUFIbHZERE9melFQTVl4eFdHd2F4ZEZLbncxRG1HZDJyTkdYYjlyQ21QNlhLMEdBZHdSemlUTk9pZElnRlAwaUZqd3gxellTUTlwN0QwTDVTSFM3Y1ljX3NHRWVPOUpj?oc=5"
   },
   {
    "title": "europeansting.com From Volunteers to Partners: The Role of Young People in Building Resilient Health Systems During Crises",
@@ -5221,19 +5581,6 @@
    "score": 5
   },
   {
-   "title": "Rapport Therapeutics Highlights Tolerability and Efficacy of Investigational Drug For Drug-Resistant Epilepsy",
-   "url": "https://www.benzinga.com/news/health-care/26/12/63741158/rapport-therapeutics-highlights-tolerability-and-efficacy-of-investigational-drug-for-drug-resistant-epilepsy",
-   "src": "Benzinga",
-   "feed": "AMR policy & research",
-   "cat": "amr",
-   "date": "2026-12-01T13:58:42+00:00",
-   "summary": "Rapport Therapeutics Highlights Tolerability and Efficacy of Investigational Drug For Drug-Resistant Epilepsy Benzinga",
-   "domain": "benzinga.com",
-   "inhoud": 0,
-   "score": 2,
-   "gnews": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUXdTM0hOM0dQWGloaGlYUVlZZFQ0eWpSMUxWcUpwc3lQenprWWROY3BuQzNSeFU3a1dKcHRVUlJCOFRWOTR1UUN3VmFjOHc3UkNVdV84c2ljZHF1ZGk1dWJWdldnRmRFUmd2MmRJZmY3VWVkbUdoMEFOQ25HUVFfUlJjcGY4bWxPVVdObWg0YndqOGJ3MUxSaW9fUDBScEZLdlVDRWEzaEE4eldJQ1QydmhMMHV3bm12OU5PUkd2NEtvLWV5TUNOTzdWTjMxVEptUDVqUDl2cDhualQzSklBQ1NGLWFqUHJWX0thLVRyYUNJTWRSZmxNWnJR?oc=5"
-  },
-  {
    "title": "Manager, Latin America and Caribbean Health Programs",
    "url": "https://reliefweb.int/job/4240729/manager-latin-america-and-caribbean-health-programs",
    "src": "ReliefWeb",
@@ -5286,19 +5633,6 @@
    "gnews": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5MQl9kcHdQeW9VajNFdlB2TDlaOVREUHFxZjQ3TFIzdWlXTkJRSU96VUI2Wm9wYUJhWVlUSXVrOVl5QWgyZERZWGwtMk5zd2Z5TU12dTZ6cHJPVW8tdEJIQ0FmeDVmdVJCbGFoQjZ5WDVOcUV5VmdsQm0tX1A?oc=5"
   },
   {
-   "title": "UPMC Patient with Drug-Resistant Epilepsy Goes Years Without a Seizure",
-   "url": "https://inside.upmc.com/upmc-patient-with-drug-resistant-epilepsy-goes-years-without-a-seizure/",
-   "src": "University of Pittsburgh Medical Center",
-   "feed": "AMR policy & research",
-   "cat": "amr",
-   "date": "2026-12-01T12:52:17+00:00",
-   "summary": "UPMC Patient with Drug-Resistant Epilepsy Goes Years Without a Seizure University of Pittsburgh Medical Center",
-   "domain": "inside.upmc.com",
-   "inhoud": 0,
-   "score": 2,
-   "gnews": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSHN0OE5aZzNlU2ZYLVYtOGY1U3Yza0pWeXJ0M094Xy1uZ3d5MUNMYlVhOTI3cXdwM19OeUcwTkxKaDVrRnQwMlRDcExrelllVVRDSTZ6Y212NVVWUHFpN3FTN1JsX3o2eW1mM3hPUXVrU2I2b2Jhd1RWVlItdnFCMmlpbS1zaG05MWplejVrcGs4cGZaaXJ0Rkdscw?oc=5"
-  },
-  {
    "title": "Lebanon: UN's Türk urges accountability for Israel ‘crimes against humanity’",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE82T3VEYVptMmhaR20xc1NTLUMyZGJEY1J2dXRCcUh0SXFRVXpRVjZYeWJiWExURmYxX3BVaW9IRE5qREhkaXV0TE5RRllJMjlHb1JLOGU3TQ?oc=5",
    "src": "UN News",
@@ -5310,6 +5644,20 @@
    "fallback": true,
    "inhoud": 0,
    "score": 5
+  },
+  {
+   "title": "External Evaluation Expert – Final Evaluation of VSF-B’s 2022–2026 One Health Programme",
+   "url": "https://reliefweb.int/job/4240632/external-evaluation-expert-final-evaluation-vsf-bs-2022-2026-one-health-programme",
+   "src": "ReliefWeb",
+   "feed": "ReliefWeb Health",
+   "cat": "emerg",
+   "date": "2026-12-01T12:20:02+00:00",
+   "summary": "External Evaluation Expert – Final Evaluation of VSF-B’s 2022–2026 One Health Programme ReliefWeb",
+   "domain": "reliefweb.int",
+   "fallback": true,
+   "inhoud": -20,
+   "score": -16,
+   "gnews": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTHJIUVdxdk5IaUFudElZcTJXY21Ka0o2R1VwRXE1Y1Z6a2hmX3AzR0pCd1pReUM2WVFaNm1rY25TTUs1Mndzc0U0STdLQVhvZmpTNkZ4MVdSYXhMc0tZanJKa1JwZG1NVllCdHhrT2J0Z3lLaUNyd0Q4RHlYNkc5VndrekNDWUFBMldBTkVRTmVVdmdTY2VuSUJuQ3FLTEQwcXV6ekRsNHFwTEZaemNvMk1xbFFaZw?oc=5"
   },
   {
    "title": "Yemen: Joint Statement by Humanitarian Organizations [AR/EN]",
@@ -5463,9 +5811,36 @@
    "summary": "Gavi restores malaria vaccine funding after ministers’ panic Daily Nation",
    "domain": "nation.africa",
    "inhoud": 16,
-   "score": 21,
+   "score": 23,
    "gnews": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRGctQmNpVi1PcXlvakFsWU96WC1fNEJ6RVIxZ2xkWGVBbDF6a1dub0tUZ2RmTGlfZ2xnVE1mN2FCdU10SkdqWVAtLWFhaE55VkFXbkFTazkxd1ZiWHFPVDNvQURMMDAwQTBsLXQ5S3UxMlR3RGl0WFZZTnM3aE9NNU1ZMW5XTjdtRmZJM2lTX2J6LThVeVZhTGdXMWZfX3RmN1hLNA?oc=5",
-   "lead": "https://www.gavi.org/news/media-room/major-new-funding-announced-gavis-malaria-vaccine-programme"
+   "also": [
+    {
+     "src": "THISDAYLIVE",
+     "title": "Gavi Secures $214m to Reverse Malaria Vaccine Funding Cuts, Expand Coverage in Nigeria",
+     "url": "https://www.thisdaylive.com/2026/11/30/gavi-secures-214m-to-reverse-malaria-vaccine-funding-cuts-expand-coverage-in-nigeria/"
+    },
+    {
+     "src": "Peoples Gazette Nigeria",
+     "title": "Gavi secures $214 million funding from GiveWell for malaria vaccines in Africa",
+     "url": "https://gazettengr.com/gavi-secures-214-million-funding-from-givewell-for-malaria-vaccines-in-africa/"
+    },
+    {
+     "src": "FirstWord Pharma",
+     "title": "Gavi secures up to $214M to restore malaria vaccine funding",
+     "url": "https://firstwordpharma.com/story/8497670"
+    },
+    {
+     "src": "Business Insider Africa",
+     "title": "Billionaire Bill Gates-backed Gavi secures fresh $214 million malaria grant despite past vaccine controversies in Africa",
+     "url": "https://africa.businessinsider.com/local/markets/billionaire-bill-gates-backed-gavi-secures-fresh-dollar214-million-malaria-grant/qr4v965"
+    },
+    {
+     "src": "CEOWORLD magazine",
+     "title": "What Billionaire Bill Gates-Backed Gavi's $214 Million Rescue Tells Executives About Global Health",
+     "url": "https://ceoworld.biz/2026/11/29/gavi-malaria-vaccine-funding-givewell-grant/"
+    }
+   ],
+   "outlets": 6
   },
   {
    "title": "UNAIDS PCB Bureau meeting 23 November 2026",
@@ -5515,19 +5890,6 @@
    "inhoud": 8,
    "score": 11,
    "gnews": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZGp3VFYtbnQ3MFc3UXNBeWJ6VVBXTXBocjEyWHM2d1h4bzBsbnpFZDRrakZia1I1Tm1PSDFTdXNvOXRiYU0yN1RBZGtRUHBVcWxvank2dENlQlc3ZDFZWkM0RllqdnU5aGR2YjY2Wk9BVHZpaDM5MjEzalRpdmwwSW1mY2VoTHc?oc=5"
-  },
-  {
-   "title": "Alphinity urges investors to put antimicrobial resistance on the radar",
-   "url": "https://www.investordaily.com.au/alphinity-urges-investors-to-put-antimicrobial-resistance-on-the-radar/",
-   "src": "InvestorDaily",
-   "feed": "AMR policy & research",
-   "cat": "amr",
-   "date": "2026-12-01T06:45:45+00:00",
-   "summary": "Alphinity urges investors to put antimicrobial resistance on the radar InvestorDaily",
-   "domain": "investordaily.com.au",
-   "inhoud": 0,
-   "score": 2,
-   "gnews": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPby1tdDd3NndKdVRsMTBGVGtWYl9EQk54VnFDb1JtLWQyUHlxeXJ1YVNaOHFFaTVRQWdZRVJNU3VNTTNhT2N6bUh1S2lHUkhPbHJIOHVUYWxfZHJnV3RDN2c4cnhaQV9zVGdhVmpHX0N5aDBNeHNDVnRuQ3l5aW5mTE9KWXRKOXVoT1oyd2pwWXAyRktxd2JwSVZJVHVRZEI3US05ajk2QQ?oc=5"
   },
   {
    "title": "Africa CDC Staff ‘Under Pressure’ to Sign a Letter in Support of Director-General",
@@ -6426,7 +6788,7 @@
    "inhoud": 14,
    "score": 17,
    "gnews": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcnNuYjdXSHZVUHNEWEZkbVc1cUxlakc1cWluaDk2elJjZGZpcVBtQXlxd1hUNVIwUU1uTnFGS0E5dm85UG5vQnNHcnZxT3haQ3RoYk9jblJGc0lEd3NLcmxjV2VkZXA4bFMwbWw2dndXUEpSQS00U3AtVkZSVVQwOVh1LVpBX2t2XzJHcHpGOWFHSUQxSDduY010UEZocS1oYVVXYjF3ZXZkX0J3alFqZGhpZldnTGlJNmE5czdUYmhZUQ?oc=5",
-   "lead": "https://www.gavi.org/news/media-room/major-new-funding-announced-gavis-malaria-vaccine-programme"
+   "lead": "https://nation.africa/kenya/news/africa/gavi-restores-malaria-vaccine-funding-ministers-panic-11229856"
   },
   {
    "title": "Every drop counts: Why the world is gathering in Abu Dhabi to talk about water",
@@ -6496,30 +6858,6 @@
    "gnews": "https://news.google.com/rss/articles/CBMihwJBVV95cUxON1RTNlg3WkljVUYzci13V1B4STBvU0FjbmdjNTV6c185VUlmNTVTaTNUd2E2SzJXLVdmVVA4clM2TmZkeWIyWDY3amNfQ0FqdzVYWVVXbTlNdkw3LTB2Z1lwMldMbFM1TkhvaDY4YWRqTGQtQTJnYWVMaDU3RTZGLUFheWUzMjFCQlJfZkVrY2dHTDZkZFozOEpoVkhScUwwWE9sUU9SZ0tKNVJLZUJMUUNtYk5tYktYNldLeTBORUpSLU5ieVhaQW1WS2dpOW1KcHJMaVpaRUNmR3hiS3lXNm9tWC1KQ3dDX3BMMmd4MVNXaDQxRG02Z29KekNoeHJxblVsbWk4QQ?oc=5"
   },
   {
-   "title": "Preparations for next pandemic must be made soon, include better co-operation: Manitoba Liberals",
-   "url": "https://www.cbc.ca/news/canada/manitoba/preparation-next-pandemic-made-now-manitoba-liberals-9.7441142",
-   "src": "Health Emergency",
-   "feed": "Health Emergency",
-   "cat": "emerg",
-   "date": "2026-11-29T22:53:59+00:00",
-   "summary": "New report identifies lessons from COVID-19, actions needed in future public health emergency . Nathan Liewicki · CBC News · Posted: Nov 29, 2026 3 ...",
-   "domain": "cbc.ca",
-   "inhoud": 4,
-   "score": 7
-  },
-  {
-   "title": "Ebola outbreak death toll in DR Congo surpasses 6000 - Xinhua",
-   "url": "https://english.news.cn/africa/20261130/510ca2a410384652938368ab05238cf6/c.html",
-   "src": "Health Emergency",
-   "feed": "Health Emergency",
-   "cat": "emerg",
-   "date": "2026-11-29T20:57:17+00:00",
-   "summary": "The World Health Organization (WHO) determined on Nov. 18 that the outbreak continued to constitute a public health emergency of international concern ...",
-   "domain": "english.news.cn",
-   "inhoud": 17,
-   "score": 17
-  },
-  {
    "title": "Aanpassen beleid voor het eten van soja nog niet nodig",
    "url": "https://www.rivm.nl/nieuws/aanpassen-beleid-voor-het-eten-van-soja-nog-niet-nodig",
    "src": "RIVM",
@@ -6542,18 +6880,6 @@
    "domain": "politico.eu",
    "inhoud": 0,
    "score": 5
-  },
-  {
-   "title": "Impact of the COVID-19 Pandemic on Hospitalization Trends for Chronic Neurological ...",
-   "url": "https://www.cureus.com/articles/534448-impact-of-the-covid-19-pandemic-on-hospitalization-trends-for-chronic-neurological-disorders-in-brazil-a-forecast-based-analysis",
-   "src": "Health Emergency",
-   "feed": "Health Emergency",
-   "cat": "emerg",
-   "date": "2026-11-29T17:50:41+00:00",
-   "summary": "The findings have implications for the resilience of neurological healthcare systems. Future public health emergencies should incorporate continuity- ...",
-   "domain": "cureus.com",
-   "inhoud": 4,
-   "score": 1
   },
   {
    "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
@@ -6610,18 +6936,6 @@
    "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTE5lOHhuT3paVHRSRlVXZXB1dU5GUHJKRXFrUnVqaGdwSzVjdk1Cc1gweE5veWJXMlhjek9XZkZEczVleTdoNVJWS3R1TUtmN1VJOWUzNHN3SHlMazR3LWJHZXlkYnlkN3dNYUVIM3NXTkNNUzFoWW9jZXgxVnh6UVJwN2VOa0VnZXBrME5oVQ?oc=5"
   },
   {
-   "title": "Why Are We Still Vulnerable to Mpox? - WHO | Regional Office for Africa",
-   "url": "https://www.afro.who.int/countries/angola/news/why-are-we-still-vulnerable-mpox",
-   "src": "Health Emergency",
-   "feed": "Health Emergency",
-   "cat": "emerg",
-   "date": "2026-11-29T09:11:49+00:00",
-   "summary": "After all, no citizen chooses to live through an outbreak, and no country wants to face a public health emergency . ... health emergencies , but rather an ...",
-   "domain": "afro.who.int",
-   "inhoud": 15,
-   "score": 22
-  },
-  {
    "title": "What Billionaire Bill Gates-Backed Gavi's $214 Million Rescue Tells Executives About Global Health",
    "url": "https://ceoworld.biz/2026/11/29/gavi-malaria-vaccine-funding-givewell-grant/",
    "src": "CEOWORLD magazine",
@@ -6633,7 +6947,7 @@
    "inhoud": 6,
    "score": 9,
    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRC1lTmJhMUJ6SEU0ZEF2dU8xVE91SU9rc2pRQnVOWWFoV0VKN3A5TWJBYUt2VDB6Y25nTkZvdDl3eFpuNjBjMEJpcHNZSHVESTEyWGJjbHFmSDMzbGIxUXRNQlFJQ21uRVdjX1I4VXozcmRyMXNwR185Z1F0MmoyQ1RR?oc=5",
-   "lead": "https://www.gavi.org/news/media-room/major-new-funding-announced-gavis-malaria-vaccine-programme"
+   "lead": "https://nation.africa/kenya/news/africa/gavi-restores-malaria-vaccine-funding-ministers-panic-11229856"
   },
   {
    "title": "CONSORTIUM MANAGER (National & International)",
@@ -6738,7 +7052,7 @@
    "inhoud": 8,
    "score": 11,
    "gnews": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZk41djgtdzB5ZVVvaTM1OEZMUlltSXYwY2VQWHRNeXlvMmZCYVVMcUVYUk04VUhNZjFsUlhBRUc3SlJ6Sklyc0xHb3V5YUkwR0xHQW1valFFTVlDanBKWTA5RFFOeURvUnRKSEdsRUlJclJ2cnZRVUx2cnk0d2pjYUdFTExFaGczd0pTcGQ1bmFKaG93a3BXcTdSel95Q2VrU3dNcW5GMGNvMHF2MkRpSUZlNEJoUmRlMFBqWU14bWI2UzRROHkyVnk1TlRkbjJmYUhr?oc=5",
-   "lead": "https://www.gavi.org/news/media-room/major-new-funding-announced-gavis-malaria-vaccine-programme"
+   "lead": "https://nation.africa/kenya/news/africa/gavi-restores-malaria-vaccine-funding-ministers-panic-11229856"
   },
   {
    "title": "Survey Finds Severe Knowledge Deficits Regarding Urinary Schistosomiasis Among Abuja Adolescents",
@@ -6828,8 +7142,7 @@
    "fallback": true,
    "inhoud": 11,
    "score": 16,
-   "gnews": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1fWEx3V2phWTd5QjQyVEt5QnducDlFOVY1Q0gxV1RlRVdvWlkyMHhKYmhfcVk3ajZ3VXNZRFo2dlNRUWJUTDk2ZWJta01BTU5fbzRDeERPMA?oc=5",
-   "lead": "https://news.un.org/feed/view/en/story/2026/11/1168894"
+   "gnews": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1fWEx3V2phWTd5QjQyVEt5QnducDlFOVY1Q0gxV1RlRVdvWlkyMHhKYmhfcVk3ajZ3VXNZRFo2dlNRUWJUTDk2ZWJta01BTU5fbzRDeERPMA?oc=5"
   },
   {
    "title": "World News in Brief: UN chief condemns Kuwait drone attacks, hunger hotspots, Kordofan displacement, Albanese denied Costa Rica entry",
@@ -6848,16 +7161,16 @@
   {
    "title": "Gavi secures up to $214M to restore malaria vaccine funding",
    "url": "https://firstwordpharma.com/story/8497670",
-   "src": "FirstWord PHARMA",
+   "src": "FirstWord Pharma",
    "feed": "Gavi / Global Fund / CEPI",
    "cat": "global",
    "date": "2026-11-27T18:46:44+00:00",
-   "summary": "Gavi secures up to $214M to restore malaria vaccine funding FirstWord PHARMA",
+   "summary": "Gavi secures up to $214M to restore malaria vaccine funding FirstWord Pharma",
    "domain": "firstwordpharma.com",
    "inhoud": 14,
    "score": 17,
    "gnews": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA2Yk5GamRZM3RkVUxoS0F1QU5ERzdETXpYbEZfZDlRVGR2TW9HeV9aMWZPdDhBY3pZOXY3SnNueXhhWFU0ZDlLMEI5cFlGZFhXOURB?oc=5",
-   "lead": "https://www.gavi.org/news/media-room/major-new-funding-announced-gavis-malaria-vaccine-programme"
+   "lead": "https://nation.africa/kenya/news/africa/gavi-restores-malaria-vaccine-funding-ministers-panic-11229856"
   },
   {
    "title": "Formateurs.trices thématiques en médias pour le projet Media 4 Peace",
@@ -7094,20 +7407,6 @@
    "gnews": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Jenp6ZHlrLXRFdEJUOVhkN1ZDTENRYnN1ZjBaMjZvaWd0azVOY0JTa2xPY2llU2dKUERTUlpsTnUwbGluSnZVTTBNeEozclZmckJHU1Vud0M0Zjc4dzQ3WC1CeEFCMFlDRm1BMQ?oc=5"
   },
   {
-   "title": "COORDINATEUR.TRICE PROJET RECHERCHE – EBOLA Nord Kivu - H/F",
-   "url": "https://reliefweb.int/job/4240309/coordinateurtrice-projet-recherche-ebola-nord-kivu-hf",
-   "src": "ReliefWeb",
-   "feed": "ReliefWeb Health",
-   "cat": "emerg",
-   "date": "2026-11-27T12:36:48+00:00",
-   "summary": "COORDINATEUR.TRICE PROJET RECHERCHE – EBOLA Nord Kivu - H/F ReliefWeb",
-   "domain": "reliefweb.int",
-   "fallback": true,
-   "inhoud": -16,
-   "score": -12,
-   "gnews": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQX0hpOUxKTklJRko2UVNSUFJvbnRyMWNHRVZGdklFX2x6U05uVXl6cXdxT2lsUXo0Y1dFOC14T1RYQ3NyQnltd0NlLUg3NWVLclczQlJTSjhZajVQR0pIS1VLUVBwSGx4VkxpRC1ZS3dBQW5tbnl2NUVjSHpobzBEdTRIZFFrTnJGUkdWM2dHLXg?oc=5"
-  },
-  {
    "title": "Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination status",
    "url": "https://news.un.org/feed/view/en/story/2026/11/1168894",
    "src": "UN News - Global perspective Human stories",
@@ -7117,15 +7416,7 @@
    "summary": "Measles deaths have fallen to a historic low, but the virus is regaining a foothold in countries that had beaten it, with Bolivia, Mexico and the United States losing their measles elimination status this month, the World Health Organization (WHO) said on Friday.",
    "domain": "news.un.org",
    "inhoud": 14,
-   "score": 21,
-   "also": [
-    {
-     "src": "who.int",
-     "title": "Historic low in measles deaths, but immunization gaps threaten progress",
-     "url": "https://www.who.int/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress"
-    }
-   ],
-   "outlets": 2
+   "score": 21
   },
   {
    "title": "Black Friday Sale; Give Us Your Feedback !",
@@ -7163,21 +7454,19 @@
    "inhoud": 14,
    "score": 17,
    "gnews": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY056d1J1Sl9BVndoYlhaMXNQeTJNTDJqN0p1bFBzTVI2SF9DS1hPeUNhR2ZEZ0pGekpKQnN2aUV2NkFXdEJENjM0aF9XRnk2OEZFTXhYLVRYV1FraGhUTWZLNWhmVHRQY0h1eENrbFZ4WUFwM1RFcUpLdXl0Zkg4SHpScWlZWVVSV0s5VXdqVFpKMnpKTGtQS25ITHVncEV1NElV?oc=5",
-   "lead": "https://www.gavi.org/news/media-room/major-new-funding-announced-gavis-malaria-vaccine-programme"
+   "lead": "https://nation.africa/kenya/news/africa/gavi-restores-malaria-vaccine-funding-ministers-panic-11229856"
   },
   {
-   "title": "Regional Communications Coordinator - Africa",
-   "url": "https://reliefweb.int/job/4240279/regional-communications-coordinator-africa",
-   "src": "ReliefWeb",
-   "feed": "ReliefWeb Health",
-   "cat": "emerg",
-   "date": "2026-11-27T10:18:18+00:00",
-   "summary": "Regional Communications Coordinator - Africa ReliefWeb",
-   "domain": "reliefweb.int",
-   "fallback": true,
-   "inhoud": -20,
-   "score": -16,
-   "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTWNJbUhMY3huRUt5Q1VLUVFUbmtIWC1pTVVjbjQyNzA5UURJWmZvand3OVBSazY3bEtBNDFyWkxyNjI1Vm9fWGRTR1ZSVlRad2h6NW10M0RPR05DdVd2U3M4U0RqaTJvYXJwcEktX2FmeDRlcWRYSG9iZk9NZGNuN1F3?oc=5"
+   "title": "World AIDS Day 2026 - Statement by Winnie Byanyima, Executive Director of UNAIDS",
+   "url": "http://www.unaids.org/en/resources/presscentre/pressreleaseandstatementarchive/2026/november/2026-world-aids-day-message-from-executive-director-winnie-byanyima",
+   "src": "UNAIDS",
+   "feed": "UNAIDS",
+   "cat": "global",
+   "date": "2026-11-27T11:27:53+00:00",
+   "summary": "World AIDS Day 2026 - Statement by Winnie Byanyima, Executive Director of UNAIDS World AIDS Day 2026 is my last as Executive Director of UNAIDS. Today, we remember the nearly 45 million people we have lost to AIDS and we stand in solidarity with the 41 million people living with HIV and with the com",
+   "domain": "unaids.org",
+   "inhoud": 12,
+   "score": 15
   },
   {
    "title": "Global Clinical Trials Forum strengthens collaboration to advance implementation of resolution WHA75.8",
@@ -7243,241 +7532,6 @@
    "score": 11
   },
   {
-   "title": "The edge of AI chaos: how technology became the poacher and gamekeeper of research integrity",
-   "url": "https://www.bmj.com/content/395/bmj-2026-101614",
-   "src": "The BMJ",
-   "feed": "BMJ",
-   "cat": "journal",
-   "date": "2026-11-27T08:00:00+00:00",
-   "summary": "The edge of AI chaos: how technology became the poacher and gamekeeper of research integrity The BMJ",
-   "domain": "bmj.com",
-   "fallback": true,
-   "inhoud": 0,
-   "score": 3,
-   "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xSEpJZTBsc2p1WE1XWHItcUJiTGpVNEhxMDdfUVVRU1pTc3RiSUg5SXQyU29yc2l6cHNwdjNEM1NoSjJrb0xJWGwzVWJENjdZVE04WkUyVmRzYjA?oc=5"
-  },
-  {
-   "title": "Putting survivors at the centre of gender-based violence services",
-   "url": "https://news.un.org/en/story/2026/11/1168885",
-   "src": "UN News",
-   "feed": "UN News Health",
-   "cat": "who",
-   "date": "2026-11-27T08:00:00+00:00",
-   "summary": "Putting survivors at the centre of gender-based violence services UN News",
-   "domain": "news.un.org",
-   "fallback": true,
-   "inhoud": 0,
-   "score": 5,
-   "gnews": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBqem9aRjJsbnFWNXN1TDVvQzhNaEdGOEg0TWpzZzNSS19PRXBTdXM3RVQ5TTFpUGNiTTZaUjlLNW5fZG5yNUNxWDhwSjlfeUJVQzNfaDBMRQ?oc=5"
-  },
-  {
-   "title": "Gavi restores malaria vaccine funding after ministers’ panic",
-   "url": "https://nation.africa/kenya/news/africa/gavi-restores-malaria-vaccine-funding-ministers-panic-5686140",
-   "src": "Daily Nation",
-   "feed": "Gavi / Global Fund / CEPI",
-   "cat": "global",
-   "date": "2026-11-27T08:00:00+00:00",
-   "summary": "Gavi restores malaria vaccine funding after ministers’ panic Daily Nation",
-   "domain": "nation.africa",
-   "inhoud": 16,
-   "score": 21,
-   "gnews": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVzViNEtzN3hCS1V3dkJWRGlxR0FOWVUwdWJBNWlPYkpoVzBEaEZTU1E1NE90eklpbFhRdGRzU2xrVnp1NDY5eElGTi1jdWpQMmphZHcybGZvMU1Tb1VOaUY0Njg2MGVRU1VOTjBzbE1JSEJFTU82RUpWRENsWXBnUEt4X003bGJQaE56U2lfQ1c0Y2U2dzlhdDdfVEdUbGhPaUww?oc=5",
-   "lead": "https://www.gavi.org/news/media-room/major-new-funding-announced-gavis-malaria-vaccine-programme"
-  },
-  {
-   "title": "Major new funding announced for Gavi’s malaria vaccine programme",
-   "url": "https://www.gavi.org/news/media-room/major-new-funding-announced-gavis-malaria-vaccine-programme",
-   "src": "Gavi, the Vaccine Alliance",
-   "feed": "Gavi / Global Fund / CEPI",
-   "cat": "global",
-   "date": "2026-11-27T08:00:00+00:00",
-   "summary": "Major new funding announced for Gavi’s malaria vaccine programme Gavi, the Vaccine Alliance",
-   "domain": "gavi.org",
-   "inhoud": 14,
-   "score": 23,
-   "gnews": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONG9jQkE0QmpDZV95d0U1aE12LU1HakY1NnZTZExKQVdhZHFXSFcxcDVWVk5mcDdja3d2OE8yMTdaNExkdk1vLTcyMHNfdzlVekoxMzExbm4xWk1DakNZcWRIQ3V1ZWhMZWxOSDdmWmVjeE5pNlhJTVR6eS1EQVA0U0V2VDVuUEo1aEhOUERpWGlNVGd4bS1vRVVJMnA?oc=5",
-   "also": [
-    {
-     "src": "Daily Nation",
-     "title": "Gavi restores malaria vaccine funding after ministers’ panic",
-     "url": "https://nation.africa/kenya/news/africa/gavi-restores-malaria-vaccine-funding-ministers-panic-11229856"
-    },
-    {
-     "src": "THISDAYLIVE",
-     "title": "Gavi Secures $214m to Reverse Malaria Vaccine Funding Cuts, Expand Coverage in Nigeria",
-     "url": "https://www.thisdaylive.com/2026/11/30/gavi-secures-214m-to-reverse-malaria-vaccine-funding-cuts-expand-coverage-in-nigeria/"
-    },
-    {
-     "src": "Peoples Gazette Nigeria",
-     "title": "Gavi secures $214 million funding from GiveWell for malaria vaccines in Africa",
-     "url": "https://gazettengr.com/gavi-secures-214-million-funding-from-givewell-for-malaria-vaccines-in-africa/"
-    },
-    {
-     "src": "FirstWord PHARMA",
-     "title": "Gavi secures up to $214M to restore malaria vaccine funding",
-     "url": "https://firstwordpharma.com/story/8497670"
-    },
-    {
-     "src": "Business Insider Africa",
-     "title": "Billionaire Bill Gates-backed Gavi secures fresh $214 million malaria grant despite past vaccine controversies in Africa",
-     "url": "https://africa.businessinsider.com/local/markets/billionaire-bill-gates-backed-gavi-secures-fresh-dollar214-million-malaria-grant/qr4v965"
-    },
-    {
-     "src": "CEOWORLD magazine",
-     "title": "What Billionaire Bill Gates-Backed Gavi's $214 Million Rescue Tells Executives About Global Health",
-     "url": "https://ceoworld.biz/2026/11/29/gavi-malaria-vaccine-funding-givewell-grant/"
-    }
-   ],
-   "outlets": 7
-  },
-  {
-   "title": "Europe’s noise pollution problem won’t go quietly",
-   "url": "https://www.rapporteur.com/news/europes-noise-pollution-problem-wont-go-quietly/",
-   "src": "Rapporteur (ex-Euractiv)",
-   "feed": "Rapporteur (ex-Euractiv)",
-   "cat": "policy",
-   "date": "2026-11-27T05:00:08+00:00",
-   "summary": "More than one in five Europeans are exposed to transport noise at levels linked to disrupted sleep and heart disease",
-   "domain": "rapporteur.com",
-   "inhoud": 0,
-   "score": 5
-  },
-  {
-   "title": "Spain’s right turn: What a PP-Vox government would mean for Madrid — and Brussels",
-   "url": "https://www.politico.eu/article/spain-right-turn-what-pp-vox-government-would-mean-for-madrid-brussels/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "src": "Politico EU Health",
-   "feed": "Politico EU Health",
-   "cat": "policy",
-   "date": "2026-11-27T03:00:00+00:00",
-   "summary": "A right-wing coalition in Spain following the Nov. 29 snap election would change the country’s stance on policy areas from data centers to bullfighting.",
-   "domain": "politico.eu",
-   "inhoud": 0,
-   "score": 5
-  },
-  {
-   "title": "The Constitutional Court ruled on NHI on Friday. Can we trust its judgment?",
-   "url": "https://bhekisisa.org/health-news-south-africa/2026-11-27-the-constitutional-court-ruled-on-nhi-today-can-we-trust-its-judgment/",
-   "src": "Bhekisisa",
-   "feed": "Bhekisisa",
-   "cat": "news",
-   "date": "2026-11-27T02:30:00+00:00",
-   "summary": "The Constitutional Court dismissed two legal challenges to the NHI Act this morning. But can we trust its judgments, even if we disagree with them? Health activist Mark Heywood looks back at three decades of court rulings — from HIV treatment to Life Esidimeni — to explain why South Africans have re",
-   "domain": "bhekisisa.org",
-   "inhoud": 2,
-   "score": 4
-  },
-  {
-   "title": "Historic low in measles deaths, but immunization gaps threaten progress",
-   "url": "https://www.who.int/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress",
-   "src": "WHO News",
-   "feed": "WHO News",
-   "cat": "who",
-   "date": "2026-11-27T00:00:00+00:00",
-   "summary": "",
-   "domain": "who.int",
-   "inhoud": 8,
-   "score": 12,
-   "lead": "https://news.un.org/feed/view/en/story/2026/11/1168894"
-  },
-  {
-   "title": "World AIDS Day 2026",
-   "url": "https://www.ecdc.europa.eu/en/news-events/world-aids-day-2026",
-   "src": "ECDC",
-   "feed": "ECDC",
-   "cat": "global",
-   "date": "2026-11-27T00:00:00+00:00",
-   "summary": "World AIDS Day, observed every year on 1 December since 1988, is an opportunity to reflect on progress against HIV and the work still to be done. This year, ECDC’s theme, 'HIV Today: Understand your risk, know your status', focuses on challenging misconceptions about HIV and encouraging people to re",
-   "domain": "ecdc.europa.eu",
-   "inhoud": 9,
-   "score": 15
-  },
-  {
-   "title": "World AIDS Day 2026 statements",
-   "url": "http://www.unaids.org/en/resources/campaigns/world-aids-day/2026/statements",
-   "src": "UNAIDS",
-   "feed": "UNAIDS",
-   "cat": "global",
-   "date": "2026-11-27T00:00:00+00:00",
-   "summary": "World AIDS Day 2026 statements UN Secretary-General UNAIDS Global Network of People Living with HIV (GNP+) WHO UNFPA UNICEF Imberss Sat, 11/28/2026 - 10:47",
-   "domain": "unaids.org",
-   "inhoud": 17,
-   "score": 20
-  },
-  {
-   "title": "[Comment] World AIDS Day 2026: ending preventable deaths from advanced HIV disease",
-   "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02310-X/fulltext?rss=yes",
-   "src": "The Lancet",
-   "feed": "The Lancet",
-   "cat": "journal",
-   "date": "2026-11-26T23:30:03+00:00",
-   "summary": "Despite major advances in antiretroviral therapy (ART) and global commitments to end AIDS by 2030, advanced HIV disease remains a major cause of early mortality, particularly among people with severe immunosuppression and opportunistic infections.1 A 2026 systematic review involving 313 362 adults a",
-   "domain": "thelancet.com",
-   "inhoud": 5,
-   "score": 6
-  },
-  {
-   "title": "[Comment] Oral therapies for psoriasis",
-   "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02298-1/fulltext?rss=yes",
-   "src": "The Lancet",
-   "feed": "The Lancet",
-   "cat": "journal",
-   "date": "2026-11-26T23:30:03+00:00",
-   "summary": "Over the past 25 years, few areas of medicine have undergone a transformation as profound as the treatment of psoriasis. Once dependent on broadly acting systemic agents, treatment now includes therapies directed against tumour necrosis factor, IL-12 and IL-23, IL-17, and IL-23. These advances have ",
-   "domain": "thelancet.com",
-   "inhoud": 0,
-   "score": 1
-  },
-  {
-   "title": "[Comment] Treatment selection in mHSPC: lessons from the STOPCAP meta-analysis",
-   "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01702-2/fulltext?rss=yes",
-   "src": "The Lancet",
-   "feed": "The Lancet",
-   "cat": "journal",
-   "date": "2026-11-26T23:30:03+00:00",
-   "summary": "Androgen receptor pathway inhibitors (ARPIs) have fundamentally transformed the treatment of metastatic hormone-sensitive prostate cancer (mHSPC). For most patients, androgen deprivation therapy (ADT) alone is no longer sufficient, as 13 randomised trials have consistently shown that intensifying tr",
-   "domain": "thelancet.com",
-   "inhoud": -12,
-   "score": -11
-  },
-  {
-   "title": "[Articles] Envudeucitinib in moderate-to-severe plaque psoriasis (ONWARD1 and ONWARD2): results from two replicate, multicentre, double-blinded, placebo-controlled and active compa",
-   "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01649-1/fulltext?rss=yes",
-   "src": "The Lancet",
-   "feed": "The Lancet",
-   "cat": "journal",
-   "date": "2026-11-26T23:30:03+00:00",
-   "summary": "Envudeucitinib improved both skin signs and patient-reported outcomes, and maintained favourable tolerability, supporting its role as a promising oral treatment for patients with moderate-to-severe plaque psoriasis.",
-   "domain": "thelancet.com",
-   "inhoud": 0,
-   "score": 1
-  },
-  {
-   "title": "[Articles] Identifying which patients with metastatic hormone-sensitive prostate cancer benefit most from androgen receptor pathway inhibitors (STOPCAP): a systematic review and me",
-   "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01483-2/fulltext?rss=yes",
-   "src": "The Lancet",
-   "feed": "The Lancet",
-   "cat": "journal",
-   "date": "2026-11-26T23:30:03+00:00",
-   "summary": "Adding an ARPI to standard of care significantly improved overall survival for most patients with mHSPC. Although abiraterone improved cancer-specific survival for all, non-cancer mortality was increased among older patients. Further individual participant data are needed to fully assess the effects",
-   "domain": "thelancet.com",
-   "inhoud": -8,
-   "score": -7
-  },
-  {
-   "title": "Research outputs of African national public health agencies on emergency preparedness and response: scoping review",
-   "url": "https://bmjpublichealth.bmj.com/content/4/4/e004666",
-   "src": "BMJ Public Health",
-   "feed": "BMJ",
-   "cat": "journal",
-   "date": "2026-11-26T19:11:58+00:00",
-   "summary": "Research outputs of African national public health agencies on emergency preparedness and response: scoping review BMJ Public Health",
-   "domain": "bmjpublichealth.bmj.com",
-   "fallback": true,
-   "inhoud": 2,
-   "score": 5,
-   "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhbWFMWGs5Ung3MnVFTFZlTDViWnFTV3NDb1ZXQTMza0Jpell2UGdrYXdOYjU5WXR0dnBJMlgwdkl4bWFObU9wSlhqMHNLT0JyNlFyNThfTkxYUUVVOUhUWg?oc=5"
-  },
-  {
    "title": "Decentralized Blood Spot Assays Reliably Track Trachoma Transmission in Regional Ethiopia",
    "url": "https://bioengineer.org/decentralized-blood-spot-assays-reliably-track-trachoma-transmission-in-regional-ethiopia/",
    "src": "Bioengineer.org",
@@ -7512,42 +7566,6 @@
    "outlets": 2
   },
   {
-   "title": "Four of Seven WHO Director-General Contenders Have Yet to Disclose Campaign Financing",
-   "url": "https://healthpolicy-watch.news/who-dg-campaign-spending/",
-   "src": "Health Policy Watch",
-   "feed": "Health Policy Watch",
-   "cat": "policy",
-   "date": "2026-11-26T15:50:52+00:00",
-   "summary": "Two months ahead of January’s closed-door shortlisting vote, only Belgium and Spain have filed official campaign expenditure records for their candidates with WHO. While cross-regional contender Gevorg Tamamyan disclosed his budget to Health Policy Watch and two candidates pledged future filings, tw",
-   "domain": "healthpolicy-watch.news",
-   "inhoud": 17,
-   "score": 21
-  },
-  {
-   "title": "EU Commission offers little in response to US drug pricing pressures",
-   "url": "https://www.politico.eu/article/eu-commission-offers-little-in-response-to-us-drug-pricing-pressures/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "src": "Politico EU Health",
-   "feed": "Politico EU Health",
-   "cat": "policy",
-   "date": "2026-11-26T14:58:49+00:00",
-   "summary": "Some members of the European Parliament suggested the EU should consider its Anti-Coercion Instrument.",
-   "domain": "politico.eu",
-   "inhoud": 0,
-   "score": 5
-  },
-  {
-   "title": "WHO Director-General visits Haiti, announces US$ 1 million in support for critical hospital equipment",
-   "url": "https://www.who.int/news/item/26-11-2026-who-director-general-visits-haiti--announces-usd1-million-in-support-for-critical-hospital-equipment",
-   "src": "WHO News",
-   "feed": "WHO News",
-   "cat": "who",
-   "date": "2026-11-26T14:29:16+00:00",
-   "summary": "",
-   "domain": "who.int",
-   "inhoud": 14,
-   "score": 18
-  },
-  {
    "title": "European Commission Report and Implementation of EU Integration Commitments in Healthcare: Subcommittee Holds Discussion",
    "url": "https://www.rada.gov.ua/en/news/News/committee_news/277128.html",
    "src": "Офіційний портал Верховної Ради України",
@@ -7559,20 +7577,6 @@
    "inhoud": 0,
    "score": 3,
    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLSHhxbXVrem9ZN0N4V05SWVBNTHlGTExSaXFGYk9mV2k4VlotZGR6QVBHYkF4a2hqcWZzMUtBSERCMXNBWEU4NmpfYmpiUU8wY3luV09nOThjZkl3WjRHWkFOOWg4eV9kUUxvQ1FIN2Q?oc=5"
-  },
-  {
-   "title": "‘Come right now’: How a crisis centre in Samarkand helps women escape violence",
-   "url": "https://news.un.org/en/story/2026/11/1168878",
-   "src": "UN News",
-   "feed": "UN News Health",
-   "cat": "who",
-   "date": "2026-11-26T14:00:00+00:00",
-   "summary": "‘Come right now’: How a crisis centre in Samarkand helps women escape violence UN News",
-   "domain": "news.un.org",
-   "fallback": true,
-   "inhoud": 0,
-   "score": 5,
-   "gnews": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5GalV1dGJrV044ZFIyNlVaTUljQ3hEcEttWHdQT3Y3MmNXMzZJbWFFTldiMkVTQUdtLTdmaXhsQ2dadlcwOWZiaEZwWDE4Ukk3eURZUnp5aw?oc=5"
   },
   {
    "title": "New funding for response to Bundibugyo Ebola outbreak",
@@ -7689,7 +7693,7 @@
    "domain": "europeansting.com",
    "inhoud": 0,
    "score": 3,
-   "lead": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/24/health-and-safety-at-work-8-august-to-become-european-day-of-remembrance-for-victims-of-accidents-at-work/"
+   "lead": "https://www.consilium.europa.eu/et/press/press-releases/2026/11/24/health-and-safety-at-work-8-august-to-become-european-day-of-remembrance-for-victims-of-accidents-at-work/"
   },
   {
    "title": "Risk of severe dengue in immunocompromised adults in Thailand: A multi-centre retrospective cohort study",
@@ -7816,27 +7820,6 @@
   },
   {
    "title": "Health and safety at work: 8 August to become European day of remembrance for victims of accidents at work",
-   "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/24/health-and-safety-at-work-8-august-to-become-european-day-of-remembrance-for-victims-of-accidents-at-work/",
-   "src": "Council, European Union",
-   "feed": "EU health policy",
-   "cat": "eu",
-   "date": "2026-11-24T17:50:10+00:00",
-   "summary": "Health and safety at work: 8 August to become European day of remembrance for victims of accidents at work Council, European Union",
-   "domain": "consilium.europa.eu",
-   "inhoud": 0,
-   "score": 7,
-   "gnews": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNd2VhRjBVcEthMjNoV1Z0WXphVVlRSjhDTWI5R0NrdXFuVE5mOFk3MnBEdWtrdW01THpGRUJGSHhDbzByMGpHbEUybHdiTUhtczNocHplQkM2MHc3dHlSTDg0S2hpaEJnN25HMVpCbDBCbnoxY05qdkYwMnVEYTVyamcwdmtOVEpKaTBwbnpoREZGeFhzaktxRlF4OEZVcjlOZ2F6U1EzbjlMRDBNQmpXOEZ0LUpuejdxc205c0Zfa2pqbzU4TEJLa2VyZTBwQlVTbkFEaDJjbUh1ZFdFTXlmMDBfaXc0OVdQbXkwZE9MMUV3YjNZNEc1emNIQWpNX0F3Z0NB?oc=5",
-   "also": [
-    {
-     "src": "The European Sting",
-     "title": "Critical News & Insights on European Politics, Economy, Foreign Affairs, Business & Technology - europeansting.com Health and safety at work: 8 August to become European day of rem",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOR0lTZXpUMHZleVVWc0N5NEgtN01IT0hfbm04Y21qb1dNeFpkNklhVVNDYWxEM1dTMlRSOHA4dzM3MDBjcGhEckk0M1Zkakd5NGN2ZlFoT0Y1clVoVDdwYnYzZFQ1bjh6MEM0cGpwdlladmhQRElSQVI0N2ZzbVBUaVowUHY4T2xrbDhvbXdFakJlTjhZMWhES2lZbXE4RjhVVlBPeWIyLXItRjVBRWtNWGwwNko0VVZtc0NlSFA5M0tVdnVGVjBuSGlUSEdUMkxOQlE?oc=5"
-    }
-   ],
-   "outlets": 2
-  },
-  {
-   "title": "Health and safety at work: 8 August to become European day of remembrance for victims of accidents at work",
    "url": "https://www.consilium.europa.eu/hu/press/press-releases/2026/11/24/health-and-safety-at-work-8-august-to-become-european-day-of-remembrance-for-victims-of-accidents-at-work/",
    "src": "Council, European Union",
    "feed": "Council of the EU (health)",
@@ -7848,7 +7831,7 @@
    "inhoud": 0,
    "score": 5,
    "gnews": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNczg0MjV6VmxoMHVlbFZUOVYtX2RsQXAxd0ZoMG8wbDZaSnZnMXYydmdZU0FwWDZMLUhhTFM2SS1yQWs3bTh5UjFzU1FYTUg5eER6MVNFTFExbWhidGUxa0ktdWxPdk9NMHZodndhbDNtaFpjSWRGdFB6ai1vY1BrcU14akRXRjdXTm9RR29YVEhUZllJakFwN2VBQTVocnQ5ZFdWQlo5NkhGeXd2SHdVTjk2SXU0RnBuUENwWXJnOEJQNThNNjk4S0gyV3VhZmtsYmJXOVd1ZEpjcmx3eHNpbGVwMjNYNDQ0N045QUl0VVMyVlJnVnZSZFJ5T1ZmUkNGMUVv?oc=5",
-   "lead": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/24/health-and-safety-at-work-8-august-to-become-european-day-of-remembrance-for-victims-of-accidents-at-work/"
+   "lead": "https://www.consilium.europa.eu/et/press/press-releases/2026/11/24/health-and-safety-at-work-8-august-to-become-european-day-of-remembrance-for-victims-of-accidents-at-work/"
   },
   {
    "title": "Health and safety at work: 8 August to become European day of remembrance for victims of accidents at work",
@@ -7862,7 +7845,14 @@
    "inhoud": 0,
    "score": 7,
    "gnews": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPNkZiNjVRV1owUzkyV2pFN1Zjd2hHb0R5OURsbkhobmkzRkF4clhmY2JBX3ZXRm04OURIRzRrZTN0Y1FyMWVndHMzTmFEMHdkZmZ5ZFB4M2Vaem93a3JuWC00ODJfZTIxdEthXy1WWkszVnY0QkdHSWdER1R5SDVuNV8yZFc1ZXl5MHhYRDVmREQxRHRSbnMzQ0JoMmtXY0VjTG9PWHNOWnZmeHRpRFZ0SG93SWVYTGs4YW9Gdk1LR3NZb2RmZ2oxdlpwYVpnT1Z4a0hCTFY2b0FiZmViZ1d4Q3FxV3JGX3hSeTcwYTJTd0JyOWVlSVp5WmZGQnQ1eWxLcGNF?oc=5",
-   "lead": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/24/health-and-safety-at-work-8-august-to-become-european-day-of-remembrance-for-victims-of-accidents-at-work/"
+   "also": [
+    {
+     "src": "The European Sting",
+     "title": "Critical News & Insights on European Politics, Economy, Foreign Affairs, Business & Technology - europeansting.com Health and safety at work: 8 August to become European day of rem",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOR0lTZXpUMHZleVVWc0N5NEgtN01IT0hfbm04Y21qb1dNeFpkNklhVVNDYWxEM1dTMlRSOHA4dzM3MDBjcGhEckk0M1Zkakd5NGN2ZlFoT0Y1clVoVDdwYnYzZFQ1bjh6MEM0cGpwdlladmhQRElSQVI0N2ZzbVBUaVowUHY4T2xrbDhvbXdFakJlTjhZMWhES2lZbXE4RjhVVlBPeWIyLXItRjVBRWtNWGwwNko0VVZtc0NlSFA5M0tVdnVGVjBuSGlUSEdUMkxOQlE?oc=5"
+    }
+   ],
+   "outlets": 2
   },
   {
    "title": "Health and safety at work: 8 August to become European day of remembrance for victims of accidents at work",
@@ -7877,7 +7867,7 @@
    "inhoud": 0,
    "score": 5,
    "gnews": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOYVR4MDNBTTFoV0pxRWxHY2RUMm1DcWRxYlVrUk95ZEFkZW1fak44WEVGemNXc3BJS0NiM2tQMUpjLVpJV0djMUZzVDlSRWZoUTRQUzExaVdJMVN0TTh2RWRRNWxGcGw1Yk8zdFlFSEdxRXkzQlV0N3kxUnJuYnoyUE1LWUxlSGFpTERqc0poYjFfOThVaHV3WUk2QnhjeTNpS1pyUS1WbGd2c0FKTWZCT2FibUZZR2p4ek1QMTA1Y1BneTN2S1dfYXI0REtTRzNia1JaNkJuRUltR0NvZGt4WHVoZll2YVdFdnFCZzZQQTl0NE13Q25PZmYzQzVQREo0aDg0?oc=5",
-   "lead": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/24/health-and-safety-at-work-8-august-to-become-european-day-of-remembrance-for-victims-of-accidents-at-work/"
+   "lead": "https://www.consilium.europa.eu/et/press/press-releases/2026/11/24/health-and-safety-at-work-8-august-to-become-european-day-of-remembrance-for-victims-of-accidents-at-work/"
   },
   {
    "title": "Health and safety at work: 8 August to become European day of remembrance for victims of accidents at work",
@@ -7892,7 +7882,7 @@
    "inhoud": 0,
    "score": 5,
    "gnews": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNNW5FUXZUQnFJc3hqcGhBUEJuN0NMY2tJOHF1ODRiVURSMnNqd2hxVGxjRjh2ZVJKUzQ3SHk3YlBIdDU1c1E5UHpUZW9nOXpfY203Mm9tdVpudjdKYjlkTTNoSjVIWFpzT3JoSmxXVFRmWE1selE1OXdFWlZWcldYQkhHNW1MdTRDaU1Ib3l3SklMTmpFMk1BYXRwdHlXRHRMMHJ6S3pvNHUycXExQ3ZiNTVZeWpTNU9VNVRQbVJVZC1vTlBtS3FONmNBS004TTRwNEt2UjB3WklMRWNjMGgwQmhlbmJWMEN2QlA4VGJ2b29id09fX2Y1XzY5el9VcVNzcXVF?oc=5",
-   "lead": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/24/health-and-safety-at-work-8-august-to-become-european-day-of-remembrance-for-victims-of-accidents-at-work/"
+   "lead": "https://www.consilium.europa.eu/et/press/press-releases/2026/11/24/health-and-safety-at-work-8-august-to-become-european-day-of-remembrance-for-victims-of-accidents-at-work/"
   },
   {
    "title": "Correction: Identification of two genomic cryptotypes of Plasmodium malariae in Africa",
@@ -7942,6 +7932,21 @@
    "inhoud": 4,
    "score": 7,
    "gnews": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZDVpeXdOWnBvRS13QmNSRW5BVzJYZTk5Uzk0a0F0eUF6aHc5S1FUTnVDWFZLWTZzYUdqZFVpZ0lldzNJaU8zNnFVb1V6aU16ZTYwUnAwa29lQmJnc3I3all1V1BjLUFTZ3BTLTg5bVNwZHI3ZmY5VzBfVEl0MF8xZXp1ZG9faGMzaVVwcmRfS2hTVHVjRS05M0NmbmZKWnJpN0tCZg?oc=5"
+  },
+  {
+   "title": "Health and safety at work: 8 August to become European day of remembrance for victims of accidents at work",
+   "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/24/health-and-safety-at-work-8-august-to-become-european-day-of-remembrance-for-victims-of-accidents-at-work/",
+   "src": "Council, European Union",
+   "feed": "Council of the EU (health)",
+   "cat": "eu",
+   "date": "2026-11-24T08:00:00+00:00",
+   "summary": "Health and safety at work: 8 August to become European day of remembrance for victims of accidents at work Council, European Union",
+   "domain": "consilium.europa.eu",
+   "fallback": true,
+   "inhoud": 0,
+   "score": 5,
+   "gnews": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNd2VhRjBVcEthMjNoV1Z0WXphVVlRSjhDTWI5R0NrdXFuVE5mOFk3MnBEdWtrdW01THpGRUJGSHhDbzByMGpHbEUybHdiTUhtczNocHplQkM2MHc3dHlSTDg0S2hpaEJnN25HMVpCbDBCbnoxY05qdkYwMnVEYTVyamcwdmtOVEpKaTBwbnpoREZGeFhzaktxRlF4OEZVcjlOZ2F6U1EzbjlMRDBNQmpXOEZ0LUpuejdxc205c0Zfa2pqbzU4TEJLa2VyZTBwQlVTbkFEaDJjbUh1ZFdFTXlmMDBfaXc0OVdQbXkwZE9MMUV3YjNZNEc1emNIQWpNX0F3Z0NB?oc=5",
+   "lead": "https://www.consilium.europa.eu/et/press/press-releases/2026/11/24/health-and-safety-at-work-8-august-to-become-european-day-of-remembrance-for-victims-of-accidents-at-work/"
   },
   {
    "title": "Ignoring poor progress on neglected tropical diseases puts us all at risk",
@@ -8131,19 +8136,6 @@
    "gnews": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNTlPdG4yMGtlN05lUXJ6MGNoNE5WVWVYVHNHZzNRaS1RbDRaQlR4bTBoZVhqNG0wX2oxTGF3dVBCeEF5SEJUQlN5TzdQcWFSd0pDaHJSMTBtMHZqcTc2QTJkSFNuT3NDUzl0Wl9na1cxOXRuLXlqTXBNckZzRVlHNVIySzE3UGs5SjNVY2J5N1RKLXFPTmhEb3JKWmVlTnR4Xzk3NzBUWlhVNGJiUmdGc0tSVUlmaFJHNlowUGxnYUdzaXhlNEZsVFltal9ZazBiRzBvTmhEMWtNbVZm?oc=5"
   },
   {
-   "title": "WHO Advances Pathogen Access Ahead of Meeting on Pandemics",
-   "url": "https://cmmonline.com/news/who-advances-pathogen-access-ahead-of-meeting-on-pandemics",
-   "src": "Cleaning & Maintenance Management",
-   "feed": "Pandemic Agreement",
-   "cat": "pandemic",
-   "date": "2026-11-23T02:03:42+00:00",
-   "summary": "WHO Advances Pathogen Access Ahead of Meeting on Pandemics Cleaning & Maintenance Management",
-   "domain": "cmmonline.com",
-   "inhoud": 10,
-   "score": 14,
-   "gnews": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMjZpS3g3OHZkaXctdlNhYlo1UXdpWW1pcWRrYjA1NGZ2RVRHajA0ZHgyamZqNGVIVlphTEpUM3FoTDlYQXcwQVczMGxEZVVscFAtd0Q2MlB5SWIwVWJnWEQ4UmNLRU9zUHhXOEg4Q01ET2dBOTFyckxnbnlQQzRDSGNYcFJiLU5lZWI3RVFn?oc=5"
-  },
-  {
    "title": "Thailand Science Research and Innovation to invest in the Dengue Alliance",
    "url": "https://dndi.org/press-releases/2026/thailand-science-research-innovation-invest-dengue-alliance/",
    "src": "DNDi",
@@ -8154,6 +8146,19 @@
    "domain": "dndi.org",
    "inhoud": 4,
    "score": 7
+  },
+  {
+   "title": "WHO Advances Pathogen Access Ahead of Meeting on Pandemics",
+   "url": "https://cmmonline.com/news/who-advances-pathogen-access-ahead-of-meeting-on-pandemics",
+   "src": "Cleaning & Maintenance Management",
+   "feed": "Pandemic Agreement",
+   "cat": "pandemic",
+   "date": "2026-11-23T00:00:00+00:00",
+   "summary": "WHO Advances Pathogen Access Ahead of Meeting on Pandemics Cleaning & Maintenance Management",
+   "domain": "cmmonline.com",
+   "inhoud": 10,
+   "score": 14,
+   "gnews": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMjZpS3g3OHZkaXctdlNhYlo1UXdpWW1pcWRrYjA1NGZ2RVRHajA0ZHgyamZqNGVIVlphTEpUM3FoTDlYQXcwQVczMGxEZVVscFAtd0Q2MlB5SWIwVWJnWEQ4UmNLRU9zUHhXOEg4Q01ET2dBOTFyckxnbnlQQzRDSGNYcFJiLU5lZWI3RVFn?oc=5"
   },
   {
    "title": "Commission, Experts Seek Sustainable Domestic Funding For Family Planning",
@@ -8427,19 +8432,6 @@
    "domain": "cidrap.umn.edu",
    "inhoud": 10,
    "score": 12
-  },
-  {
-   "title": "One Health collaboration leads to potential targets against leishmaniasis, a parasitic disease",
-   "url": "https://medicalxpress.com/news/2026-11-health-collaboration-potential-leishmaniasis-parasitic.html",
-   "src": "Medical Xpress",
-   "feed": "NTD news",
-   "cat": "ntd",
-   "date": "2026-11-19T21:40:01+00:00",
-   "summary": "One Health collaboration leads to potential targets against leishmaniasis, a parasitic disease Medical Xpress",
-   "domain": "medicalxpress.com",
-   "inhoud": 10,
-   "score": 9,
-   "gnews": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeU5DeTJ3dWxJekhzYXhhLXR0MFNnUTJJN0x3OFI4TXBKQmlmMEJPakpqZktsRzdXc1I2X2tfNGRxRkRnNGlSemFyTE9WbGF3RVkwamF4aHhpdTdvN3ZONm1oRGdzWUI3dV8yUklFbl84azhLTEppaTYtWmMtZDJ3TmJfTzhyYjhtZFJkOXllSWREQzhpejJIU1BaUWFyd1k?oc=5"
   },
   {
    "title": "No Longer Just the Numbers: The Negative Impact of the United States Disinvesting from International Family Planning, 2025",
@@ -8746,6 +8738,19 @@
    "domain": "dndi.org",
    "inhoud": 0,
    "score": 3
+  },
+  {
+   "title": "European Commission announces collaboration between climate and health funders",
+   "url": "https://www.zonmw.nl/en/news/european-commission-announces-collaboration-between-climate-and-health-funders",
+   "src": "ZonMw",
+   "feed": "EU health policy",
+   "cat": "eu",
+   "date": "2026-11-16T08:00:00+00:00",
+   "summary": "European Commission announces collaboration between climate and health funders ZonMw",
+   "domain": "zonmw.nl",
+   "inhoud": 4,
+   "score": 7,
+   "gnews": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOekZXaGM3ZHhJMFFXajNsNmo5TUstQzdwU2FMc0JXNFdtYnFiVmpuUkFwbTV5RHdKajl0SVVEd1JERDJpZ1pyYkhyVWhtMGJqelZ0eW5HejZiVlB3eHlMdzBKc0NaVWdiRWI2TjR5endUT1p1bHJMZGdXaDRMd3NLSTAteWVyNmxUZG52Q3dtODY3dFRJWWhJZmdrNDRoeDZMQmxMd3NLWEo5c0E?oc=5"
   },
   {
    "title": "CARB-X supports UNSW Sydney’s synthetic darobactin analogues",
@@ -9095,19 +9100,6 @@
    "score": 18,
    "inhoud": 12,
    "gnews": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNOHoxT1JZM1B5V3ppRWs3RUJ1TUdqZFZRVks0eGRGUGpiQUZNSGUwOUJkMC12U3NULTFSWkJKZU1JdzFDOE1KU2lKM2Rrb0t3VDJqcmVpbUN0SWRxamstUUVkWFpBXzRsQVFLSXlRQWJ6N3V0cko4R1pJZWd4TExoWmYyODVIUVgtcWNEY2M0ZE0yemUwUGtFbHo1OEtOdGlwcFFPc3F1LVVHUzZWY1BVRHp3a0cyWUxkVEs3X1h2UmpZMVNiOHhSOFJZaXdZbEUyMS03bnBKVTB1RmM?oc=5"
-  },
-  {
-   "title": "CARB-X: Antibacterial Accelerator Program Guide",
-   "url": "https://casrai.org/guides/carb-x",
-   "src": "CASRAI",
-   "feed": "Antibiotic R&D (GARDP, CARB-X)",
-   "cat": "amr",
-   "date": "2026-11-07T08:00:00+00:00",
-   "summary": "CARB-X: Antibacterial Accelerator Program Guide CASRAI",
-   "domain": "casrai.org",
-   "inhoud": 0,
-   "score": 2,
-   "gnews": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5qWWV1cTc5aUxsSjV1ZnBFZWZPZG51Slk3cUhWZ0lQVTJYd2I4SnpRWUZIZUV4NGV2MkYyTnR2OFdzTEpnWUdN?oc=5"
   },
   {
    "title": "Extreme heat and climate-sensitive infectious diseases",
