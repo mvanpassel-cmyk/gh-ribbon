@@ -6,7 +6,7 @@ on:
   # 4 tot 8 uur. Deze cron blijft als reserve en slaat over als de laatste oogst
   # minder dan 40 minuten oud is.
   schedule:
-    - cron: "17 * * * *"
+    - cron: "7,27,47 * * * *"   # meer kansen: GitHub slaat de meeste beurten over
   workflow_dispatch:           # Worker, of de knop in de Actions-tab
   push:
     paths:

@@ -108,9 +108,12 @@ FEEDS = [
     # (gemeten 10-11-2026). De Google News-zoekopdracht "ProMED-mail outbreak"
     # leverde stukken óver ProMED van willekeurige sites. Daarom uit.
     {"label": "CIDRAP Public Health", "cat": "promed", "urls": [
-        "https://www.cidrap.umn.edu/news/91/rss"]},          # geverifieerd
+        "https://www.cidrap.umn.edu/news/91/rss",
+        # sinds ~14-12-2026 weigert cidrap.umn.edu deze feed (403); dan via Google News
+        gnews("site:cidrap.umn.edu when:7d")]},
     {"label": "CIDRAP Pandemic Influenza", "cat": "promed", "urls": [
-        "https://www.cidrap.umn.edu/news/86/rss"]},          # geverifieerd
+        "https://www.cidrap.umn.edu/news/86/rss",
+        gnews("site:cidrap.umn.edu (intitle:flu OR intitle:influenza OR intitle:H5N1) when:14d")]},
     {"label": "Eurosurveillance", "cat": "promed", "urls": [
         # eurosurveillance.org zit achter een Cloudflare-uitdaging; Crossref heeft
         # elk nieuw artikel binnen een dag (ISSN 1560-7917).
@@ -207,7 +210,8 @@ FEEDS = [
 
     # --- AMR ----------------------------------------------------------------------
     {"label": "CIDRAP Stewardship", "cat": "amr", "urls": [
-        "https://www.cidrap.umn.edu/news/48/rss"]},          # geverifieerd
+        "https://www.cidrap.umn.edu/news/48/rss",
+        gnews("site:cidrap.umn.edu (intitle:antibiotic OR intitle:antimicrobial OR intitle:resistant OR intitle:resistance) when:14d")]},
     {"label": "AMR Industry / news", "cat": "amr", "urls": [
         "https://www.news-medical.net/tag/feed/Antimicrobial-Resistance.aspx",
         gnews("antimicrobial resistance policy")]},
