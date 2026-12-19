@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T17:15:16+00:00",
+ "generated": "2026-12-19T20:28:35+00:00",
  "feeds_ok": 62,
  "feeds_tot": 62,
  "status": {
@@ -91,7 +91,7 @@
   },
   "ReliefWeb Health": {
    "ok": true,
-   "msg": "6 items (via kandidaat 2)",
+   "msg": "7 items (via kandidaat 2)",
    "cat": "emerg",
    "via": 2,
    "fallback": true,
@@ -163,11 +163,10 @@
   },
   "UNAIDS": {
    "ok": true,
-   "msg": "7 items (via kandidaat 2)",
+   "msg": "10 items",
    "cat": "global",
-   "via": 2,
-   "fallback": true,
-   "errors": "[1] HTTPError: HTTP Error 403: Forbidden"
+   "via": 1,
+   "fallback": false
   },
   "Lancet Countdown": {
    "ok": true,
@@ -224,7 +223,7 @@
   },
   "Council of the EU (health)": {
    "ok": true,
-   "msg": "5 items",
+   "msg": "6 items",
    "cat": "eu",
    "via": 1,
    "fallback": true
@@ -461,6 +460,31 @@
  },
  "items": [
   {
+   "title": "Global patient data helps AI spot rare genetic disorders more accurately - Medical Xpress",
+   "url": "https://medicalxpress.com/news/2026-12-global-patient-ai-rare-genetic.html",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2026-12-19T19:13:19+00:00",
+   "summary": "This global dataset was made possible by the international GestaltMatcher ... Allied health · Occupational medicine · Sports medicine · Clinical ...",
+   "domain": "medicalxpress.com",
+   "inhoud": 5,
+   "score": 5
+  },
+  {
+   "title": "WHO chief pushes for truce in Congo as violence hampers Ebola response",
+   "url": "https://www.theglobeandmail.com/world/article-world-health-organization-chief-congo-ebola-outbreak/",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-19T19:04:50+00:00",
+   "summary": "World Health Organization director-general Tedros Adhanom Ghebreyesus says insecurity is the biggest obstacle to containing the fastest-growing ...",
+   "domain": "theglobeandmail.com",
+   "inhoud": 10,
+   "score": 13,
+   "lead": "https://www.washingtonpost.com/world/2026/12/18/ebola-congo-tedros-who-dg-disease-virus/a987b3f8-fac0-11f1-bec4-04625276562d_story.html"
+  },
+  {
    "title": "Nipah virus infection-India",
    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634",
    "src": "WHO Disease Outbreak News",
@@ -471,6 +495,78 @@
    "domain": "who.int",
    "inhoud": 16,
    "score": 24
+  },
+  {
+   "title": "Clinical care seeking before, during, and after telemedicine abortion in US states with and ...",
+   "url": "https://www.thelancet.com/journals/lanogw/article/PIIS3050-5038(26)00292-X/abstract",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2026-12-19T18:59:16+00:00",
+   "summary": "The Lancet Global Health · The Lancet Haematology · The Lancet Healthy ... Global Health Hub · Commissions · Series · Global Burden of Disease · Climate ...",
+   "domain": "thelancet.com",
+   "inhoud": 10,
+   "score": 15
+  },
+  {
+   "title": "Deputy Shot During Mental Health Emergency in Lincoln County - WSOC TV",
+   "url": "https://www.wsoctv.com/news/deputy-shot-during-mental-health-emergency-lincoln-county/TFDO7NLZ6E3OBICOZNH7HDYLQE/",
+   "src": "Health Emergency",
+   "feed": "Health Emergency",
+   "cat": "emerg",
+   "date": "2026-12-19T18:55:06+00:00",
+   "summary": "A Lincoln County Deputy was shot Saturday morning, according to the Lincoln County Sheriff's Office. A deputy was responding to a call on South ...",
+   "domain": "wsoctv.com",
+   "inhoud": 4,
+   "score": 4
+  },
+  {
+   "title": "Trauma, despair, fear: ICE detention has lasting mental health effects - USA Today",
+   "url": "https://www.usatoday.com/story/news/nation/2026/12/19/ice-immigration-detention-mental-health/93172500007/",
+   "src": "Health Emergency",
+   "feed": "Health Emergency",
+   "cat": "emerg",
+   "date": "2026-12-19T18:42:22+00:00",
+   "summary": "Audio from 911 calls, dispatch response logs and emergency services records reviewed by the USA TODAY Network show evidence of a mental health ...",
+   "domain": "usatoday.com",
+   "inhoud": 4,
+   "score": 4
+  },
+  {
+   "title": "AI can predict your risk of death from just one photo of your face | ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261217201312.htm",
+   "src": "Health Emergency",
+   "feed": "Health Emergency",
+   "cat": "emerg",
+   "date": "2026-12-19T18:33:42+00:00",
+   "summary": "... could include emergency departments, telemedicine consultations, and medical services operating outside regular office hours. By helping healthcare ...",
+   "domain": "sciencedaily.com",
+   "inhoud": 4,
+   "score": 4
+  },
+  {
+   "title": "Connecting adaptation pathways and the global climate change scenario framework",
+   "url": "https://www.nature.com/articles/s44168-026-00447-2",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2026-12-19T17:40:56+00:00",
+   "summary": "Department of Global Health , University of Washington, Seattle, WA, USA. Kristie L. Ebi. Department of Environmental and Occupational Health ...",
+   "domain": "nature.com",
+   "inhoud": 4,
+   "score": 9
+  },
+  {
+   "title": "WHO Recommends Influenza Vaccine Composition for 2027 Southern Hemisphere Season",
+   "url": "https://www.idse.net/Influenza/Article/12-26/WHO-Recommends-Influenza-Vaccine-Composition-for-2027-Southern-Hemisphere-Season/82434",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2026-12-19T17:02:09+00:00",
+   "summary": "The World Health Organization has announced its recommended influenza ... international consultation of experts who reviewed recent global surveillance ...",
+   "domain": "idse.net",
+   "inhoud": 20,
+   "score": 20
   },
   {
    "title": "Patient Advocacy Highlights Challenges of Recurrent Infections and Antimicrobial Resistance During World Awareness Week",
@@ -485,6 +581,18 @@
    "score": 2
   },
   {
+   "title": "Global health funding cuts raise concerns over Europe's security, report warns - Euronews",
+   "url": "https://www.euronews.com/2026/12/19/global-health-funding-cuts-raise-concerns-over-europes-security-report-warns",
+   "src": "Health Emergency",
+   "feed": "Health Emergency",
+   "cat": "emerg",
+   "date": "2026-12-19T16:36:20+00:00",
+   "summary": "“Emergency preparedness in healthcare often depends on investments ... Existing EU health instruments, including the European Health Emergency ...",
+   "domain": "euronews.com",
+   "inhoud": 21,
+   "score": 21
+  },
+  {
    "title": "Why Human Rights And Country Leadership Must Shape The Future Of Global Health",
    "url": "https://healthpolicy-watch.news/why-human-rights-and-country-leadership-must-shape-the-future-of-global-health/",
    "src": "Global Health",
@@ -497,16 +605,17 @@
    "score": 20
   },
   {
-   "title": "Global health funding cuts raise concerns over Europe's security, report warns - Euronews",
-   "url": "https://www.euronews.com/2026/12/19/global-health-funding-cuts-raise-concerns-over-europes-security-report-warns",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-19T13:46:33+00:00",
-   "summary": "Experts warn that underinvestment in disease surveillance and prevention outside of the European Union could leave the bloc more exposed to future ...",
-   "domain": "euronews.com",
-   "inhoud": 12,
-   "score": 12
+   "title": "WHO chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
+   "url": "https://www.the-journal.com/articles/associated-press/who-chief-arrives-in-eastern-congo-to-push-for-truce-as-violence-hampers-ebola-response/",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-19T15:17:34+00:00",
+   "summary": "FILE - Tedros Adhanom Ghebreyesus, Director General of the World Health Organization (WHO), attend a news conference, at the WHO headquarters in ...",
+   "domain": "the-journal.com",
+   "inhoud": 7,
+   "score": 10,
+   "lead": "https://www.washingtonpost.com/world/2026/12/18/ebola-congo-tedros-who-dg-disease-virus/a987b3f8-fac0-11f1-bec4-04625276562d_story.html"
   },
   {
    "title": "Trends and inequities in childhood immunisation coverage across West Africa, 1992–2024",
@@ -545,19 +654,6 @@
    "score": 4
   },
   {
-   "title": "WHO chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
-   "url": "https://www.bostonglobe.com/2026/12/19/world/who-chief-congo-truce-violence-ebola-response/",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-19T12:07:15+00:00",
-   "summary": "The head of the World Health Organization has arrived in Bunia, Congo, to push for a truce amid worsening insecurity that hampers efforts to contain ...",
-   "domain": "bostonglobe.com",
-   "inhoud": 4,
-   "score": 10,
-   "lead": "https://www.washingtonpost.com/world/2026/12/18/ebola-congo-tedros-who-dg-disease-virus/a987b3f8-fac0-11f1-bec4-04625276562d_story.html"
-  },
-  {
    "title": "Opinion: What do students gain from the first two years of medical school?",
    "url": "https://www.statnews.com/2026/12/19/stat-letters-to-editor-medical-school-step-1-deramiocel-china-biotech/?utm_campaign=rss",
    "src": "STAT News",
@@ -580,18 +676,6 @@
    "domain": "aa.com.tr",
    "inhoud": 14,
    "score": 14
-  },
-  {
-   "title": "WHO Recommends Influenza Vaccine Composition for 2027 Southern Hemisphere Season",
-   "url": "https://www.idse.net/Influenza/Article/12-26/WHO-Recommends-Influenza-Vaccine-Composition-for-2027-Southern-Hemisphere-Season/82434",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-19T11:02:09+00:00",
-   "summary": "The World Health Organization has announced its recommended influenza vaccine composition for the 2027 Southern Hemisphere influenza season, ...",
-   "domain": "idse.net",
-   "inhoud": 8,
-   "score": 8
   },
   {
    "title": "global health risks and opportunities in vaccine manufacturing diversification - LSE Research Online",
@@ -1449,7 +1533,7 @@
    "feed": "Health Policy Watch",
    "cat": "policy",
    "date": "2026-12-18T14:11:15+00:00",
-   "summary": "The communications director of the Africa Centres for Disease Control and Prevention (Africa CDC) has accused the agency of a culture of fear and a “witch hunt” against staff seen as disloyal, in a signed letter to Director-General Dr Jean Kaseya as he seeks a second term. Saran Koly emailed the let",
+   "summary": "The communications director of the Africa Centres for Disease Control and Prevention (Africa CDC) has accused the agency of a culture of fear and a “witch hunt” against staff seen as disloyal, in a letter to Director-General Dr Jean Kaseya as he seeks a second term. Saran Koly emailed the letter, sh",
    "domain": "healthpolicy-watch.news",
    "inhoud": 9,
    "score": 13
@@ -1767,6 +1851,20 @@
    "domain": "rapporteur.com",
    "inhoud": 2,
    "score": 7
+  },
+  {
+   "title": "Coordinateur de Projet - Ebola - H/F",
+   "url": "https://reliefweb.int/job/4243483/coordinateur-de-projet-ebola-hf",
+   "src": "ReliefWeb",
+   "feed": "ReliefWeb Health",
+   "cat": "emerg",
+   "date": "2026-12-18T10:20:48+00:00",
+   "summary": "Coordinateur de Projet - Ebola - H/F ReliefWeb",
+   "domain": "reliefweb.int",
+   "fallback": true,
+   "inhoud": -16,
+   "score": -12,
+   "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10RjJ4elJoZkN1RWkwbzlLblFkVWxkRS1vR3BWTFdsaTdWXzFNYTZWaWRPNEF6U1JHS3JjZ2RjbFFFVmRZcjhEZDJwMVp1R09NSGpKX0tMNkpRYVpUWkx4WDlBcVBaRmVrQ0c5MENSQ082cjg?oc=5"
   },
   {
    "title": "Special edition: Delivering lasting systems change",
@@ -2087,26 +2185,6 @@
    "gnews": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOUNJUnJQX1VfZ09sMk9PZGFHVGhlZmt6VWVqZzlVc0Q0cWxNLWpwZldpQXZ4bm9yVE5RaTFNaXZYellRUUhvM0hhWjlkUWxxTm1JWTY1MVl4bHpqODhrdnNmUC1KTm9YYlhQVVpadDdaeTdPcm1BYWNaSVRDRXREQnRJQTJnemM?oc=5"
   },
   {
-   "title": "WHO chief arrives in Congo to push for truce in the rebel conflict disrupting Ebola response",
-   "url": "https://www.washingtonpost.com/world/2026/12/18/ebola-congo-tedros-who-dg-disease-virus/a987b3f8-fac0-11f1-bec4-04625276562d_story.html",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-18T00:00:00+00:00",
-   "summary": "The head of the World Health Organization has met with partners in Congo to bolster the response to the Ebola outbreak and press for a truce in ...",
-   "domain": "washingtonpost.com",
-   "inhoud": 11,
-   "score": 14,
-   "also": [
-    {
-     "src": "bostonglobe.com",
-     "title": "WHO chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
-     "url": "https://www.bostonglobe.com/2026/12/19/world/who-chief-congo-truce-violence-ebola-response/"
-    }
-   ],
-   "outlets": 2
-  },
-  {
    "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza - UN News",
    "url": "https://news.un.org/en/story/2026/12/1169035",
    "src": "Global Health",
@@ -2117,6 +2195,31 @@
    "domain": "news.un.org",
    "inhoud": 12,
    "score": 19
+  },
+  {
+   "title": "WHO chief arrives in Congo to push for truce in the rebel conflict disrupting Ebola response",
+   "url": "https://www.washingtonpost.com/world/2026/12/18/ebola-congo-tedros-who-dg-disease-virus/a987b3f8-fac0-11f1-bec4-04625276562d_story.html",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-18T00:00:00+00:00",
+   "summary": "The head of the World Health Organization has met with partners in Congo to bolster the response to the Ebola outbreak and press for a truce in ...",
+   "domain": "washingtonpost.com",
+   "inhoud": 11,
+   "score": 15,
+   "also": [
+    {
+     "src": "theglobeandmail.com",
+     "title": "WHO chief pushes for truce in Congo as violence hampers Ebola response",
+     "url": "https://www.theglobeandmail.com/world/article-world-health-organization-chief-congo-ebola-outbreak/"
+    },
+    {
+     "src": "the-journal.com",
+     "title": "WHO chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
+     "url": "https://www.the-journal.com/articles/associated-press/who-chief-arrives-in-eastern-congo-to-push-for-truce-as-violence-hampers-ebola-response/"
+    }
+   ],
+   "outlets": 3
   },
   {
    "title": "Trump's Cuts to Global Health Endanger US, Senate Democrats Say - Bloomberg",
@@ -2461,6 +2564,20 @@
    "domain": "healthbeat.org",
    "inhoud": 4,
    "score": 4
+  },
+  {
+   "title": "CWD digest: Wyoming moose tests positive; expanded impact on deer in New York, Minnesota",
+   "url": "https://www.cidrap.umn.edu/chronic-wasting-disease/cwd-digest-wyoming-moose-tests-positive-expanded-impact-deer-new-york",
+   "src": "CIDRAP",
+   "feed": "CIDRAP Public Health",
+   "cat": "promed",
+   "date": "2026-12-17T17:46:00+00:00",
+   "summary": "CWD digest: Wyoming moose tests positive; expanded impact on deer in New York, Minnesota CIDRAP",
+   "domain": "cidrap.umn.edu",
+   "fallback": true,
+   "inhoud": 0,
+   "score": 4,
+   "gnews": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQalZtRTNBTmdVeVBjLVRzUFdXblFydmxtazh0UHRFa0RFN1ZlNzhDR3l3LWZvMkF3b2RpZXhxdk8yVmFGUWhYbVhUcXJOYlhwcEczV3lOVWR6SFpiTUJaN1JJRTJ1WEF2TmZfXzhmU3V6ZUVDcjh4LXNPYm80eHFBM1N6WUVsa2UtTkFoWVpETHR5R2NKMHlSYnJfM21iRDZoOHhncnhKb2pMSTlTZlNoOHNmWkhKSHJiWmJVMA?oc=5"
   },
   {
    "title": "The people behind the animals",
@@ -3449,18 +3566,6 @@
    "gnews": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQNkxWd2o5bVNuX3M0NjBUV0RkbGk0aDlQMjc1eTNQTnZUZWtqUm5Pb28yUXFLendKd3ZYeGwtMC10cTFDSWpqenQzSHhzR0k3T2VzVXIyZ0YybjNwZ3NhTXlhYkF4QnQ3UXVXTkdab0tqNnZmR0dWUzNEamlobnc1UU9FZFpUV0ZSUTN6eFNzamdFdndSaGo0N1QtVndUeERLSXhzcDJ0OWZsWFplOHI5MWx4TTdUSm10MnVKekE5Y2dIR1Y1NXlRelNjVVlyTWptSjRkTVlIRWdiNG1aXzVpYXRQZ2JFTTZsTkFRYmVTOUZfVkVqUlFvOWg2VGg0dw?oc=5"
   },
   {
-   "title": "AS GLOBAL HEALTH AID SHRINKS, NIGERIA'S REFORMS DELIVER — WORLD BANK",
-   "url": "https://health.gov.ng/as-global-health-aid-shrinks-nigerias-reforms-deliver-world-bank/",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-17T03:34:10+00:00",
-   "summary": "... global health assistance declines. At the second Universal Health Coverage (UHC) High-Level Forum in Tokyo, Japan, the Bank identified Nigeria ...",
-   "domain": "health.gov.ng",
-   "inhoud": 10,
-   "score": 13
-  },
-  {
    "title": "Peru declares 90-day nationwide health emergency as El Niño causes dengue fears",
    "url": "https://timesofindia.indiatimes.com/etimes/wellness/peru-declares-90-day-nationwide-health-emergency-as-el-nio-causes-dengue-fears-300000-young-people-to-be-vaccinated-3-million-homes-to-be-inspected/articleshow/136807826.cms",
    "src": "Health Emergency",
@@ -3484,18 +3589,6 @@
    "domain": "rapporteur.com",
    "inhoud": 0,
    "score": 5
-  },
-  {
-   "title": "59 AI Policies, 27 Countries: Students Advance Research on AI in LMICs",
-   "url": "https://dukeghic.org/2026/12/16/ai-policy-in-lmics/",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-17T02:09:28+00:00",
-   "summary": "Responsible AI in global health requires more than good policy intentions. It requires actionable governance, credible evidence, and sustainable ...",
-   "domain": "dukeghic.org",
-   "inhoud": 12,
-   "score": 12
   },
   {
    "title": "Scoop: New bill would force Trump to report on laws for women and girls",
@@ -3739,18 +3832,6 @@
    "domain": "beckershospitalreview.com",
    "inhoud": 4,
    "score": 1
-  },
-  {
-   "title": "WHO chief says 'US is not out' despite bitter departure - Geneva Solutions",
-   "url": "https://genevasolutions.news/global-health/who-chief-says-us-is-not-out-despite-bitter-departure",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-16T21:39:23+00:00",
-   "summary": "Global Health WHO News Published on 16 December 2026 at 21:00. ... We cover five core themes: Climate, Global Health , Peace & Humanitarian ...",
-   "domain": "genevasolutions.news",
-   "inhoud": 12,
-   "score": 12
   },
   {
    "title": "Half of adult solid-organ transplant recipients have no detectable measles antibodies, small study suggests",
@@ -4606,18 +4687,6 @@
    "score": 8
   },
   {
-   "title": "PAHO Launches New Webinar Series to Advance Operational Readiness for Health ...",
-   "url": "https://www.paho.org/en/news/15-12-2026-paho-launches-new-webinar-series-advance-operational-readiness-health-emergencies",
-   "src": "Health Emergency",
-   "feed": "Health Emergency",
-   "cat": "emerg",
-   "date": "2026-12-15T21:38:12+00:00",
-   "summary": "To help countries in the Region of the Americas harness these technologies for emergency preparedness and response, the Pan American Health ...",
-   "domain": "paho.org",
-   "inhoud": 8,
-   "score": 15
-  },
-  {
    "title": "The sickest flu patients have long been given Tamiflu. Now a randomized trial shows no benefit.",
    "url": "https://www.cidrap.umn.edu/influenza-general/sickest-flu-patients-have-long-been-given-tamiflu-now-randomized-trial-shows-no",
    "src": "CIDRAP",
@@ -4644,19 +4713,6 @@
    "inhoud": 0,
    "score": 4,
    "gnews": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcmp1NzFhM243eThRa041eGRPUWtET2pFNHoyRENiSVVYLXpSVFhfSy16Vkd2ZU12XzJCaGFNbmR3UUtENTJoT2NGVF85V2Z4ZkZJY1ZxWXhsblU0X3gzR3liWTRtZGxHel9xRzZBZm94bEU2QXFBWHcteFRUelRiNXhxSkJxZmhraVYtN3R0ckh4MkYzQll3?oc=5"
-  },
-  {
-   "title": "WHO Launches HorizonX Global Simulation Initiative to Test Health Emergency Readiness",
-   "url": "https://seattlechinesetimes.com/2026/12/15/who-launches-horizonx-global-simulation-initiative-to-test-health-emergency-readiness/",
-   "src": "Health Emergency",
-   "feed": "Health Emergency",
-   "cat": "emerg",
-   "date": "2026-12-15T21:18:45+00:00",
-   "summary": "The World Health Organization (WHO) is expanding its HorizonX global health emergency simulation program after launching the initiative in Geneva ...",
-   "domain": "seattlechinesetimes.com",
-   "inhoud": 14,
-   "score": 14,
-   "lead": "https://www.who.int/news/item/15-12-2026-who-launches-horizonx-to-test-health-emergency-preparedness-before-the-next-crisis-strikes"
   },
   {
    "title": "Regional Safeguarding Advisor, United States",
@@ -4730,18 +4786,6 @@
    "inhoud": 12,
    "score": 15,
    "gnews": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNajJjOGZWY2ZyV1NIdFcwQlFSN29GenlQMHNIUmxDV3FUZUFtMXl4RlhfMGNHaFFHa0NCcUh6N25Ta3FPbVhvQ2t2VUJ0MVNvRHZnNmVOQ3dHX0RQWUVYNmVubWIyNHhZV3BRUWd1XzJsTGpZbm9ERDJCZHlqeEdNZDNLR2duZVI0cUtkaGEycFZqV0E0a0h0QWdHXzNPdk1JYnFJRXVYbWtMOXdsWHRxdjR6akxHdkVCRGVnaEwzdG1VWFY2?oc=5"
-  },
-  {
-   "title": "Vaccine hesitancy and America's public health - Medical Xpress",
-   "url": "https://medicalxpress.com/news/2026-12-vaccine-hesitancy-america-health.html",
-   "src": "Health Emergency",
-   "feed": "Health Emergency",
-   "cat": "emerg",
-   "date": "2026-12-15T19:21:14+00:00",
-   "summary": "His vaccine implementation research has paved the way for the provision of vaccines and vaccine messaging in emergency departments. Q: What do you see ...",
-   "domain": "medicalxpress.com",
-   "inhoud": 8,
-   "score": 8
   },
   {
    "title": "WHO’s Global Public Health Intelligence Activities – 2025",
@@ -5014,15 +5058,7 @@
    "summary": "",
    "domain": "who.int",
    "inhoud": 12,
-   "score": 16,
-   "also": [
-    {
-     "src": "seattlechinesetimes.com",
-     "title": "WHO Launches HorizonX Global Simulation Initiative to Test Health Emergency Readiness",
-     "url": "https://seattlechinesetimes.com/2026/12/15/who-launches-horizonx-global-simulation-initiative-to-test-health-emergency-readiness/"
-    }
-   ],
-   "outlets": 2
+   "score": 16
   },
   {
    "title": "ICLA Project Manager North West Syria",
@@ -5299,18 +5335,6 @@
    "gnews": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT3V4T2E4MGlBWnhhbEdreTlRb205QlB4R25LU1dqNFlHQ25YYU1CSFlkYm9DZnZ5WnlLWWtuUjFLTDlqV1JfZlRWZVNZMTdBVFRwM3ptcF9KV2NkaXQwWmxjQjNvcFE2LVZLb1BmZ0N2YlRZNVFDN09xOFpMR0ZlRzlJeUh5Z0xYMFZYcnNXaW1sUGhPTFRnVjRxVUxGN2JESW1UUjdEWVQ0MHlOSVVDMThTWnpJTU1TV0JjSV94WmlMUk5fSXc?oc=5"
   },
   {
-   "title": "Senator Collins' Bipartisan Bill to Expand Rural Access to Emergency Maternal Health Care",
-   "url": "https://www.collins.senate.gov/newsroom/bill-passed-senator-collins-bipartisan-bill-to-expand-rural-access-to-emergency-maternal-health-care",
-   "src": "Health Emergency",
-   "feed": "Health Emergency",
-   "cat": "emerg",
-   "date": "2026-12-15T02:28:45+00:00",
-   "summary": "It would help prepare rural health care facilities that do not now have a designated labor and delivery unit to respond to obstetric emergencies ,” ...",
-   "domain": "collins.senate.gov",
-   "inhoud": 4,
-   "score": 7
-  },
-  {
    "title": "New research fund opens to tackle Asia-Pacific health security on antimicrobial resistance",
    "url": "https://science.org.au/news-events/news-views/new-research-fund-opens-tackle-asia-pacific-health-security-antimicrobial-resistance",
    "src": "Australian Academy of Science",
@@ -5382,6 +5406,20 @@
    "domain": "thelancet.com",
    "inhoud": -6,
    "score": -5
+  },
+  {
+   "title": "What happens in the bathroom doesn’t stay in the bathroom, study of traveling viruses suggests",
+   "url": "https://www.cidrap.umn.edu/influenza-general/what-happens-bathroom-doesn-t-stay-bathroom-study-traveling-viruses-suggests",
+   "src": "CIDRAP",
+   "feed": "CIDRAP Public Health",
+   "cat": "promed",
+   "date": "2026-12-14T21:44:00+00:00",
+   "summary": "What happens in the bathroom doesn’t stay in the bathroom, study of traveling viruses suggests CIDRAP",
+   "domain": "cidrap.umn.edu",
+   "fallback": true,
+   "inhoud": 0,
+   "score": 4,
+   "gnews": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ2lUbllMV3hpb0RGb2hLN1o1dnRzM0JqbFBybDRJWUhPR09ueHFBVllLWXBHbFZpUTY3WFVxdGtCY1FfYXp3OV9mZmtPS1hEeTdFSUdlNm9yaEYxU0tGdDNQVHIwN3lvMVFtWTdxTG1rRjRtXzJHc1ZKVzhtQkViRFZEYmY4TzRxYVhFblk4V2cwaXlVZ0V6QVpFYkhQU3JHSjc1V1ljdmQzWGl4TFhnMDdBRlN0MWhpMWhmMlZB?oc=5"
   },
   {
    "title": "World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship",
@@ -6376,20 +6414,6 @@
    "score": 9
   },
   {
-   "title": "Quick takes: More Gavi funds for Ebola, flu vax efficacy in UK, LA County avian flu alert",
-   "url": "https://www.cidrap.umn.edu/ebola/quick-takes-more-gavi-funds-ebola-flu-vax-efficacy-uk-la-county-avian-flu-alert",
-   "src": "CIDRAP",
-   "feed": "CIDRAP Pandemic Influenza",
-   "cat": "promed",
-   "date": "2026-12-11T18:19:00+00:00",
-   "summary": "Quick takes: More Gavi funds for Ebola, flu vax efficacy in UK, LA County avian flu alert CIDRAP",
-   "domain": "cidrap.umn.edu",
-   "fallback": true,
-   "inhoud": 14,
-   "score": 18,
-   "gnews": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY0wzUDFOa2c5MUpWX0EydnoyUVFCRWlSbGZ5V0wwVW5PM0FwNU1ReGdTMDBodmhTMDdzZXRrT3BTWUstbUpQdGdQYjJyTmNTUGU1X1BSRzNmZmtRY2poSGEwRWY3aWducmRVeENoalVFbk5zbWJSNVhlSkFteHJadEI1QnVtZWtDRjBNWkZ6N0QtZDg3b3hRRk5aWGRBN3RFa0ZhdW5CaVNUbW9EMUpLRGVB?oc=5"
-  },
-  {
    "title": "Keynote speech at the 59th PCB thematic segment “Addressing the impact of funding cuts on people living with, affected by and at risk of HIV, and on the response to HIV and AIDS”",
    "url": "http://www.unaids.org/en/speeches/2026/20261211_speech_DXD_59_PCB_thematic",
    "src": "UNAIDS",
@@ -6778,30 +6802,6 @@
    "domain": "news.un.org",
    "inhoud": 7,
    "score": 14
-  },
-  {
-   "title": "United Nations University Partnership With Nestlé Draws Scrutiny Over Conflict of Interest Safeguards",
-   "url": "https://newsletter.genevahealthfiles.com/united-nations-university-partnership-with-nestle-draws-scrutiny-over-conflict-of-interest-safeguards/",
-   "src": "Geneva Health Files",
-   "feed": "Geneva Health Files",
-   "cat": "policy",
-   "date": "2026-12-11T11:57:39+00:00",
-   "summary": "Newsletter Edition #408 [The Files Brief] Subscribe Now! Readers, Commercial interests have long desired an influential role in setting public policy. This is not new. But given fundamental changes in how public policy is financed and designed, there are new and often insidious, ways in which commer",
-   "domain": "newsletter.genevahealthfiles.com",
-   "inhoud": 0,
-   "score": 4
-  },
-  {
-   "title": "Universal Health Coverage Day 2026: Message from Shenaaz El-Halabi, WHO Representative in South Africa",
-   "url": "https://www.afro.who.int/countries/south-africa/news/universal-health-coverage-day-2026-message-shenaaz-el-halabi-who-representative-south-africa",
-   "src": "WHO Africa",
-   "feed": "WHO Africa",
-   "cat": "who",
-   "date": "2026-12-11T11:38:57+00:00",
-   "summary": "Universal Health Coverage Day 2026: Message from Shenaaz El-Halabi, WHO Representative in South Africa nontobeko.mlam… Fri, 11/12/2026 - 12:38 11 December 2026",
-   "domain": "afro.who.int",
-   "inhoud": 14,
-   "score": 17
   },
   {
    "title": "UN launches independent scientific panel to guide global action on antimicrobial resistance",
@@ -7385,6 +7385,19 @@
    "score": 5,
    "gnews": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHJQMVpLdERoTzhrcHJ6MUxKM1YwbmRFcWhVQTNyX3lTWTlKWUFwcHdOVDF0TXBDaHk2NFNYQXFmeGYzRE1hQTdJSml1NlZJMWRQMTdtTUlXenM4UDJiSEtmb0ExdUtuTXpQRF9zS1BEcTBEcGpybzBrcHlKeVZiNnJmX1poRHk4MnV4T1hqaGY?oc=5",
    "lead": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/08/council-recommends-regular-health-checks-to-prevent-deaths-from-heart-disease/"
+  },
+  {
+   "title": "Licensable picture: BELGIUM-BRUSSELS-EUROPEAN COMMISSION-HEALTH PRESS CONFERENCE",
+   "url": "https://www.reutersconnect.com/item/belgium-brussels-european-commission-health-press-conference/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUhOU0xDUzAwMDJLM1FCVg",
+   "src": "Reuters Connect",
+   "feed": "EU health policy",
+   "cat": "eu",
+   "date": "2026-12-09T08:00:00+00:00",
+   "summary": "Licensable picture: BELGIUM-BRUSSELS-EUROPEAN COMMISSION-HEALTH PRESS CONFERENCE Reuters Connect",
+   "domain": "reutersconnect.com",
+   "inhoud": 0,
+   "score": 3,
+   "gnews": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOV2lZMHg5QUUxMkMtQkVkWHFYVzg1aEl5X3lLT3dSRUVGa0RDY0o0RjJPazFQbjBMTmhIcDkxd01fNFpnSjN1endTb3hkMUhPMG5GTk9pbU9sdTVIQXRPTVdKT2U5SlhKa3hxZkhESDMxTjNHb2czWFBUck1XZmZuNElybkxyOVdpbGlUVWZubzN3UHIxNXdXZWxVTHp0Q2VYUlo3NVZfbXZxRkpkeDNJTUlFWjYwLUZ6ZTUwdGRPblVvY0hfeXFiR1hWYU53cE1wYVpxZ2tFaktpZXNadjFfNkNiMDVYN1kxaHIyWURSbVk?oc=5"
   },
   {
    "title": "Ghana school survey confirms lymphatic filariasis in one of nine districts",
@@ -8316,18 +8329,6 @@
    "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBEUmZsVTU5WFRGNWpqdnZaeHMxa19zdkJiMU54MTg5MFdwcXA2T0dmeGdwRm5ZaVJ5bEdoZHRfQUtJdGNQdnljWEtYUDVZaDNJZzQ0cFBndmtadHZ5M21KYXV2UmI?oc=5"
   },
   {
-   "title": "Medical devices - MEPs adopt their position",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbWFPUDJCb0xkNC1BMWRUeTRYejYwQjdGc3NNby1ObmNLQWE4S3lqU1N1MldvMmltQXhNd0JCdGhDeFpTcFA4VE5PVlVxUDlGQ3VQWXJ2NTlPWkhaODRaRDJwaUF5b0U1MUhPYk1EV2YwZnNDVEl2LVlJblFMRFc0UWU5UmtZSkVrM3NwOVIzbXdtbUo2WWNxbQ?oc=5",
-   "src": "Agence Europe",
-   "feed": "EU health policy",
-   "cat": "eu",
-   "date": "2026-12-02T23:00:00+00:00",
-   "summary": "Medical devices - MEPs adopt their position Agence Europe",
-   "domain": "agenceurope.eu",
-   "inhoud": 0,
-   "score": 3
-  },
-  {
    "title": "Nigeria's family planning crisis deepens as $24.7m funding gap threatens contraceptive supply",
    "url": "https://guardian.ng/news/nigerias-family-planning-crisis-deepens-as-24-7m-funding-gap-threatens-contraceptive-supply/",
    "src": "The Guardian Nigeria News",
@@ -8788,8 +8789,8 @@
    "gnews": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMjZpS3g3OHZkaXctdlNhYlo1UXdpWW1pcWRrYjA1NGZ2RVRHajA0ZHgyamZqNGVIVlphTEpUM3FoTDlYQXcwQVczMGxEZVVscFAtd0Q2MlB5SWIwVWJnWEQ4UmNLRU9zUHhXOEg4Q01ET2dBOTFyckxnbnlQQzRDSGNYcFJiLU5lZWI3RVFn?oc=5"
   },
   {
-   "title": "Painting our futures: Murals with a message",
-   "url": "https://www.unfpa.org/stories/painting-our-futures-murals-message",
+   "title": "“My arms are the only place where I feel she is safe”",
+   "url": "https://www.unfpa.org/stories/%E2%80%9Cmy-arms-are-only-place-where-i-feel-she-safe%E2%80%9D",
    "src": "UNFPA",
    "feed": "UNFPA",
    "cat": "srhr",
@@ -8800,8 +8801,8 @@
    "score": 3
   },
   {
-   "title": "“My arms are the only place where I feel she is safe”",
-   "url": "https://www.unfpa.org/stories/%E2%80%9Cmy-arms-are-only-place-where-i-feel-she-safe%E2%80%9D",
+   "title": "Painting our futures: Murals with a message",
+   "url": "https://www.unfpa.org/stories/painting-our-futures-murals-message",
    "src": "UNFPA",
    "feed": "UNFPA",
    "cat": "srhr",
