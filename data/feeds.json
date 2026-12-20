@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T02:12:53+00:00",
+ "generated": "2026-12-20T08:38:07+00:00",
  "feeds_ok": 62,
  "feeds_tot": 62,
  "status": {
@@ -26,11 +26,10 @@
   },
   "UN News Health": {
    "ok": true,
-   "msg": "12 items (via kandidaat 2)",
+   "msg": "12 items",
    "cat": "who",
-   "via": 2,
-   "fallback": true,
-   "errors": "[1] ValueError: 0 entries"
+   "via": 1,
+   "fallback": false
   },
   "PAHO": {
    "ok": true,
@@ -92,7 +91,7 @@
   },
   "ReliefWeb Health": {
    "ok": true,
-   "msg": "5 items (via kandidaat 2)",
+   "msg": "7 items (via kandidaat 2)",
    "cat": "emerg",
    "via": 2,
    "fallback": true,
@@ -461,6 +460,90 @@
  },
  "items": [
   {
+   "title": "Implementation of maternal and perinatal death surveillance and response in post-conflict ...",
+   "url": "https://www.nature.com/articles/s41598-026-85153-z",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-20T08:20:40+00:00",
+   "summary": "Accordingly, the World Health Organization (WHO) introduced the Maternal Death Surveillance and Response (MDSR) system in 2013 to enhance the ...",
+   "domain": "nature.com",
+   "inhoud": 12,
+   "score": 17
+  },
+  {
+   "title": "Taliban prohibits Afghan women from administering polio vaccine - El Pais in English",
+   "url": "https://english.elpais.com/international/2026-12-20/taliban-prohibits-afghan-women-from-administering-polio-vaccine.html",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-20T05:35:47+00:00",
+   "summary": "Christian Lindmeier, spokesperson for the UN's World Health Organization (WHO), which coordinates this immunization campaign, confirmed in an ...",
+   "domain": "english.elpais.com",
+   "inhoud": 11,
+   "score": 11
+  },
+  {
+   "title": "What to Know About the Global Burden of Measles - Infectious Disease Special Edition",
+   "url": "https://www.idse.net/Multimedia/Article/12-26/What-to-Know-About-the-Global-Burden-of-Measles/82477",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2026-12-20T05:01:32+00:00",
+   "summary": "You know, which have relied on global funding to, to support, you know, the healthcare and health service delivery within those contexts. So, we ...",
+   "domain": "idse.net",
+   "inhoud": 6,
+   "score": 6
+  },
+  {
+   "title": "Problematic internet use: a global mental health imperative - The Lancet Psychiatry",
+   "url": "https://www.thelancet.com/journals/lanpsy/article/PIIS2215-0366(26)00352-4/abstract",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2026-12-20T03:45:05+00:00",
+   "summary": "The Lancet Psychiatry Commission on Global Action on Problematic Usage of the Internet (PUI) marks a turning point for global mental health .",
+   "domain": "thelancet.com",
+   "inhoud": 4,
+   "score": 9
+  },
+  {
+   "title": "Implementation of antibiotic prophylaxis to prevent maternal sepsis in the Global South",
+   "url": "https://journals.plos.org/globalpublichealth/article?id=10.1371/journal.pgph.0006659",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-20T02:44:57+00:00",
+   "summary": "Maternal sepsis accounts for 6% of all global maternal deaths, with a disproportionate burden in the Global South. The World Health Organization ...",
+   "domain": "journals.plos.org",
+   "inhoud": 10,
+   "score": 13
+  },
+  {
+   "title": "New beds to boost mental health care - Ministerial Media Statements",
+   "url": "https://statements.qld.gov.au/statements/106685",
+   "src": "Health Emergency",
+   "feed": "Health Emergency",
+   "cat": "emerg",
+   "date": "2026-12-20T01:12:13+00:00",
+   "summary": "The rollout of 53 specialist mental health nurses is also underway across the State's emergency departments. Both the new beds and nursing roles ...",
+   "domain": "statements.qld.gov.au",
+   "inhoud": 4,
+   "score": 7
+  },
+  {
+   "title": "COVID vaccine protects against new heart-related conditions, lingering symptoms, study finds",
+   "url": "https://medicalxpress.com/news/2026-12-covid-vaccine-heart-conditions-lingering.html",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2026-12-20T01:02:11+00:00",
+   "summary": "... Health Foundation of India and India's Center for Chronic Disease Control. ... \"Our findings are broadly consistent with the current global evidence on ...",
+   "domain": "medicalxpress.com",
+   "inhoud": 4,
+   "score": 4
+  },
+  {
    "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands - NPR",
    "url": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
    "src": "Global Health",
@@ -471,6 +554,19 @@
    "domain": "npr.org",
    "inhoud": 4,
    "score": 7
+  },
+  {
+   "title": "WHO chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
+   "url": "https://www.stuff.co.nz/world-news/361073070/who-chief-arrives-eastern-congo-push-truce-viol",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-19T22:24:38+00:00",
+   "summary": "The head of the World Health Organisation arrived in the eastern Congolese city of Bunia on Saturday to push for a truce, as worsening insecurity ...",
+   "domain": "stuff.co.nz",
+   "inhoud": 4,
+   "score": 4,
+   "lead": "https://www.washingtonpost.com/world/2026/12/18/ebola-congo-tedros-who-dg-disease-virus/a987b3f8-fac0-11f1-bec4-04625276562d_story.html"
   },
   {
    "title": "Patient Advocacy Highlights Challenges of Recurrent Infections and Antimicrobial Resistance During World Awareness Week",
@@ -569,19 +665,6 @@
    "score": 15
   },
   {
-   "title": "WHO chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
-   "url": "https://www.stuff.co.nz/world-news/361073070/who-chief-arrives-eastern-congo-push-truce-viol",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-19T18:56:33+00:00",
-   "summary": "The head of the World Health Organisation arrived in the eastern Congolese city of Bunia on Saturday to push for a truce, as worsening insecurity ...",
-   "domain": "stuff.co.nz",
-   "inhoud": 4,
-   "score": 13,
-   "lead": "https://www.washingtonpost.com/world/2026/12/18/ebola-congo-tedros-who-dg-disease-virus/a987b3f8-fac0-11f1-bec4-04625276562d_story.html"
-  },
-  {
    "title": "Deputy Shot During Mental Health Emergency in Lincoln County - WSOC TV",
    "url": "https://www.wsoctv.com/news/deputy-shot-during-mental-health-emergency-lincoln-county/TFDO7NLZ6E3OBICOZNH7HDYLQE/",
    "src": "Health Emergency",
@@ -594,14 +677,14 @@
    "score": 4
   },
   {
-   "title": "Trauma, despair, fear: ICE detention has lasting mental health effects - USA Today",
-   "url": "https://www.usatoday.com/story/news/nation/2026/12/19/ice-immigration-detention-mental-health/93172500007/",
+   "title": "Trauma, despair, fear: ICE detention has lasting mental health effects | Raleigh News & Observer",
+   "url": "https://www.newsobserver.com/news/nation-world/national/article318636799.html",
    "src": "Health Emergency",
    "feed": "Health Emergency",
    "cat": "emerg",
    "date": "2026-12-19T18:42:22+00:00",
-   "summary": "Audio from 911 calls, dispatch response logs and emergency services records reviewed by the USA TODAY Network show evidence of a mental health ...",
-   "domain": "usatoday.com",
+   "summary": "Audio from 911 calls, dispatch response logs and other emergency services records reviewed by the USA TODAY Network show evidence of a mental health ...",
+   "domain": "newsobserver.com",
    "inhoud": 4,
    "score": 4
   },
@@ -2551,18 +2634,6 @@
    "score": 11
   },
   {
-   "title": "The UN is in turmoil — here's how that could harm science",
-   "url": "https://cssh.northeastern.edu/the-un-is-in-turmoil-heres-how-that-could-harm-science/",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-17T18:36:09+00:00",
-   "summary": "These intergovernmental groups set policies and organize treaties on topics such as climate change, biodiversity loss, food security, global health , ...",
-   "domain": "cssh.northeastern.edu",
-   "inhoud": 4,
-   "score": 7
-  },
-  {
    "title": "European Commission To Start Evaluation Of Health Claims Regulation",
    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbnI4cFhHYU1oZEFobkxfeFMwSzNFck4yeHhxczdob0NxZzZXWlNkVDVEenpMTXBTRktTcGE0dDhmRlY1clZHaGZxQ1F2YW1mX1JsMTNQVlNhT0NUMnl0aDB1eWxnblZ5STNKRGUtU1d2bGZzbnJNaFhxcFJCNzMwTy1DOE5HZ21FV29sX1VrX19Ua3k2ekxoWlNvOFN6Y183MGZNSm9RV0xvMUpqWDRNcHhUd0hHQ1E4SEQxeGl6ZWp2NkNXVVlZcXlCSFNSbjlmOEhlQzF4SFp3NXBzLWoya2JxckotbnpDelhHQw?oc=5",
    "src": "Legal 500",
@@ -2597,18 +2668,6 @@
    "domain": "afro.who.int",
    "inhoud": 6,
    "score": 9
-  },
-  {
-   "title": "Study explores how altitude and temperature influence hearing aid performance",
-   "url": "https://www.news-medical.net/news/20261217/Study-explores-how-altitude-and-temperature-influence-hearing-aid-performance.aspx",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-17T17:53:54+00:00",
-   "summary": "However, hearing aids remain underutilized, with the World Health Organization estimating that only about 15% of those who could benefit from them",
-   "domain": "news-medical.net",
-   "inhoud": 4,
-   "score": 4
   },
   {
    "title": "Measles exposures in hospitals and clinics: Hundreds of incidents, little transparency - Healthbeat",
@@ -2683,30 +2742,6 @@
    "domain": "afro.who.int",
    "inhoud": 8,
    "score": 11
-  },
-  {
-   "title": "A day in the life of Dr Alomary - WOAH - World Organisation for Animal Health",
-   "url": "https://www.woah.org/en/article/a-day-in-the-life-of-dr-alomary/",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-17T16:39:51+00:00",
-   "summary": "This is where veterinarians like Dr Yazan Alomary step in. He is one of the veterinarians working at the PETA-backed Petra Veterinary Clinic, which ...",
-   "domain": "woah.org",
-   "inhoud": 6,
-   "score": 10
-  },
-  {
-   "title": "A day in the life of the Gorilla Doctor - WOAH - World Organisation for Animal Health",
-   "url": "https://www.woah.org/en/article/a-day-in-the-life-of-the-gorilla-doctor/",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-17T16:14:38+00:00",
-   "summary": "In Uganda, Dr Gladys Kalema-Zikusoka, the country's first wildlife veterinarian, is affectionately known as the “Gorilla Doctor”.",
-   "domain": "woah.org",
-   "inhoud": 8,
-   "score": 12
   },
   {
    "title": "After taking abortion pills, most who go to the doctor want to be sure it worked - NPR",
@@ -2822,18 +2857,6 @@
    "gnews": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGVHRScVJJTlVXeDllNzEwWXE0M05wUDU4VUZ6YkVCWnR1VUVTQ0tCemI3TUFsQ2dYNExmYWU3bnM3UTBuRkxuZlM0WVo5LWQyLUc4U1BxdnA1SFVOUWhiZDZHLVVPU3JsbVBvdGdndDVCVy01US0xWTBrbw?oc=5"
   },
   {
-   "title": "Ebola survey in DRC reveals what people know and who they trust with their lives",
-   "url": "https://www.gavi.org/vaccineswork/ebola-survey-drc-reveals-what-people-know-and-who-they-trust-their-lives",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-17T14:32:52+00:00",
-   "summary": "The next most trusted sources were the Ministry of Health (17%), community health workers (14%), and international NGOs (14%). Only 5% reported high ...",
-   "domain": "gavi.org",
-   "inhoud": 5,
-   "score": 12
-  },
-  {
    "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
    "url": "https://news.un.org/en/story/2026/12/1169020",
    "src": "UN News",
@@ -2846,6 +2869,20 @@
    "inhoud": 0,
    "score": 5,
    "gnews": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zT3BZMFRaX2o0YlRsZmtjaVphTTJJbVo3R3BLaXppaXROMDFEZzhsZTZVcm9wcmhFSVhZNmFXM1hkaGdrYkpPWG9EMWJvODVSMkQ1ZXY5WQ?oc=5"
+  },
+  {
+   "title": "Roving Training & Capacity Building Manager – Gaza & Global",
+   "url": "https://reliefweb.int/job/4243305/roving-training-capacity-building-manager-gaza-global",
+   "src": "ReliefWeb",
+   "feed": "ReliefWeb Health",
+   "cat": "emerg",
+   "date": "2026-12-17T14:23:31+00:00",
+   "summary": "Roving Training & Capacity Building Manager – Gaza & Global ReliefWeb",
+   "domain": "reliefweb.int",
+   "fallback": true,
+   "inhoud": -20,
+   "score": -16,
+   "gnews": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSmF1cUt6SjNHWTlyR19DakRDc2tQb0c4SlhJSGxSdTVVOWc4UzFvY25URzIweS1tUGFxOENFYjJTaVFqd1d3VW9aOTBpbllxX283eklrNGljQWN3ZUJlYmhGS0ozWk5yVGtfNjZNNWgzdmI0RzJFRm1TRVBlNFpROWwxaWtnYkE4MUw5eXdBdWc?oc=5"
   },
   {
    "title": "Global meeting charts the next phase of leishmaniasis control and elimination",
@@ -2894,18 +2931,6 @@
    "domain": "devex.com",
    "inhoud": 0,
    "score": 5
-  },
-  {
-   "title": "Six diseases, three injections: helping countries switch to the hexavalent vaccine and ...",
-   "url": "https://www.clintonhealthaccess.org/report/hexavalent-vaccine-switch-resource-pack/",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-17T14:04:07+00:00",
-   "summary": "Health Systems · Digital Health · Health Financing · Health Workforce · Innovation · AI for Health · Cross-Cutting Experts · Diagnostics · Global ...",
-   "domain": "clintonhealthaccess.org",
-   "inhoud": 17,
-   "score": 17
   },
   {
    "title": "Burden of snakebite envenoming in northern Benin: A retrospective cross-sectional study in the Tchaourou district",
@@ -3992,6 +4017,20 @@
    "score": 4
   },
   {
+   "title": "Shortage of antiseptic cloths threatens to disrupt US hospitals’ infection prevention efforts",
+   "url": "https://www.cidrap.umn.edu/healthcare-associated-infections/shortage-antiseptic-cloths-threatens-disrupt-us-hospitals",
+   "src": "CIDRAP",
+   "feed": "CIDRAP Public Health",
+   "cat": "promed",
+   "date": "2026-12-16T17:52:00+00:00",
+   "summary": "Shortage of antiseptic cloths threatens to disrupt US hospitals’ infection prevention efforts CIDRAP",
+   "domain": "cidrap.umn.edu",
+   "fallback": true,
+   "inhoud": 0,
+   "score": 4,
+   "gnews": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZVdMOHVOczVWZ1BYWjUtY1BiVU96OGpUS21fX1A2djlEanA4Z0drVk9KR25VZTQyeF9LSkZ2UFhSS09YRkV4WU5reXVJRmpzS096WWhPYTk4TkdtaFFaOV9UY2tqV2hzaVdBYjZIYzZza2ZOWm5ucVZRdVRZOWpHazY0UG82MnUxWFcyQmdGRko2dC1CcGhzcDZoX0NVdG95VXhBTEFfUXJUc0Y4NUkzOUs3Qm5xejA4?oc=5"
+  },
+  {
    "title": "[Comment] Lessons from Ukraine: Antimicrobial resistance as a compounding risk of war",
    "url": "https://www.thelancet.com/journals/langlo/article/PIIS2214-109X(26)00306-2/fulltext?rss=yes",
    "src": "Lancet Global Health",
@@ -4064,6 +4103,20 @@
    "inhoud": 0,
    "score": 5,
    "gnews": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE80LUtQMGFoSnVaQ3FTWGFNNUhKcE5iV1J5RThoY0ZTNk1ybEY2ZHJSOWhwX2tVUjRRTE93WnpEMnFvTGpRbFhaQzcweHh2V2FJWVBfUU8xSQ?oc=5"
+  },
+  {
+   "title": "Haiti: Violence and displacement in the communes of Port-au-Prince and Carrefour - Flash Update No. 2 (As of 15 December 2026)",
+   "url": "https://reliefweb.int/report/haiti/haiti-violence-and-displacement-communes-port-au-prince-and-carrefour-flash-update-no-2-15-december-2026",
+   "src": "ReliefWeb",
+   "feed": "ReliefWeb Health",
+   "cat": "emerg",
+   "date": "2026-12-16T16:47:09+00:00",
+   "summary": "Haiti: Violence and displacement in the communes of Port-au-Prince and Carrefour - Flash Update No. 2 (As of 15 December 2026) ReliefWeb",
+   "domain": "reliefweb.int",
+   "fallback": true,
+   "inhoud": 0,
+   "score": 4,
+   "gnews": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYWJ4cUtNNGdBUDNsNWotbDFSZTdEbTdYQVc0WVd2WjRTTVhpbzd6dTQzRnBxYjJvWDBjZ0VMZGJhaVhqdUloY0ZRTXhWZlVfakNLWnVPWlpWWjZpYnZBWWhQbjZfUzM3V3UtTWJOOHpZYzBCeG5OcnZIcXdFanN1Uk5RdHltVXJwQXFnX2xUbnJrSnJnUHlFWGpqVnVLM01UdV93c280RDZRbUdrZ2l0S2ItY0ttbTFKWmtzNy1aV1dKSTgtV2ZDcmNuT0FkN0I1TXo5OU1B?oc=5"
   },
   {
    "title": "Scientists discover new hantavirus, plus a novel arenavirus that has likely been silently spreading for millions of years",
@@ -4529,7 +4582,7 @@
    "summary": "",
    "domain": "who.int",
    "inhoud": 10,
-   "score": 16
+   "score": 17
   },
   {
    "title": "International Team Leader (Roster): Syria, Yemen and Lebanon",
@@ -4657,18 +4710,6 @@
    "domain": "discovermagazine.com",
    "inhoud": 10,
    "score": 10
-  },
-  {
-   "title": "Building planetary resilience against disease outbreaks - Google Research",
-   "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
-   "src": "Health Emergency",
-   "feed": "Health Emergency",
-   "cat": "emerg",
-   "date": "2026-12-16T00:00:00+00:00",
-   "summary": "\"Every day counts in an outbreak. The WHO AFRO Regional Emergency Hub for Public Health Intelligence and Data Innovation brings together surveillance, ...",
-   "domain": "research.google",
-   "inhoud": 12,
-   "score": 12
   },
   {
    "title": "Working Party on Public Health, 2 February 2027",
@@ -6759,20 +6800,6 @@
    "inhoud": 4,
    "score": 6,
    "gnews": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNR1QwRS1pNTloX1AxZWhMV2JfVmZka2xqaFY2MWRRZ2tncVlUTl96NG1JYTgxYk9WUV9wSDUyY0VqaUdNWTB5dHdIVXFiM01aVDdmQzI0NHBXTGhuNmFBUmp0NWxsSHh4ZFJPYWxFWkYyOVJoWjVqWnVJekhpNm5zUUs2ZjhqcEQtYVY1U2RTbFF3S1l0cVdXcUVnNUMtQXY3WEstX3YzYw?oc=5"
-  },
-  {
-   "title": "Resource Development and Partnerships Manager",
-   "url": "https://reliefweb.int/job/4242383/resource-development-and-partnerships-manager",
-   "src": "ReliefWeb",
-   "feed": "ReliefWeb Health",
-   "cat": "emerg",
-   "date": "2026-12-11T13:09:20+00:00",
-   "summary": "Resource Development and Partnerships Manager ReliefWeb",
-   "domain": "reliefweb.int",
-   "fallback": true,
-   "inhoud": -20,
-   "score": -16,
-   "gnews": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSEhsekJqdDU0MzdvRFJCM3B5OGlEbTk0ZWppZ2xJc19YOEg0VTZ1UGVVSmRKVDU4MHR4cmpFVEFFMjl1UGlUYVBsWm5DODF1bGVOVjdTQnBjNlVlZGstZWIxdEJ3V1ZyNThKWTlka212X0lvdkVWaUFjcVdiYzlGcDdxcGlRZw?oc=5"
   },
   {
    "title": "CARB-X supports McMaster University’s larocidin research",
@@ -8912,20 +8939,6 @@
    "score": -5
   },
   {
-   "title": "MFF 2028-2034: Council agrees negotiating position on stronger civil protection mechanism and support for health preparedness",
-   "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/20/mff-2028-2034-council-agrees-negotiating-position-on-stronger-civil-protection-mechanism-and-support-for-health-preparedness/",
-   "src": "Council, European Union",
-   "feed": "Council of the EU (health)",
-   "cat": "eu",
-   "date": "2026-11-20T08:00:00+00:00",
-   "summary": "MFF 2028-2034: Council agrees negotiating position on stronger civil protection mechanism and support for health preparedness Council, European Union",
-   "domain": "consilium.europa.eu",
-   "fallback": true,
-   "inhoud": 0,
-   "score": 5,
-   "gnews": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNQ2NpZ2loMWpZbmgyLUxQYWc5LWl3S29walY1QjlwOG9tUGJyTnBIN3U4dld6REpkeUp6VTNyV05PRjUwLVNLbERIdWdkcUg4bnFhREh5bW1paHM2Vl9JRWloWGdkUTRaNWNITkdhRjd4YVF2cFREcDJqN2MwR3NwclRzczJtS2ZIb3dUZUdSWEVOUkppUlpOLWZhc3FYYU9DdzlwMXFEeU9jeEk4ZjJ1T3JQNkZxN0RNOXFVZlFwUWtuS2dBOVN5UEl3Mi14bUw3NEh2X0J6NGhOVXB2WkJEZ254SG1mZ2xBQWNrOFo2SUJPY3hBSEhDZlZhY01KRk1OZ1RnMjBfaThTcWozUGp0Qi1obzl5dC0xbGp3Rg?oc=5"
-  },
-  {
    "title": "No Longer Just the Numbers: The Negative Impact of the United States Disinvesting from International Family Planning, 2025",
    "url": "https://www.guttmacher.org/2026/11/just-numbers-negative-impact-united-states-disinvesting-international-family-planning",
    "src": "Guttmacher",
@@ -9304,19 +9317,6 @@
    "domain": "dndi.org",
    "inhoud": 0,
    "score": 3
-  },
-  {
-   "title": "WHO: 63 Countries Have Eliminated At Least One Neglected Tropical Disease By 2026; Why Dengue Remains A Concern",
-   "url": "https://www.healthandme.com/health-news/who-63-countries-have-eliminated-at-least-one-neglected-tropical-disease-by-2026-why-dengue-remains-a-concern-article-156468045",
-   "src": "Health and Me",
-   "feed": "WHO NTDs",
-   "cat": "ntd",
-   "date": "2026-11-05T08:00:00+00:00",
-   "summary": "WHO: 63 Countries Have Eliminated At Least One Neglected Tropical Disease By 2026; Why Dengue Remains A Concern Health and Me",
-   "domain": "healthandme.com",
-   "inhoud": 6,
-   "score": 9,
-   "gnews": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQcVYyNTJ6VUN3Vko4VjF6N250SE1SYTNTd3l0V1hKUFN4Y19TX0FXNW81M1pxalZDR2xIWURTX25mZlBTNWdpenNaN3laVlV5eEhZU3hEWFJZQ3VwYjlCZjV4NjJEY19reVNTaXhHTnVMT0xfaFZwaFlLNE95RzJiU2NuTHIyTndYeWdUWTZscHowUWo5WGswMXJ0RUxRQnFmM2JuZjVrdjdkT19MOEIzMHhuV0Nya3FRZGdsYjE2NUtGWm42blR3Q05tU3ZxVXRULXhPVzdFYzBzSlNySjlLcUNTZ3NyWGdFcXNkdi1Gc3FEdFJtMmdMdWEzTQ?oc=5"
   },
   {
    "title": "The Politics of Pandemic Preparedness: Why South and Southeast Asia Need a Stronger Voice",
