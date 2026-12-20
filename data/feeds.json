@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T23:25:43+00:00",
+ "generated": "2026-12-20T02:12:53+00:00",
  "feeds_ok": 62,
  "feeds_tot": 62,
  "status": {
@@ -26,10 +26,11 @@
   },
   "UN News Health": {
    "ok": true,
-   "msg": "12 items",
+   "msg": "12 items (via kandidaat 2)",
    "cat": "who",
-   "via": 1,
-   "fallback": false
+   "via": 2,
+   "fallback": true,
+   "errors": "[1] ValueError: 0 entries"
   },
   "PAHO": {
    "ok": true,
@@ -91,7 +92,7 @@
   },
   "ReliefWeb Health": {
    "ok": true,
-   "msg": "6 items (via kandidaat 2)",
+   "msg": "5 items (via kandidaat 2)",
    "cat": "emerg",
    "via": 2,
    "fallback": true,
@@ -148,7 +149,7 @@
   },
   "Think Global Health": {
    "ok": true,
-   "msg": "12 items",
+   "msg": "11 items",
    "cat": "global",
    "via": 1,
    "fallback": true
@@ -460,6 +461,18 @@
  },
  "items": [
   {
+   "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands - NPR",
+   "url": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2026-12-19T22:32:57+00:00",
+   "summary": "Krish O'Mara Vignarajah, president of Global Refuge, says she ... Global Health · As in-laws take their property, these widows have no time ...",
+   "domain": "npr.org",
+   "inhoud": 4,
+   "score": 7
+  },
+  {
    "title": "Patient Advocacy Highlights Challenges of Recurrent Infections and Antimicrobial Resistance During World Awareness Week",
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOOE9KVGRWa0RBeEd1Um83MUpENEpGeEExYW1yQmwwRjR1TkRhQUdrOXlPcGRKWVBBNmd0dFdfcl9jdmZ3VmNZYURuODR4Z3puZ210dEhCbmtGNFFQWlRjYV9QSktHYWtWZktLd1JfX0JOcUY2dzdUVlhyaER1UjJzVkNla1hPWTJPY2xzRHNhb0NHeFFkZm9Ea3NJS0JrN29XYUQ2RFUtMURQN2J3NTNVTnJBTVVpQ00tTklJRTFYXzVfd2t2eVVsaHNNbmh5VS1uLW5ROWFxaWVrUGpkWjFqZw?oc=5",
    "src": "GeneOnline",
@@ -470,6 +483,18 @@
    "domain": "geneonline.com",
    "inhoud": 0,
    "score": 2
+  },
+  {
+   "title": "Dual contraceptive method utilization and its associated factors among women ... - Research journals",
+   "url": "https://journals.plos.org/globalpublichealth/article?id=10.1371/journal.pgph.0006430",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-19T21:01:33+00:00",
+   "summary": "Use of dual contraceptives is low when compared to the Ethiopian Ministry of Health's and the World Health Organization's goals. Counseling by a ...",
+   "domain": "journals.plos.org",
+   "inhoud": 8,
+   "score": 11
   },
   {
    "title": "Girls and women are not a peripheral concern: we owe them more than our outrage | Ashley Judd",
@@ -544,6 +569,19 @@
    "score": 15
   },
   {
+   "title": "WHO chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
+   "url": "https://www.stuff.co.nz/world-news/361073070/who-chief-arrives-eastern-congo-push-truce-viol",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-19T18:56:33+00:00",
+   "summary": "The head of the World Health Organisation arrived in the eastern Congolese city of Bunia on Saturday to push for a truce, as worsening insecurity ...",
+   "domain": "stuff.co.nz",
+   "inhoud": 4,
+   "score": 13,
+   "lead": "https://www.washingtonpost.com/world/2026/12/18/ebola-congo-tedros-who-dg-disease-virus/a987b3f8-fac0-11f1-bec4-04625276562d_story.html"
+  },
+  {
    "title": "Deputy Shot During Mental Health Emergency in Lincoln County - WSOC TV",
    "url": "https://www.wsoctv.com/news/deputy-shot-during-mental-health-emergency-lincoln-county/TFDO7NLZ6E3OBICOZNH7HDYLQE/",
    "src": "Health Emergency",
@@ -602,19 +640,6 @@
    "domain": "nature.com",
    "inhoud": 4,
    "score": 9
-  },
-  {
-   "title": "WHO chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
-   "url": "https://www.stuff.co.nz/world-news/361073070/who-chief-arrives-eastern-congo-push-truce-viol",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-19T17:14:48+00:00",
-   "summary": "The head of the World Health Organisation arrived in the eastern Congolese city of Bunia on Saturday to push for a truce, as worsening insecurity ...",
-   "domain": "stuff.co.nz",
-   "inhoud": 4,
-   "score": 13,
-   "lead": "https://www.washingtonpost.com/world/2026/12/18/ebola-congo-tedros-who-dg-disease-virus/a987b3f8-fac0-11f1-bec4-04625276562d_story.html"
   },
   {
    "title": "WHO Recommends Influenza Vaccine Composition for 2027 Southern Hemisphere Season",
@@ -2709,18 +2734,6 @@
    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONU10dEVWUkRTOGJ2LXBEazNrTFJhOU96dUZvbWFsMm9lU1ZwOVhDWVpCT1NheF9pVG5xVW54WktuX1dVUWR4X0hqYVhlZHBXSWpBYy1XanJOSjFlVUhqdG1XeWIxRVNVd0hTMkRTN1NxeXY5d0VrSkFDME11VU04YQ?oc=5"
   },
   {
-   "title": "Phylogeography of the 2026 Bundibugyo virus outbreak in the Democratic Republic of ... - Virological",
-   "url": "https://virological.org/t/phylogeography-of-the-2026-bundibugyo-virus-outbreak-in-the-democratic-republic-of-the-congo-accounting-for-differences-in-sequencing-between-regions/1054",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-17T15:51:55+00:00",
-   "summary": "... World Health Organization , and partner non-governmental organizations. We also acknowledge the support provided by the Unité de Gestion du ...",
-   "domain": "virological.org",
-   "inhoud": 6,
-   "score": 6
-  },
-  {
    "title": "Europe’s deforestation law could undermine global poverty reduction",
    "url": "https://www.devex.com/news/europe-s-deforestation-law-could-undermine-global-poverty-reduction-114122",
    "src": "Devex Global Health",
@@ -3433,18 +3446,6 @@
    "inhoud": 4,
    "score": 7,
    "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSEFmWG8tN096MkpqSzR5Q3NIVTRfdVVfNmF0VG9oSXVJQXRabnN3UmNfTkI4a2F1cEszUkhXYnFKYVowU3ByWUdOdVE1SzNqaGNtZjBjT3ZpZTIyQnZEZ0kxUWdDODBuTndUcFplcVQtUkl4OXA4OEpOZ2NGN0dnTWt5a0dwdHhKWmc3LUFkRmhMVGJZQmRXbnJGV0dKVDNpQkpSTGVQR2FiMWlEWndlQWE0ZC0?oc=5"
-  },
-  {
-   "title": "Andy Burnham's G20 to put health on global agenda - POLITICO Pro",
-   "url": "https://subscriber.politicopro.com/article/2026/12/andy-burnhams-g20-to-put-health-on-global-agenda-01214604",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-17T09:15:21+00:00",
-   "summary": "Andy Burnham's Manchester summit will also put health back on the global agenda — as the prime minister looks to burnish Britain's life sciences ...",
-   "domain": "subscriber.politicopro.com",
-   "inhoud": 7,
-   "score": 7
   },
   {
    "title": "European Commission Launches Public Consultation On Ways To Improve Health And Care In The Digital Single Market",
@@ -4528,7 +4529,7 @@
    "summary": "",
    "domain": "who.int",
    "inhoud": 10,
-   "score": 17
+   "score": 16
   },
   {
    "title": "International Team Leader (Roster): Syria, Yemen and Lebanon",
@@ -5440,6 +5441,20 @@
    "domain": "thelancet.com",
    "inhoud": -6,
    "score": -5
+  },
+  {
+   "title": "Unvaccinated teen in Ohio dies from measles complications, the state's first such death in decades",
+   "url": "https://www.cidrap.umn.edu/measles/unvaccinated-teen-ohio-dies-measles-complications-states-first-such-death-decades",
+   "src": "CIDRAP",
+   "feed": "CIDRAP Public Health",
+   "cat": "promed",
+   "date": "2026-12-14T22:02:00+00:00",
+   "summary": "Unvaccinated teen in Ohio dies from measles complications, the state's first such death in decades CIDRAP",
+   "domain": "cidrap.umn.edu",
+   "fallback": true,
+   "inhoud": 4,
+   "score": 8,
+   "gnews": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOT09uQTJDZ2tfU0owYnpSZkpDUktKVmtNbjNpZjA4LWZVSlVXZ1JkbDhFRUhKQ0duM1NOVjdoTFFKRnlIbzhHYVpOcHVfdjJMOHpPQ29RSEpRRHQzeGxndTdlLU05bjZlUTQtMHBramhla3FweE0xNk4tODhoWTNKSDhOSVhvWWVXemRZd1I2aXVVdTFNSG1ra2hqTW02WDhBOTNzcGxYWUNURTNCREdhb1Y4elh3QWc?oc=5"
   },
   {
    "title": "What happens in the bathroom doesn’t stay in the bathroom, study of traveling viruses suggests",
@@ -8470,19 +8485,6 @@
    "score": 5,
    "gnews": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRmlxR1J3OExwV3NLWU5YdnBocjlHSEpmNjZVNmZnVndlY3dIX25sdDdzUDZaMzFrbFRFTklQbjN2Q1ZRXzZsUU1JWUprTGNnaUJEaXhPQXVGSXpZMWptRmZacjZFa0tsck1sZkF4VGU3RjJOQjAtUjAtNFNxZFBHNEVCY2tmczN2eUYtOFRmcDFaTnVBb3BLODN3?oc=5",
    "lead": "https://www.premiumtimesng.com/news/top-news/929520-expert-says-proposed-health-financing-law-could-double-nigerias-family-planning-funding.html"
-  },
-  {
-   "title": "Trachoma",
-   "url": "https://www.who.int/news-room/fact-sheets/detail/trachoma",
-   "src": "World Health Organization (WHO)",
-   "feed": "WHO NTDs",
-   "cat": "ntd",
-   "date": "2026-12-02T08:00:00+00:00",
-   "summary": "Trachoma World Health Organization (WHO)",
-   "domain": "who.int",
-   "inhoud": 7,
-   "score": 14,
-   "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42TDlHTW8tQmZtdUs4NW5uVEZOQUlyN2ZwNU4xd3d2UVYycTVLbl9URXFoc1E3ZExkcEJhTmdqMk4xQWFJRTR3YWVBekljN0pnTEF6ODdOZkZxdkJ2SWRGT0RsdXAzblNT?oc=5"
   },
   {
    "title": "Senior Development Associate, Institutional Giving",
