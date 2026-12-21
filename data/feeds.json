@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T22:42:36+00:00",
+ "generated": "2026-12-21T01:39:33+00:00",
  "feeds_ok": 62,
  "feeds_tot": 62,
  "status": {
@@ -62,7 +62,7 @@
   },
   "CIDRAP Pandemic Influenza": {
    "ok": true,
-   "msg": "7 items (via kandidaat 2)",
+   "msg": "6 items (via kandidaat 2)",
    "cat": "promed",
    "via": 2,
    "fallback": true,
@@ -77,10 +77,11 @@
   },
   "WOAH": {
    "ok": true,
-   "msg": "10 items",
+   "msg": "9 items (via kandidaat 2)",
    "cat": "promed",
-   "via": 1,
-   "fallback": false
+   "via": 2,
+   "fallback": true,
+   "errors": "[1] HTTPError: HTTP Error 502: Bad Gateway"
   },
   "Health Emergency": {
    "ok": true,
@@ -223,7 +224,7 @@
   },
   "Council of the EU (health)": {
    "ok": true,
-   "msg": "6 items",
+   "msg": "7 items",
    "cat": "eu",
    "via": 1,
    "fallback": true
@@ -284,7 +285,7 @@
   },
   "ReAct": {
    "ok": true,
-   "msg": "8 items",
+   "msg": "9 items",
    "cat": "amr",
    "via": 1,
    "fallback": true
@@ -460,16 +461,52 @@
  },
  "items": [
   {
-   "title": "WHO chief concludes DR Congo visit with urgent appeal for peace to stop Ebola",
-   "url": "https://www.who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola",
+   "title": "Epidemiological Profile of Heart Failure at the Hassan II Regional Hospital Center in Agadir",
+   "url": "https://www.cureus.com/articles/509642-epidemiological-profile-of-heart-failure-at-the-hassan-ii-regional-hospital-center-in-agadir",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2026-12-20T22:51:24+00:00",
+   "summary": "... Global HF was the most frequent presentation (94, 42.9 ... HF is considered a global pandemic and remains an increasing global health burden.",
+   "domain": "cureus.com",
+   "inhoud": 4,
+   "score": 1
+  },
+  {
+   "title": "Strengthening global health security through prioritizing interdependent logistics and supply ...",
+   "url": "https://www.nature.com/articles/s41599-026-09619-1_reference.pdf",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2026-12-20T22:35:57+00:00",
+   "summary": "These indicators include transportation security, lab capacity, transport system, laboratory cooperation and coordination, available human resources, ...",
+   "domain": "nature.com",
+   "inhoud": 6,
+   "score": 11
+  },
+  {
+   "title": "Extending the Right to Oral Health to Sudan's Internally Displaced – HHR Journal",
+   "url": "https://www.hhrjournal.org/2026/12/20/extending-the-right-to-oral-health-to-sudans-internally-displaced/",
    "src": "WHO Alert",
    "feed": "WHO Alert",
    "cat": "who",
-   "date": "2026-12-20T21:18:46+00:00",
-   "summary": "World Health Organization (WHO) Director-General, Dr Tedros Adhanom Ghebreyesus, has called for an end to violence in eastern Democratic Republic ...",
-   "domain": "who.int",
-   "inhoud": 10,
-   "score": 17
+   "date": "2026-12-20T22:09:25+00:00",
+   "summary": "World Health Organization , Public Health Situation Analysis – Sudan Conflict and Complex Emergency (January 6, 2026). Available at https://www.who.int ...",
+   "domain": "hhrjournal.org",
+   "inhoud": 6,
+   "score": 6
+  },
+  {
+   "title": "Plague declared public health emergency by...? Odds and Predictions | MLQ.ai",
+   "url": "https://mlq.ai/prediction/market/russia-pneumonic-plague-declared-public-health-emergency-byptptpt/",
+   "src": "Health Emergency",
+   "feed": "Health Emergency",
+   "cat": "emerg",
+   "date": "2026-12-20T20:54:15+00:00",
+   "summary": "This market will resolve to \"Yes\" if the World Health Organization officially declares a Public Health Emergency of International Concern covering ...",
+   "domain": "mlq.ai",
+   "inhoud": 4,
+   "score": 4
   },
   {
    "title": "Resuscitation guidelines update: five changes you need to know: Find out how the ... - EBSCO",
@@ -482,6 +519,18 @@
    "domain": "ebsco.com",
    "inhoud": 6,
    "score": 6
+  },
+  {
+   "title": "WHO chief concludes DR Congo visit with urgent appeal for peace to stop Ebola",
+   "url": "https://www.who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola",
+   "src": "WHO News",
+   "feed": "WHO News",
+   "cat": "who",
+   "date": "2026-12-20T20:00:22+00:00",
+   "summary": "",
+   "domain": "who.int",
+   "inhoud": 10,
+   "score": 14
   },
   {
    "title": "STAT+: Congress passes major health package, confirms surgeon general and HHS appointees",
@@ -575,11 +624,11 @@
    "src": "WHO Alert",
    "feed": "WHO Alert",
    "cat": "who",
-   "date": "2026-12-20T16:36:39+00:00",
+   "date": "2026-12-20T16:46:53+00:00",
    "summary": "GOMA, Congo (AP) — The head of the World Health Organization on Sunday visited eastern Congo's conflict-torn North Kivu province, ...",
    "domain": "2news.com",
    "inhoud": 6,
-   "score": 13,
+   "score": 10,
    "lead": "https://globalnews.ca/news/12199526/who-congo-ebola-response/"
   },
   {
@@ -1604,18 +1653,6 @@
    "gnews": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOWhJY1ljLVRwdFFHU0JSV21WU2NfVlBrTEt6TkVTdVpTdGxiWVk0OGpxTXBtNmtBLWFTcmJoYnh1SHBjMFZ1dmNPRlo4RFV4VW5aQU5XR1lCUmRtb1hpNjVINUNPQVVlMmZ0cThPb3NmZm0tSE9VeGpsZm5SNDFhMmY0NHZHSFVKaFZ5QkpZbGhUa3BveDRFUkJTMVRWRVRmaWJEajdFVUJFMmlxSmk2eW0yQi1tcVYzVk83Zw?oc=5"
   },
   {
-   "title": "SCORE for health data technical package - Global report on health data systems and capacity, 2025",
-   "url": "https://reliefweb.int/report/world/score-health-data-technical-package-global-report-health-data-systems-and-capacity-2025",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-18T18:22:33+00:00",
-   "summary": "WHO global assessment reveals stronger health information systems. New SCORE report covering 145 countries shows gains since 2020, ...",
-   "domain": "reliefweb.int",
-   "inhoud": 4,
-   "score": 10
-  },
-  {
    "title": "Mercer Health Outlines Visitor Restrictions and Additional Guidance to Prevent Spread of Illness",
    "url": "https://mercer-health.com/mercer-health-outlines-visitor-restrictions-and-additional-guidance-to-prevent-spread-of-illness/",
    "src": "Health Emergency",
@@ -1823,18 +1860,6 @@
    "domain": "devex.com",
    "inhoud": 0,
    "score": 5
-  },
-  {
-   "title": "Protecting SRH funding, more evidence of aid cuts' impact, and global health reform - AVAC",
-   "url": "https://avac.org/blog/global-health-watch-issue-99/",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-18T15:51:54+00:00",
-   "summary": "December 18, 2026. This week's issue covers renewed efforts to protect sexual and reproductive health funding, mounting evidence of the ...",
-   "domain": "avac.org",
-   "inhoud": 20,
-   "score": 20
   },
   {
    "title": "CDC director announces some laid-off employees are returning to agency",
@@ -2808,6 +2833,19 @@
   },
   {
    "title": "The people behind the animals",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE83VVZwY0pDeWZpUG0zN0NONjRyUzhVdDVqc3JMWi1GZzlDeDlNUnpPZC1IcTRFdUg1LTdtOU1MY19CbE9HYllURHpXeDhKcWZEV3dZaHlkazRKLTNYekFNdnBmZDc?oc=5",
+   "src": "WOAH - World Organisation for Animal Health",
+   "feed": "WOAH",
+   "cat": "promed",
+   "date": "2026-12-17T16:59:25+00:00",
+   "summary": "The people behind the animals WOAH - World Organisation for Animal Health",
+   "domain": "woah.org",
+   "fallback": true,
+   "inhoud": 3,
+   "score": 8
+  },
+  {
+   "title": "The people behind the animals",
    "url": "https://www.woah.org/en/the-people-behind-the-animals/",
    "src": "WOAH",
    "feed": "WOAH",
@@ -2861,6 +2899,20 @@
     }
    ],
    "outlets": 2
+  },
+  {
+   "title": "A day in the life of the Gorilla Doctor",
+   "url": "https://www.woah.org/en/article/a-day-in-the-life-of-the-gorilla-doctor/",
+   "src": "WOAH - World Organisation for Animal Health",
+   "feed": "WOAH",
+   "cat": "promed",
+   "date": "2026-12-17T16:14:08+00:00",
+   "summary": "A day in the life of the Gorilla Doctor WOAH - World Organisation for Animal Health",
+   "domain": "woah.org",
+   "fallback": true,
+   "inhoud": 3,
+   "score": 8,
+   "gnews": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8xT3kyNlNuRFN1SXVQbDVTYm1UVk1TNXNOQXkwLXRYY2RfTTczZG5FaTFaS1dVT0JpNHZYMjdmS3BDT1FuVFY5N1dyQ1k3X2dmLW42RnZOajgtZzRJVzI1ZzZ4aW5aWDRGX2duaVFyM0dfTlRFQjdWMHo4SWc?oc=5"
   },
   {
    "title": "After taking abortion pills, most who go to the doctor want to be sure it worked - NPR",
@@ -3837,18 +3889,6 @@
    "score": 10
   },
   {
-   "title": "Natural Hazards Monitoring - 17 December 2026 - PAHO/WHO",
-   "url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-17-december-2026",
-   "src": "Health Emergency",
-   "feed": "Health Emergency",
-   "cat": "emerg",
-   "date": "2026-12-17T00:00:00+00:00",
-   "summary": "... Emergency Operations Centre, reported that a ... Information available from: O Dia and R7 Record. Natural Hazards Monitoring · Health Emergencies .",
-   "domain": "paho.org",
-   "inhoud": 6,
-   "score": 13
-  },
-  {
    "title": "Spotting missed concussions in Home Alone wet bandits using FIFA inȷury criteria: cross sectional analysis",
    "url": "http://www.bmj.com/content/395/bmj-2026-101551.short?rss=1",
    "src": "BMJ",
@@ -4718,6 +4758,20 @@
    "domain": "rapporteur.com",
    "inhoud": 1,
    "score": 6
+  },
+  {
+   "title": "Innovations in animal health, showcase your innovation at the 94th General Session",
+   "url": "https://www.woah.org/en/article/innovations-in-animal-health-showcase-your-innovation-at-the-94th-general-session/",
+   "src": "WOAH - World Organisation for Animal Health",
+   "feed": "WOAH",
+   "cat": "promed",
+   "date": "2026-12-16T08:00:00+00:00",
+   "summary": "Innovations in animal health, showcase your innovation at the 94th General Session WOAH - World Organisation for Animal Health",
+   "domain": "woah.org",
+   "fallback": true,
+   "inhoud": 3,
+   "score": 8,
+   "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcDdKUFl5MGxUcnhDRTFLNTQ0emJidTJMZUFjTFMtcDFYMUNJXzdIdTlINkQ0MHFsX3JEajYxZThYQ3FISjhENlJmZ05XVktTckp6dU9YOUVFTlJNTkJiejNEUWtpMWdsdUVXR3c3WE96X01pSXFsTUgwUHVmRjV3ZzdRZTJEdWk2Z1ZNQXFSQmtXdDItdGlLcUlTbzFaQ1U1Qmk2QWEyaDhKQnlXdlFKbjNNZVM?oc=5"
   },
   {
    "title": "CARB-X supports BioVersys with US$1.06 million to evaluate a clinical-stage antibiotic combination against new bacterial targets",
@@ -6746,67 +6800,6 @@
    "score": 6
   },
   {
-   "title": "Advancing health equity in neurological research through an integrated framework of community-based participatory research and organizational health literacy: A narrative review",
-   "url": "https://journals.plos.org/globalpublichealth/article?id=10.1371/journal.pgph.0007538",
-   "src": "PLOS Global Public Health",
-   "feed": "PLOS Global Public Health",
-   "cat": "journal",
-   "date": "2026-12-11T14:00:00+00:00",
-   "summary": "by Akashleena Mallick, Vanessa L. Merker, Lindsay Rosenfeld, Taylor M. McVeigh, Mary Craven, Jonathan Rosand, Nirupama Yechoor To implement practices that promote health equity, comprehensive frameworks provide essential guidance for selecting measures and distributing resources. Our narrative revie",
-   "domain": "journals.plos.org",
-   "inhoud": 8,
-   "score": 11
-  },
-  {
-   "title": "Integrated serological and entomological surveys reveal unrecognised endemic dengue transmission in northwestern Tanzania and guide arbovirus surveillance",
-   "url": "https://journals.plos.org/globalpublichealth/article?id=10.1371/journal.pgph.0007459",
-   "src": "PLOS Global Public Health",
-   "feed": "PLOS Global Public Health",
-   "cat": "journal",
-   "date": "2026-12-11T14:00:00+00:00",
-   "summary": "by Jacklin F. Mosha, Joseph Biggs, Alphaxard Manjurano, Edmond Hakiza Bernard, Jackline Lyimo Martin, Judathadei Rwegalulila Pantaleo, George Ogweno, Basile Kamgang, Jackie Cook, Jo Lines, Sian E. Clarke Dengue risk in Africa remains poorly characterised, particularly in regions without reported out",
-   "domain": "journals.plos.org",
-   "inhoud": 8,
-   "score": 11
-  },
-  {
-   "title": "Not a supplement: Community care as mental health infrastructure",
-   "url": "https://journals.plos.org/globalpublichealth/article?id=10.1371/journal.pgph.0006744",
-   "src": "PLOS Global Public Health",
-   "feed": "PLOS Global Public Health",
-   "cat": "journal",
-   "date": "2026-12-11T14:00:00+00:00",
-   "summary": "by Angi Yoder-Maina, Babu Ayindo, Steven Lichty, Wanjiku Waibochi, Mary Gitau, Yvonne Gache, Bonface Beti, Mwanaisha Kuwania, Tecla Namachanja Wanjala, Ahmed Famau Ahmed, Kadzo Jally, Mwanamisi Bakari Suleiman, Adow Mohamed, Osman Moallim, James Aguer Garang, Ahmed Moalin, Angelo Ingi, Mohamed Mwach",
-   "domain": "journals.plos.org",
-   "inhoud": 4,
-   "score": 7
-  },
-  {
-   "title": "Agenda item 8: Election of Officers",
-   "url": "http://www.unaids.org/en/resources/documents/2026/PCB59_Presentation_Election_Officers",
-   "src": "UNAIDS",
-   "feed": "UNAIDS",
-   "cat": "global",
-   "date": "2026-12-11T13:48:18+00:00",
-   "summary": "Agenda item 8: Election of Officers pcbgovernance Fri, 12/11/2026 - 14:48 Publication Date Tuesday, December 8, 2026 - 14:48 Asset Type Publication Keywords PCB59_presentations Show in Archive list 1 Generate Landing page 1 Show banner in homepage 0 Document Document Agenda_item_8_Election_of_Office",
-   "domain": "unaids.org",
-   "inhoud": 0,
-   "score": 3
-  },
-  {
-   "title": "Gavi Board restores support for critical vaccine programmes, deepens investment in health security and regional manufacturing",
-   "url": "https://www.gavi.org/news/media-room/gavi-board-restores-support-critical-vaccine-programmes-deepens-investment-health",
-   "src": "Gavi, the Vaccine Alliance",
-   "feed": "Gavi / Global Fund / CEPI",
-   "cat": "global",
-   "date": "2026-12-11T13:20:47+00:00",
-   "summary": "Gavi Board restores support for critical vaccine programmes, deepens investment in health security and regional manufacturing Gavi, the Vaccine Alliance",
-   "domain": "gavi.org",
-   "inhoud": 18,
-   "score": 25,
-   "gnews": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZDBjSDdaOVQ1LXVsTlFGeTdDMy02d1Z1LXRVLUpmdVJEVkhET29XU3VZbU9CcHdIbW9JM051LTNtOTlreHRVU080dVQ1U1BxV2J5T0FhQTNTN2hRMWZNeTktQmFVUVpKVGpjdTVONF9ucXFiM0JSNVB2YXV4dkpCeW9YMkNZSlprQ1I2ajNBUmE2QWlENVYwY3VrdXQ2aHZPVDZfUmNkeHBuWEY2WVNLbFpCeUx0M253SFE?oc=5"
-  },
-  {
    "title": "Ghana needs $163m to sustain family planning as donor funding declines – Health economist",
    "url": "https://www.adomonline.com/ghana-needs-163m-to-sustain-family-planning-as-donor-funding-declines-health-economist/",
    "src": "Adomonline.com",
@@ -8000,6 +7993,19 @@
    "gnews": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNa2xXZldacUxIYzlCQ1hNMEhCWURSdVA0Y0JGeWRmTEJIZmh3TldzZWFzYXdvZUt3eDBZdVc5dVNjQkZRVmllazFBZjl1T1ZybHlVMjdfUlBITUYtVno5bDJFTVZlVmRiZ2JodVFYSEQ2U0Y2bEx0ZkFxTmxLZ1NkbGtPNTQyQzVCWkhLd3FUQ3pFNzVHNE5FaWF4VEVHdHkxOXp5d0ZaN01GUzF5UThLYjJvU3h5WHhsXzNOSjduYW5BUdIBxwFBVV95cUxNaFk3WGpmaE96cHVNTXpkbk1McFozYmgxSXBYb3VIb3VJbU9nRHZhRTI2bl9ITlZRVENtam9ySE5lWk5jYXZub3VhYTNJM19RVk9KRllNVnpIQnpwWUEzN0R4MXplZ1YyTHVfMHhlQ1JQLThVcEJRQ2dadm16RlAwUDdLaFpCeklBQ3pkeWhuaUgyekNocUZoVWtLVGZocW1FVkJkMjhQdFNMRzlvUFRWNHJPbDJmbW9zSi1lSWRXU2tIR3VtTnZJ?oc=5"
   },
   {
+   "title": "New independent scientific panel to inform global response to antimicrobial resistance threat",
+   "url": "https://www.who.int/news/item/08-12-2026-new-independent-scientific-panel-to-inform-global-response-to-antimicrobial-resistance-threat",
+   "src": "World Health Organization (WHO)",
+   "feed": "AMR global governance",
+   "cat": "amr",
+   "date": "2026-12-07T00:00:00+00:00",
+   "summary": "New independent scientific panel to inform global response to antimicrobial resistance threat World Health Organization (WHO)",
+   "domain": "who.int",
+   "inhoud": 6,
+   "score": 13,
+   "gnews": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQkVtcERleU5HNlowNk1UbUwtOVg2amViUnZUZkNPVFJvaS1qaEpzVHhiWXpVVkNadFNNTFhNOU53U0dyN3hKb1FuYXR2NzFsX1JVZTNpVjFBUUJUb1JlNk1xRXgxZE92WjJmX0FuUGhHNTVOOUxjR0pMR0NOUDB6MjEwR0x6bUcwR0dKX0U3TzVhc2dTekNqcTRvS21PeVIzNHRtQWY2NkJ1NEs1enllblJvOWZMbFpPX2NGS1BXQ3J4ZW44MVRsc3FxLVY4aG8?oc=5"
+  },
+  {
    "title": "Wellcome $2.5M Leishmaniasis Grant to Ohio State",
    "url": "https://casrai.org/news/wellcome-trust-ohio-state-east-africa-leishmaniasis-grant-2026",
    "src": "CASRAI",
@@ -8474,9 +8480,9 @@
      "url": "https://www.techtimes.com/articles/332055/20261202/nigeria-family-planning-funding-bill-would-double-health-fund-no-contraceptive-earmark-reported.htm"
     },
     {
-     "src": "The Guardian Nigeria News",
-     "title": "Nigeria's family planning crisis deepens as $24.7m funding gap threatens contraceptive supply",
-     "url": "https://guardian.ng/news/nigerias-family-planning-crisis-deepens-as-24-7m-funding-gap-threatens-contraceptive-supply/"
+     "src": "KFF",
+     "title": "Donor Government Funding for Family Planning in 2025",
+     "url": "https://www.kff.org/global-health-policy/donor-government-funding-for-family-planning-in-2025/"
     },
     {
      "src": "LEADERSHIP Newspapers",
@@ -8526,17 +8532,17 @@
    "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yM2M3bUcwUTNmYjd4RmFrNHhWa2Y4TDFtS2pJMGc5WjJoQVQtQzE4R2xCbW1hTWpySTcwTGk5ZTJPbUtmNkdsUWhuLXlHWGtldm1GeEJsMUZCSUFIX2hWVUsxY1VRNFVjRVdRamtNSWQ?oc=5"
   },
   {
-   "title": "Nigeria's family planning crisis deepens as $24.7m funding gap threatens contraceptive supply",
-   "url": "https://guardian.ng/news/nigerias-family-planning-crisis-deepens-as-24-7m-funding-gap-threatens-contraceptive-supply/",
-   "src": "The Guardian Nigeria News",
+   "title": "Donor Government Funding for Family Planning in 2025",
+   "url": "https://www.kff.org/global-health-policy/donor-government-funding-for-family-planning-in-2025/",
+   "src": "KFF",
    "feed": "SRHR news",
    "cat": "srhr",
    "date": "2026-12-02T08:00:00+00:00",
-   "summary": "Nigeria's family planning crisis deepens as $24.7m funding gap threatens contraceptive supply The Guardian Nigeria News",
-   "domain": "guardian.ng",
-   "inhoud": 6,
-   "score": 8,
-   "gnews": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaEpJUV94OHhPdm1tOFh2bXdDaEN5UTN4SldDdERDS01jNW1scEN6bElUQXpHN1o4Und3MGo5UzRWWXVpVUgxQzY3TzJKUFZRWWhNUkwyejBqSldhdTFtX3draWVXOF9TZFZ2RWxIdFZrYVdCSVpERkY4aXE4YWhacGUxZ1pBVDFVOFk0Sm1FM1dhZUo3VjNBb1VvRnNYS25ZbkgtUnB6UDBIVE5TMHQ1VW1JRWt3X2Jm?oc=5",
+   "summary": "Donor Government Funding for Family Planning in 2025 KFF",
+   "domain": "kff.org",
+   "inhoud": 0,
+   "score": 5,
+   "gnews": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRmlxR1J3OExwV3NLWU5YdnBocjlHSEpmNjZVNmZnVndlY3dIX25sdDdzUDZaMzFrbFRFTklQbjN2Q1ZRXzZsUU1JWUprTGNnaUJEaXhPQXVGSXpZMWptRmZacjZFa0tsck1sZkF4VGU3RjJOQjAtUjAtNFNxZFBHNEVCY2tmczN2eUYtOFRmcDFaTnVBb3BLODN3?oc=5",
    "lead": "https://www.premiumtimesng.com/news/top-news/929520-expert-says-proposed-health-financing-law-could-double-nigerias-family-planning-funding.html"
   },
   {
@@ -8845,8 +8851,8 @@
    "gnews": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMjZpS3g3OHZkaXctdlNhYlo1UXdpWW1pcWRrYjA1NGZ2RVRHajA0ZHgyamZqNGVIVlphTEpUM3FoTDlYQXcwQVczMGxEZVVscFAtd0Q2MlB5SWIwVWJnWEQ4UmNLRU9zUHhXOEg4Q01ET2dBOTFyckxnbnlQQzRDSGNYcFJiLU5lZWI3RVFn?oc=5"
   },
   {
-   "title": "Painting our futures: Murals with a message",
-   "url": "https://www.unfpa.org/stories/painting-our-futures-murals-message",
+   "title": "“My arms are the only place where I feel she is safe”",
+   "url": "https://www.unfpa.org/stories/%E2%80%9Cmy-arms-are-only-place-where-i-feel-she-safe%E2%80%9D",
    "src": "UNFPA",
    "feed": "UNFPA",
    "cat": "srhr",
@@ -8857,8 +8863,8 @@
    "score": 3
   },
   {
-   "title": "“My arms are the only place where I feel she is safe”",
-   "url": "https://www.unfpa.org/stories/%E2%80%9Cmy-arms-are-only-place-where-i-feel-she-safe%E2%80%9D",
+   "title": "Painting our futures: Murals with a message",
+   "url": "https://www.unfpa.org/stories/painting-our-futures-murals-message",
    "src": "UNFPA",
    "feed": "UNFPA",
    "cat": "srhr",
