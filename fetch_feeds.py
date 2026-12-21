@@ -1420,7 +1420,8 @@ def past_in_groep(h: dict, leden: list) -> bool:
     """Lijkt op minstens één lid, en botst met geen enkel lid: een andere
     pagina van dezelfde uitgever in de groep betekent een ander bericht, ook
     als het via de kopie van een derde site toch op de groep lijkt."""
-    if any(h["uitgever"] and h["uitgever"] == lid["uitgever"] and h["url"] != lid["url"] for lid in leden):
+    if any(h["uitgever"] and h["uitgever"] == lid["uitgever"] and h["url"] != lid["url"]
+           and not zelfde_bericht(h, lid) for lid in leden):
         return False
     return any(zelfde_bericht(h, lid) for lid in leden)
 
