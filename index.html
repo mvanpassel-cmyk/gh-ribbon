@@ -50,6 +50,8 @@ body {
 body.geen-ticker { padding-bottom: 0; }
 body.geen-ticker .ticker-wrap { display: none; }
 
+/* body is een flexkolom met vaste hoogte: zonder dit persen lange pagina's de balken plat. */
+.topbar, .search-bar, .filter-bar, .week-strip, footer { flex-shrink: 0; }
 .topbar {
   display: flex; align-items: center; justify-content: space-between;
   padding: 12px 26px; border-bottom: 1px solid var(--border);
@@ -152,7 +154,7 @@ body.geen-ticker .ticker-wrap { display: none; }
 .fbtn[data-c="amr"]     .dot { background:var(--amr); }
 .filter-sep { width: 1px; height: 18px; background: var(--border); margin: 0 4px; }
 
-.main { flex: 1; padding: 22px 26px 40px; }
+.main { flex: 1 0 auto; padding: 22px 26px 40px; }
 .sec-hd { display: flex; align-items: baseline; gap: 12px; margin-bottom: 18px; }
 .sec-title { font-family:'Syne',sans-serif; font-size:12px; font-weight:800; color:var(--muted); letter-spacing:.2em; text-transform:uppercase; }
 .sec-count { font-size:12px; color:var(--muted); }
@@ -323,7 +325,8 @@ footer {
   .filter-sep { flex-shrink: 0; }
 
   .main { padding: 12px 10px 24px; }
-  .sec-hd { margin-bottom: 10px; padding: 0 4px; }
+  .sec-hd { margin-bottom: 10px; padding: 0 4px; flex-wrap: wrap; gap: 2px 10px; }
+  .sec-hd .sec-title { flex-basis: 100%; }
   .grid { grid-template-columns: 1fr; gap: 6px; }
 
   .card, .card.feat { grid-column: auto; padding: 10px 12px; gap: 4px 8px; flex-direction: row; flex-wrap: wrap; align-items: center; }
@@ -407,6 +410,7 @@ footer {
   <div class="sec-hd">
     <span class="sec-title">Global Health Intelligence</span>
     <span class="sec-count" id="cnt">loading…</span>
+    <span class="sec-count" id="upd"></span>
   </div>
   <div class="grid" id="grid"></div>
 </main>
@@ -436,6 +440,7 @@ const DATA = 'data/feeds.json';
 let allItems = [];
 let feedStatus = {};
 let active = new Set(['who','promed','emerg','global','amr','ntd','pandemic','srhr','eu','journal','policy','news']);
+const ALLE_CATS = active.size;
 
 setInterval(() => {
   document.getElementById('clk').textContent =
@@ -472,6 +477,7 @@ function relDate(s) {
 // item niet eeuwig bovenaan blijft plakken.
 const MAX_CARDS  = 30;   // bovengrens -- minder mag, opvullen met ruis niet
 const PER_BRON   = 5;    // hard dak per bron
+const PER_ZIEKTE = 5;    // dak per ziekte, zodat één uitbraak niet de hele pagina vult (alleen als alle filters aan staan)
 const MIN_RANK   = 6;    // hieronder valt een item af (te oud of te irrelevant)
 const VERS_UREN  = 24;   // alles jonger dan dit gaat altijd voor...
 const VERS_MIN   = 10;   // ...mits het inhoudelijk relevant genoeg is (score; zie tests/eval_ranking.py)
@@ -482,7 +488,7 @@ const VERVAL     = 2.5;  // oudere laag: puntenaftrek per dag
 // Urgentie: alarmerend nieuws krijgt een bonus die in 24 uur wegzakt, plus
 // een rood URGENT-label. Bewust specifieke frasen, geen losse ziektenamen:
 // "ebola" staat ook in elk achtergrondstuk.
-const URGENT_FEEDS = new Set(['WHO Disease Outbreak News', 'ECDC Threats report', 'ECDC Risk assessments']);
+const URGENT_FEEDS = new Set(['WHO Disease Outbreak News', 'ECDC Risk assessments']);
 const URGENT_RE = new RegExp([
   'pheic', 'public health emergency of international concern', 'pandemic emergency',
   'outbreak declared', 'declares? (an? )?outbreak', 'declared an outbreak',
@@ -538,6 +544,15 @@ function prioriteer(items) {
   const vers = gesorteerd.filter(inVerseLaag);
   let kandidaten = vers.concat(gesorteerd.filter(i => !inVerseLaag(i) && rank(i) >= MIN_RANK));
   if (kandidaten.length < 8) kandidaten = gesorteerd;
+  if (active.size === ALLE_CATS) {
+    const perZiekte = {};
+    kandidaten = kandidaten.filter(i => {
+      const z = i.topics || [];
+      if (z.some(x => (perZiekte[x] || 0) >= PER_ZIEKTE)) return false;
+      z.forEach(x => { perZiekte[x] = (perZiekte[x] || 0) + 1; });
+      return true;
+    });
+  }
 
   const perBron = new Map();
   for (const i of kandidaten) {
@@ -652,9 +667,11 @@ function renderDiag(meta) {
   const bad = st.filter(([,v]) => !v.ok).map(([k]) => k);
   const fb  = st.filter(([,v]) => v.ok && v.fallback).map(([k]) => k);
   const zoek = st.filter(([,v]) => v.ok && v.search && !v.fallback).length;   // Google News topic searches, by design
+  const stil = st.filter(([,v]) => v.ok && v.stale).map(([k,v]) => k + ' (' + v.newest + ')');   // answers, but nothing new
   const direct = st.length - bad.length - fb.length - zoek;
   el.innerHTML = `<span style="color:var(--accent)">${direct} direct</span> · ${zoek} topic searches` +
     (fb.length ? ` — <span style="color:var(--promed)" title="Official source unreachable; items come from a Google News search instead">via Google News: ${fb.map(htmlesc).join(', ')}</span>` : '') +
+    (stil.length ? ` — <span style="color:var(--promed)" title="The source responds, but its newest item is more than 45 days old">nothing new since: ${stil.map(htmlesc).join(', ')}</span>` : '') +
     (bad.length ? ` — <span style="color:var(--journal)">silent: ${bad.map(htmlesc).join(', ')}</span>` : '');
   el.title = st.map(([k,v]) => k + ' → ' + v.msg + (v.fallback ? ' [fallback]' : '')).join('\n');
   const n = document.getElementById('nsrc'); if (n && st.length) n.textContent = st.length;
@@ -677,8 +694,12 @@ async function loadAll() {
     renderTicker(prioriteer(allItems.filter(i => !i.lead)));
     renderDiag(data);
     dot.className = 'live-dot';
-    st.textContent = 'LIVE';
+    // Eerlijk over de versheid: 'LIVE' alleen als de oogst van de laatste twee uur is.
     const age = data.generated ? relDate(data.generated) : '';
+    const oogstUren = data.generated ? (Date.now() - new Date(data.generated)) / 3600000 : 99;
+    st.textContent = oogstUren < 2 ? 'LIVE' : 'UPDATED ' + age.toUpperCase();
+    dot.className = 'live-dot' + (oogstUren > 12 ? ' busy' : '');
+    document.getElementById('upd').textContent = age ? '· updated ' + age.toLowerCase() : '';
     document.getElementById('ft').textContent =
       'Harvest ' + (age || new Date().toLocaleTimeString('en-GB'));
   } catch (e) {

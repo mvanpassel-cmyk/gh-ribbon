@@ -29,6 +29,8 @@ from collections import Counter
 from datetime import datetime, timedelta, timezone
 from html import unescape
 
+import difflib
+import gzip
 import feedparser
 
 OUT           = pathlib.Path("data/feeds.json")
@@ -157,9 +159,12 @@ FEEDS = [
     {"label": "ECDC Epidemiological updates", "cat": "emerg", "urls": [
         "https://www.ecdc.europa.eu/en/taxonomy/term/1310/feed",
         gnews("site:ecdc.europa.eu epidemiological update")]},
-    {"label": "ECDC Threats report", "cat": "emerg", "urls": [
-        "https://www.ecdc.europa.eu/en/taxonomy/term/1505/feed",       # wekelijks CDTR
-        gnews("site:ecdc.europa.eu communicable disease threats report")]},
+    # Het wekelijkse Communicable Disease Threats Report is gestopt na week 42
+    # (16-10-2026). ECDC publiceert nu dagelijks op deze pagina; die heeft geen RSS.
+    {"label": "ECDC Public health events", "cat": "emerg", "urls": [
+        {"api": "ecdc_events", "url": "https://www.ecdc.europa.eu/en/public-health-events"
+                                      "?f%5B0%5D=status%3Aactive&sort_bef_combine=publication_date_DESC&items_per_page=25",
+         "basis": "https://www.ecdc.europa.eu"}]},
     {"label": "ECDC Risk assessments", "cat": "emerg", "urls": [
         "https://www.ecdc.europa.eu/en/taxonomy/term/1295/feed",
         gnews("site:ecdc.europa.eu risk assessment")]},
@@ -202,8 +207,14 @@ FEEDS = [
         # De persfeed van consilium.europa.eu heeft geen datums en geen tags.
         gnews("site:consilium.europa.eu health")]},
     {"label": "Rijksoverheid VWS", "cat": "eu", "urls": [
-        "https://feeds.rijksoverheid.nl/ministeries/ministerie-van-volksgezondheid-welzijn-en-sport/nieuws.rss",
-        gnews("site:rijksoverheid.nl volksgezondheid")]},
+        # feeds.rijksoverheid.nl bestaat niet meer; dit is de 'RSS-link' van de
+        # nieuwspagina, gefilterd op nieuwsberichten van VWS.
+        "https://www.rijksoverheid.nl/api/rss?query=" + urllib.parse.quote(json.dumps({
+            "filters": [{"field": "content_type", "values": ["pro:newsDocument"], "type": "all"},
+                        {"field": "ministry", "values": ["Ministerie van Volksgezondheid, Welzijn en Sport"], "type": "all"}],
+            "resultSearchTerm": "", "pageTitle": "Nieuws"}, separators=(",", ":"))),
+        gnews("site:rijksoverheid.nl volksgezondheid")],
+     "alleen_gezondheid": True},
     {"label": "RIVM", "cat": "eu", "urls": [
         "https://www.rivm.nl/nieuws/rss.xml",
         gnews("site:rivm.nl")]},
@@ -318,7 +329,7 @@ BRONGEWICHT = {
     "Think Global Health": 4, "BMJ Global Health": 3, "WHO Alert": 3,
     "PLOS Global Public Health": 3, "Africa CDC": 3, "UN News Health": 3,
     "Global Health": 3, "Health Emergency": 3, "ReliefWeb Health": 2,
-    "Devex Global Health": 2, "ECDC": 3, "ECDC Epidemiological updates": 3, "ECDC Threats report": 3,
+    "Devex Global Health": 2, "ECDC": 3, "ECDC Epidemiological updates": 3, "ECDC Public health events": 3,
     "ECDC Risk assessments": 3, "Eurosurveillance": 2,
     "Politico EU Health": 2, "Rapporteur (ex-Euractiv)": 2, "CIDRAP Public Health": 2,
     "CIDRAP Pandemic Influenza": 3,
@@ -331,7 +342,7 @@ BRONGEWICHT = {
     "PAHO": 3, "WHO Africa": 3, "WHO Europe": 3, "WOAH": 3, "MSF": 2,
     "Gavi / Global Fund / CEPI": 3, "UNAIDS": 3, "Lancet Countdown": 3, "WHO financing & reform": 3,
     "Local manufacturing": 2, "UNFPA": 3, "Guttmacher": 2, "SRHR news": 2,
-    "EU health policy": 3, "Council of the EU (health)": 3, "Rijksoverheid VWS": 3, "RIVM": 2,
+    "EU health policy": 3, "Council of the EU (health)": 3, "Rijksoverheid VWS": 1, "RIVM": 2,
     "KFF Global Health Policy": 3, "Bhekisisa": 2,
 }
 
@@ -906,7 +917,9 @@ def download(url: str, timeout: int = 0) -> bytes:
                 "Cache-Control": "no-cache",
             })
             with urllib.request.urlopen(req, timeout=timeout or TIMEOUT) as r:
-                return r.read()
+                ruw = r.read()
+                # Sommige servers (rijksoverheid.nl) sturen gzip, ook ongevraagd.
+                return gzip.decompress(ruw) if ruw[:2] == b"\x1f\x8b" else ruw
         except urllib.error.HTTPError as e:
             last = e
             if e.code == 429:                     # rate limit: ruim wachten
@@ -998,7 +1011,28 @@ def api_reliefweb(kandidaat) -> list:
     return uit
 
 
-API = {"who": api_who, "wp": api_wp, "crossref": api_crossref, "reliefweb": api_reliefweb}
+def api_ecdc_events(kandidaat) -> list:
+    """ECDC's pagina 'Public health events' (dagelijks, zonder RSS). Elke update van
+    een gebeurtenis heeft een eigen URL (.../<gebeurtenis>/<datum>): we nemen per
+    gebeurtenis alleen de nieuwste en geven het nummer mee als 'reeks'."""
+    html_ = download(kandidaat["url"]).decode("utf-8", "replace")
+    uit, gezien = [], set()
+    for blok in html_.split('data-component-id="zika:card"')[1:]:
+        m = re.search(r'ecdc-card__title[^>]*>\s*<a href="(/en/public-health-events/([^"/]+)/[^"]+)"[^>]*>(.*?)</a>', blok, re.S)
+        d = re.search(r'<time datetime="([^"]+)"', blok)
+        if not m or not d or m.group(2) in gezien:
+            continue
+        gezien.add(m.group(2))
+        tekst = re.search(r'ecdc-card__description[^>]*>(.*?)</div>', blok, re.S)
+        uit.append({"title": strip_html(m.group(3)), "link": kandidaat["basis"] + m.group(1),
+                    "summary": tekst.group(1) if tekst else "", "reeks": "ecdc:" + m.group(2),
+                    # Overal staat 12:00 als tijd: het is een datum zonder tijdstip.
+                    "date": d.group(1)[:10] + "T00:00:00+00:00"})
+    return uit
+
+
+API = {"who": api_who, "wp": api_wp, "crossref": api_crossref, "reliefweb": api_reliefweb,
+       "ecdc_events": api_ecdc_events}
 
 
 def entries_van(kandidaat) -> list:
@@ -1016,6 +1050,17 @@ def entries_van(kandidaat) -> list:
                     "date": iso(e), "tags": [t.get("term", "") for t in e.get("tags", [])],
                     "source": e.get("source", {})})
     return uit
+
+
+STIL_DAGEN = 45   # zo lang niets nieuws: de pagina meldt de bron als stilgevallen
+
+
+def _moment(s: str) -> datetime:
+    try:
+        d = datetime.fromisoformat(s)
+        return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
+    except Exception:
+        return datetime.min.replace(tzinfo=timezone.utc)
 
 
 def harvest(feed) -> tuple[list, dict]:
@@ -1086,6 +1131,8 @@ def harvest(feed) -> tuple[list, dict]:
                 }
                 if terugval:
                     item["fallback"] = True
+                if e.get("reeks"):
+                    item["reeks"] = e["reeks"]
                 item["score"] = score_item(item, feed["label"])
                 items.append(item)
             if not items:
@@ -1098,6 +1145,13 @@ def harvest(feed) -> tuple[list, dict]:
             status = {"ok": True, "msg": msg, "cat": feed["cat"], "via": n + 1, "fallback": terugval}
             if zoekbron and not site:
                 status["search"] = True
+            # Een feed kan prima antwoorden en toch dood zijn (het ECDC-weekrapport
+            # bleef twee maanden 'OK' met oud nieuws). Daarom ook de nieuwste datum.
+            nieuwste = max((i["date"] for i in items if i["date"]), key=_moment, default="")
+            if nieuwste:
+                status["newest"] = nieuwste[:10]
+                if datetime.now(timezone.utc) - _moment(nieuwste) > timedelta(days=STIL_DAGEN):
+                    status["stale"] = True
             if fouten:
                 status["errors"] = " | ".join(fouten)[:300]
             return items, status
@@ -1282,6 +1336,7 @@ def _stam(w: str) -> str:
     return w
 
 
+ZIEKTEWOORDEN = {_stam(w) for w in _ZIEKTEN.split()}
 SLEUTELWOORDEN = {_stam(w) for w in (_ZIEKTEN + " " + _LANDEN).split()}
 
 
@@ -1330,6 +1385,10 @@ def handtekening(item: dict) -> dict:
 def zelfde_bericht(a: dict, b: dict) -> bool:
     if a["url"] == b["url"]:
         return True
+    if (not a["url"].startswith("https://news.google.com") and a["reeks"] == b["reeks"] and len(a["reeks"]) >= 8 and a["uitgever"] == b["uitgever"]
+            and re.findall(r"\d+", a["url"]) == re.findall(r"\d+", b["url"])
+            and difflib.SequenceMatcher(None, a["url"], b["url"]).ratio() >= 0.95):
+        return True       # zelfde kop, zelfde outlet, URL op een tikfout na gelijk (gecorrigeerde slug)
     if a["uitgever"] and a["uitgever"] == b["uitgever"]:
         return False      # zelfde uitgever, andere pagina: een vervolg in een reeks (WHO DON's houden vaak dezelfde kop)
     if a["getallen"] and b["getallen"] and a["getallen"] != b["getallen"]:
@@ -1580,9 +1639,26 @@ BRIEF_OUT      = pathlib.Path("data/brief.json")
 BRIEF_UREN     = 30
 BRIEF_AANTAL   = 5
 BRIEF_PER_CAT  = 2
+BRIEF_MIN      = 12     # een verhaal bij één outlet moet zelf sterk genoeg zijn; liever 3 goede dan 5 met vulling
+# Wetenschappelijke artikelen en blogs die via een Google Alert binnenkomen zijn
+# geen nieuws van de dag, tenzij meerdere outlets het brengen.
+GEEN_DAGNIEUWS = {
+    "nature.com", "thelancet.com", "bmj.com", "plos.org", "cell.com", "sciencedirect.com", "springer.com",
+    "wiley.com", "frontiersin.org", "mdpi.com", "dovepress.com", "medrxiv.org", "biorxiv.org", "tandfonline.com",
+    "academic.oup.com", "jamanetwork.com", "nejm.org", "sagepub.com", "biomedcentral.com", "cureus.com",
+    "researchgate.net", "ssrn.com", "eurosurveillance.org", "blogspot.com", "substack.com", "wordpress.com", "medium.com",
+}
 CAT_LABEL = {"who": "WHO", "promed": "Outbreaks", "emerg": "Emergency", "global": "Global Health",
              "amr": "AMR", "ntd": "NTDs", "pandemic": "Pandemic accord", "srhr": "SRHR",
              "eu": "EU & NL", "journal": "Journals", "policy": "Policy", "news": "News"}
+
+
+def brief_bron(i: dict) -> str:
+    """'Health Emergency' is de naam van een Google Alert, geen bron: dan het domein."""
+    src = i.get("src") or ""
+    if i.get("feed") in OPEN_WEB_FEEDS and src == i.get("feed"):
+        return (i.get("domain") or host_van(i.get("url") or "")).removeprefix("www.") or src
+    return src
 
 
 def kies_brief(items: list, nu: datetime | None = None) -> list:
@@ -1599,17 +1675,26 @@ def kies_brief(items: list, nu: datetime | None = None) -> list:
         if not (0 <= leeftijd_uren(i) <= BRIEF_UREN):
             continue
         extra = len(i.get("also") or [])
-        if i.get("cat") == "journal" and extra < 2:
+        host = i.get("domain") or host_van(i.get("url") or "")
+        if (i.get("cat") == "journal" or _in(host, GEEN_DAGNIEUWS)) and extra < 2:
             continue                          # losse artikelen zijn geen nieuws van de dag
+        if not extra and (i.get("score") or 0) < BRIEF_MIN:
+            continue
         gewicht = (i.get("score") or 0) + 2.5 * min(extra, 6)
         kandidaten.append((gewicht, extra, i))
     kandidaten.sort(key=lambda t: (t[0], t[1], t[2].get("date") or ""), reverse=True)
 
-    gekozen, per_cat, uitgevers = [], Counter(), set()
+    gekozen, per_cat, uitgevers, onderwerpen = [], Counter(), set(), []
     for gewicht, extra, i in kandidaten:
         uitgever = (i.get("domain") or host_van(i.get("url") or "") or i.get("src") or "").lower()
         if per_cat[i.get("cat")] >= BRIEF_PER_CAT or (uitgever and uitgever in uitgevers):
             continue
+        # Dezelfde ziekte staat er al, en niet duidelijk in een ander land: overslaan.
+        w = handtekening(i)["woorden"]
+        ziekten, landen = w & ZIEKTEWOORDEN, w & (SLEUTELWOORDEN - ZIEKTEWOORDEN)
+        if any(ziekten & z and (not landen or not l or landen & l) for z, l in onderwerpen):
+            continue
+        onderwerpen.append((ziekten, landen))
         label = CAT_LABEL.get(i.get("cat"), "")
         if extra:
             namen = []
@@ -1623,7 +1708,7 @@ def kies_brief(items: list, nu: datetime | None = None) -> list:
         else:
             waarom = f"Top {label} story" if label else "Top story"
             waarom += " of the last day"
-        gekozen.append({"title": i["title"], "url": i["url"], "src": i.get("src") or "",
+        gekozen.append({"title": i["title"], "url": i["url"], "src": brief_bron(i),
                         "cat": i.get("cat") or "", "why": waarom, "outlets": extra + 1})
         per_cat[i.get("cat")] += 1
         if uitgever:
@@ -1687,10 +1772,14 @@ def main() -> int:
             item["date"] = nu.isoformat(timespec="seconds")
 
     # Nieuw wint van oud, maar oude items blijven bestaan zolang ze vers zijn.
+    # Van een doorlopende reeks (ECDC-gebeurtenis) blijft alleen de nieuwste update.
+    nieuwste_van = {i["reeks"]: i["url"] for i in fresh if i.get("reeks")}
     merged, seen = [], set()
     for item in fresh + vorige:
         key = item.get("url")
         if not key or key in seen:
+            continue
+        if item.get("reeks") in nieuwste_van and nieuwste_van[item["reeks"]] != key:
             continue
         seen.add(key)
         merged.append(item)
@@ -1737,6 +1826,15 @@ def main() -> int:
     rest = [i for i in merged if i.get("cat") not in MAX_AGE_PER_CAT]
     merged = sorted(traag + rest[:max(0, MAX_TOTAL - len(traag))],
                     key=lambda i: i.get("date") or "", reverse=True)
+    # ' - Nature' of ' - The Lancet' achter een kop uit een Alert: de bron staat er al bij.
+    for i in merged:
+        i["title"] = zonder_uitgever(i.get("title") or "", i.get("url") or "", i.get("src") or "", i.get("domain") or "")
+    # Ziekten in de kop: de pagina toont per ziekte een beperkt aantal kaarten (PER_ZIEKTE).
+    for i in merged:
+        i.pop("topics", None)
+        ziekten = sorted(handtekening(i)["woorden"] & ZIEKTEWOORDEN)
+        if ziekten:
+            i["topics"] = ziekten
     merged = bundel_verhalen(merged, algemene_woorden())
     print(f"  verhalen: {sum(1 for i in merged if i.get('also'))} kaarten bundelen "
           f"{sum(1 for i in merged if i.get('lead'))} andere outlets")

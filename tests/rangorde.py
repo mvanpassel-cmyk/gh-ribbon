@@ -5,8 +5,9 @@ from datetime import datetime
 
 # Houd gelijk met index.html (MAX_CARDS, PER_BRON, MIN_RANK, VERS_*, VERVAL*).
 MAX_CARDS, PER_BRON, MIN_RANK = 30, 5, 6
+PER_ZIEKTE = 5
 VERS_UREN, VERS_MIN, VERVAL_UUR, VERVAL = 24, 10, 0.25, 2.5
-URGENT_FEEDS = {"WHO Disease Outbreak News", "ECDC Threats report", "ECDC Risk assessments"}
+URGENT_FEEDS = {"WHO Disease Outbreak News", "ECDC Risk assessments"}
 URGENT_RE = re.compile("|".join([
     'pheic', 'public health emergency of international concern', 'pandemic emergency',
     'outbreak declared', 'declares? (an? )?outbreak', 'declared an outbreak',
@@ -49,6 +50,15 @@ def prioriteer(items, nu, max_cards=MAX_CARDS, vers_min=VERS_MIN, min_rank=MIN_R
     kand = [i for i in g if in_vers(i)] + [i for i in g if not in_vers(i) and rank(i, nu, vers_min) >= min_rank]
     if len(kand) < 8:
         kand = g
+    tel, over = {}, []                     # dak per ziekte (PER_ZIEKTE in index.html)
+    for i in kand:
+        z = i.get("topics") or []
+        if any(tel.get(x, 0) >= PER_ZIEKTE for x in z):
+            continue
+        for x in z:
+            tel[x] = tel.get(x, 0) + 1
+        over.append(i)
+    kand = over
     per = {}
     for i in kand:
         per.setdefault(i.get("feed") or i.get("src") or "?", []).append(i)

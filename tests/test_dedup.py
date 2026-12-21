@@ -7,6 +7,8 @@ import fetch_feeds as F
 def it(t,u,src=""): return {"title":t,"url":u,"src":src}
 G="https://news.google.com/rss/articles/"
 pairs = [
+ (it("WHO director warns huge Ebola outbreak won't stop until a targeted vaccine is available","https://www.cidrap.umn.edu/ebola/who-director-warns-huge-ebola-outbreak-won-t-stop-until-targeted-vaccine-available"),
+  it("WHO director warns huge Ebola outbreak won't stop until a targeted vaccine is available","https://www.cidrap.umn.edu/ebola/who-directory-warns-huge-ebola-outbreak-won-t-stop-until-targeted-vaccine-available"), True),
  (it("Resumed sixth meeting of the Intergovernmental Working Group (IGWG) on the WHO Pandemic Agreement",G+"A","World Health Organization (WHO)"),
   it("Ninth meeting of the Intergovernmental Working Group (IGWG) on the WHO Pandemic Agreement","https://www.who.int/news-room/events/detail/igwg9"), False),
  (it("Ebola disease caused by Bundibugyo virus - Democratic Republic of the Congo - World Health Organization (WHO)",G+"B","World Health Organization (WHO)"),
