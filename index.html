@@ -55,8 +55,36 @@ body.geen-ticker .ticker-wrap { display: none; }
 .topbar {
   display: flex; align-items: center; justify-content: space-between;
   padding: 12px 26px; border-bottom: 1px solid var(--border);
-  background: #030a05; position: sticky; top: 0; z-index: 200;
+  background: #030a05;
 }
+.kop { position: sticky; top: 0; z-index: 200; flex-shrink: 0; }
+.merk { display: flex; align-items: center; text-decoration: none; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* Menu met de minder gebruikte knoppen */
+.meer { position: relative; }
+.meer summary { list-style: none; }
+.meer summary::-webkit-details-marker { display: none; }
+.meer[open] summary { border-color: var(--accent); color: var(--accent); }
+.meer-menu {
+  position: absolute; right: 0; top: calc(100% + 6px); z-index: 400; min-width: 250px;
+  background: var(--surface2); border: 1px solid var(--accent); border-radius: 3px; padding: 6px;
+  display: flex; flex-direction: column; box-shadow: 0 10px 30px rgba(0,0,0,.6);
+}
+.meer-menu > * {
+  background: none; border: 0; color: var(--text); text-decoration: none; text-align: left; cursor: pointer;
+  font-family: 'Space Mono', monospace; font-size: 13px; padding: 11px 12px; border-radius: 2px;
+}
+.meer-menu > *:hover { background: var(--border); color: var(--bright); }
+
+.meer-rij { display: flex; justify-content: center; padding: 22px 0 4px; }
+.rbtn.groot { font-size: 13px; padding: 12px 26px; color: var(--bright); }
+.vers-pil {
+  position: fixed; left: 50%; transform: translateX(-50%); top: 124px; z-index: 250; cursor: pointer;
+  background: var(--accent); color: #030a05; border: 0; border-radius: 20px; padding: 9px 18px;
+  font-family: 'Space Mono', monospace; font-size: 12px; font-weight: 700; box-shadow: 0 6px 20px rgba(0,0,0,.6);
+}
+.vers-pil[hidden], .rbtn[hidden], .fbtn[hidden] { display: none; }
 .logo-pill {
   background: var(--accent); color: #030a05;
   font-family: 'Syne', sans-serif; font-weight: 800;
@@ -79,7 +107,7 @@ body.geen-ticker .ticker-wrap { display: none; }
 .rbtn {
   background: none; border: 1px solid var(--border); color: var(--muted);
   padding: 5px 13px; font-family: 'Space Mono', monospace; font-size: 12px;
-  cursor: pointer; border-radius: 2px; letter-spacing: .08em; transition: all .15s;
+  cursor: pointer; border-radius: 2px; letter-spacing: .08em; transition: all .15s; text-decoration: none;
 }
 .rbtn:hover { border-color: var(--accent); color: var(--accent); }
 .rbtn:disabled { opacity: .3; cursor: not-allowed; }
@@ -123,19 +151,23 @@ body.geen-ticker .ticker-wrap { display: none; }
 .t-hl  { font-size: 17px; font-weight: 700; color: var(--bright); transition: color .15s; }
 
 .filter-bar {
-  display: flex; align-items: center; gap: 7px;
+  display: flex; align-items: center; gap: 5px;
   padding: 9px 26px; border-bottom: 1px solid var(--border);
   background: var(--surface); flex-wrap: wrap;
 }
 .flbl { font-size: 11px; color: var(--muted); letter-spacing: .14em; text-transform: uppercase; margin-right: 4px; }
 .fbtn {
-  background: none; border: 1px solid var(--border); color: var(--muted);
-  padding: 5px 12px; font-family: 'Space Mono', monospace; font-size: 11px;
+  background: none; border: 1px solid var(--border); color: var(--text);
+  padding: 6px 10px; font-family: 'Space Mono', monospace; font-size: 12px;
   cursor: pointer; border-radius: 2px; display: flex; align-items: center;
-  gap: 6px; opacity: .4; transition: all .15s; letter-spacing: .07em;
+  gap: 6px; transition: all .15s; letter-spacing: -.01em;
 }
 .fbtn .dot { width: 6px; height: 6px; border-radius: 50%; flex-shrink: 0; }
-.fbtn.on { opacity: 1; }
+.fbtn:hover { border-color: var(--muted); }
+.fbtn b { font-weight: 700; color: var(--accent); }
+.fbtn b:empty { display: none; }
+.fbtn[data-v].on { background: var(--accent); border-color: var(--accent); color: #030a05; font-weight: 700; }
+.fbtn[data-v].on b { color: #030a05; }
 .fbtn[data-c="who"].on     { border-color:var(--who);    color:var(--who);    background:rgba(41,182,246,.08); }
 .fbtn[data-c="promed"].on  { border-color:var(--promed); color:var(--promed); background:rgba(255,215,64,.08); }
 .fbtn[data-c="emerg"].on   { border-color:var(--emerg);  color:var(--emerg);  background:rgba(255,112,67,.08); }
@@ -163,10 +195,12 @@ body.geen-ticker .ticker-wrap { display: none; }
 .card {
   background: var(--surface); border: 1px solid var(--border); border-radius: 2px;
   padding: 16px; display: flex; flex-direction: column; gap: 10px;
-  text-decoration: none; position: relative; overflow: hidden;
+  position: relative; overflow: hidden;
   transition: border-color .2s, transform .15s, background .15s;
   animation: fadeUp .35s ease forwards; opacity: 0;
 }
+/* Alleen bij het openen schuiven de kaarten binnen, niet bij elke filterklik. */
+.grid.stil .card { animation:none; opacity:1; }
 .card:hover { border-color: var(--accent); background: var(--surface2); transform: translateY(-2px); }
 .card.feat  { grid-column: span 2; }
 .card::after { content:''; position:absolute; top:0; left:0; right:0; height:2px; }
@@ -208,27 +242,40 @@ body.geen-ticker .ticker-wrap { display: none; }
 .card[data-c="eu"]   .badge { background:rgba(111,140,255,.13); color:var(--eu); }
 
 /* Verhaal: andere outlets met hetzelfde nieuws, ingeklapt onder de kaart */
-.card-also { font-size:11px; color:var(--muted); cursor:pointer; align-self:flex-start;
+.card-also { font-size:11px; color:var(--muted); cursor:pointer; align-self:flex-start; background:none; font-family:inherit; position:relative; z-index:2;
   border:1px solid var(--border); border-radius:2px; padding:2px 7px; letter-spacing:.03em; }
 .card-also:hover, .card-also.open { color:var(--accent); border-color:var(--accent); }
 .also-list { display:none; flex-direction:column; gap:5px; font-size:12px; line-height:1.4;
-  border-left:2px solid var(--border); padding-left:9px; }
+  border-left:2px solid var(--border); padding-left:9px; position:relative; z-index:2; }
 .also-list.open { display:flex; }
-.also-item { color:var(--text); cursor:pointer; }
+.also-item { color:var(--text); text-decoration:none; padding:3px 0; }
 .also-item:hover { color:var(--bright); text-decoration:underline; }
 .also-item b { color:var(--muted); font-weight:400; font-style:italic; }
 
 .card-date  { font-size:11px; color:var(--muted); }
-.card-src   { font-size:12px; color:var(--muted); font-style:italic; }
+.card-src   { font-size:12px; color:var(--muted); min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
 .card-via   { font-style:normal; opacity:.85; }
 .tag        { font-size:11px; font-weight:700; letter-spacing:.08em; padding:2px 6px; border-radius:3px; margin-left:6px; vertical-align:middle; }
 .tag-urgent { background:#d92d20; color:#fff; }
 .tag-new    { border:1px solid var(--accent); color:var(--accent); }
-.card-title { font-family:'Syne',sans-serif; font-size:15px; font-weight:600; color:var(--bright); line-height:1.45; flex:1; }
-.card.feat .card-title { font-size:18px; }
-.card-sum  { font-size:12px; color:var(--text); line-height:1.8; opacity:.85; }
-.card-link { font-size:12px; color:var(--accent); opacity:.6; transition:opacity .15s; margin-top:auto; }
-.card:hover .card-link { opacity:1; }
+.card-title { font-family:'Syne',sans-serif; font-size:16px; font-weight:600; color:var(--bright); line-height:1.4; }
+.card.feat .card-title { font-size:20px; }
+/* De hele kaart is klikbaar via de koplink; knoppen liggen erboven. */
+.card-title a { color:inherit; text-decoration:none; }
+.card-title a::after { content:''; position:absolute; inset:0; z-index:1; }
+.card-ft { display:flex; align-items:center; justify-content:space-between; gap:10px; margin-top:auto; }
+.acties { display:flex; gap:2px; flex-shrink:0; margin:-6px -8px -8px 0; }
+.actie {
+  position:relative; z-index:2; background:none; border:0; cursor:pointer; color:var(--muted); border-radius:3px;
+  min-width:38px; height:38px; font-size:17px; line-height:1; display:flex; align-items:center; justify-content:center;
+}
+.actie svg { width:17px; height:17px; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
+.actie:hover { color:var(--accent); background:var(--border); }
+.actie.aan { color:var(--accent); }
+.actie.aan svg { fill:currentColor; }
+.card.gelezen .card-title, .today li.gelezen a { color:var(--muted); }
+.land { color:var(--ntd); font-size:12px; }
+.card-sum  { font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif; font-size:14px; color:var(--text); line-height:1.55; display:-webkit-box; -webkit-line-clamp:4; -webkit-box-orient:vertical; overflow:hidden; }
 
 .skel-card { background:var(--surface); border:1px solid var(--border); border-radius:2px; padding:16px; display:flex; flex-direction:column; gap:11px; }
 .skel { background:linear-gradient(90deg,var(--border) 25%,var(--surface2) 50%,var(--border) 75%); background-size:300% 100%; animation:shimmer 1.8s infinite; border-radius:2px; }
@@ -286,16 +333,17 @@ footer {
 .today li { counter-increment:t; display:grid; grid-template-columns:22px 1fr; gap:4px 8px; padding:7px 0; border-top:1px solid var(--border); }
 .today li:first-child { border-top:0; }
 .today li::before { content:counter(t); color:var(--accent); font-weight:700; font-size:13px; }
-.today a { color:var(--bright); text-decoration:none; font-family:'Syne',sans-serif; font-weight:600; font-size:15px; line-height:1.3; }
+.today a { color:var(--bright); text-decoration:none; font-family:'Syne',sans-serif; font-weight:600; font-size:16px; line-height:1.35; }
 .today a:hover { text-decoration:underline; }
-.today .why { grid-column:2; color:var(--text); font-size:12.5px; line-height:1.5; }
+.today .why { grid-column:2; color:var(--muted); font-size:12px; line-height:1.5; }
+.today .kort { grid-column:2; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif; font-size:14px; line-height:1.5; color:var(--text); display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
 .today .why .src { color:var(--muted); }
 
 /* ── Tablet: twee kolommen. Boven 900px blijft alles zoals het was. ── */
 @media (max-width: 900px) {
   .grid { grid-template-columns: repeat(2, 1fr); }
   .logo-pill, .rbtn { white-space: nowrap; }
-  .logo-sub { display: none; }
+  .logo-sub, .topbar .rbtn .lbl { display: none; }
   .topbar { padding: 12px 18px; }
   .topbar-right { gap: 8px; }
   .rbtn { padding: 5px 9px; }
@@ -310,18 +358,16 @@ footer {
   .ticker-wrap { display: none; }
   #bb { display: none; }            /* TICKER button heeft zonder ticker geen functie */
 
-  .topbar { flex-wrap: wrap; row-gap: 8px; padding: 10px 14px; }
-  .logo-pill { font-size: 12px; padding: 4px 10px; }
-  .logo-sub { display: none; }
-  .clock { font-size: 12px; }
-  .topbar-right { width: 100%; order: 2; gap: 6px; overflow-x: auto; scrollbar-width: none; flex-wrap: nowrap; }
-  .topbar-right::-webkit-scrollbar { display: none; }
-  .topbar-right .live-dot, .topbar-right .status-txt, .topbar-right .clock { display: none; }
-  .rbtn { padding: 3px 8px; font-size: 11px; white-space: nowrap; flex-shrink: 0; }
+  .topbar { padding: 8px 12px; }
+  .logo-pill { font-size: 12px; padding: 5px 10px; }
+  .topbar-right { gap: 6px; }
+  .topbar-right .live-dot, .topbar-right .status-txt, .topbar-right .clock, .rbtn .lbl, .alleen-breed { display: none; }
+  .topbar .rbtn { padding: 0; font-size: 16px; min-width: 42px; height: 38px; display: flex; align-items: center; justify-content: center; }
+  .vers-pil { top: 108px; }
 
-  .filter-bar { flex-wrap: nowrap; overflow-x: auto; padding: 8px 14px; gap: 6px; scrollbar-width: none; }
+  .filter-bar { flex-wrap: nowrap; overflow-x: auto; padding: 8px 12px; gap: 7px; scrollbar-width: none; }
   .filter-bar::-webkit-scrollbar { display: none; }
-  .fbtn { flex-shrink: 0; padding: 4px 9px; white-space: nowrap; }
+  .fbtn { flex-shrink: 0; padding: 0 12px; min-height: 36px; font-size: 13px; white-space: nowrap; }
   .filter-sep { flex-shrink: 0; }
 
   .main { padding: 12px 10px 24px; }
@@ -329,48 +375,50 @@ footer {
   .sec-hd .sec-title { flex-basis: 100%; }
   .grid { grid-template-columns: 1fr; gap: 6px; }
 
-  .card, .card.feat { grid-column: auto; padding: 10px 12px; gap: 4px 8px; flex-direction: row; flex-wrap: wrap; align-items: center; }
-  .card-hd { display: contents; }
-  .card .hd-l { order: 1; white-space: nowrap; }
-  .card .card-src { order: 2; flex: 1 1 0; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .card .card-date { order: 3; flex-shrink: 0; }
-  .card .card-title { order: 4; flex: 1 1 100%; }
+  .card, .card.feat { grid-column: auto; padding: 12px 14px 10px; gap: 7px; }
   .card:hover { transform: none; }
-  .card-hd { gap: 8px; }
-  .badge { font-size: 10px; padding: 2px 6px; }
-  .card-src { font-size: 11px; }
-  .card-title, .card.feat .card-title { font-size: 14.5px; line-height: 1.35; }
-  .card-sum, .card-link { display: none; }
-  .card .card-also { order: 5; }
-  .card .also-list { order: 6; flex: 1 1 100%; }
+  .card-title, .card.feat .card-title { font-size: 16px; line-height: 1.35; }
+  .card-sum, .today .kort { display: none; }
+  .actie { min-width: 42px; height: 40px; }
+  .rbtn.groot { width: 100%; height: 48px; font-size: 14px; }
 
   footer { padding: 10px 14px 16px; font-size: 11px; }
   .search-bar { padding: 8px 14px; }
   .search-bar input { font-size: 16px; }   /* 16px: voorkomt inzoomen op iPhone */
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .card { animation: none; opacity: 1; transition: none; }
+  .ticker-track.running { animation-duration: 600s; }
+  .live-dot { animation: none; }
+}
 </style>
 </head>
 <body>
 
+<header class="kop">
 <div class="topbar">
-  <div style="display:flex;align-items:center">
-    <div class="logo-pill">GH RIBBON</div>
+  <a class="merk" href="/gh-ribbon/" aria-label="GH Ribbon, all news">
+    <span class="logo-pill">GH RIBBON</span>
     <span class="logo-sub">Global Health Intelligence</span>
-  </div>
+  </a>
   <div class="topbar-right">
     <span class="live-dot" id="dot"></span>
     <span class="status-txt" id="st">LIVE</span>
     <span class="clock" id="clk">—</span>
-    <button class="rbtn" id="sb" onclick="toggleSearch()" title="Search news and archive" aria-label="Search">🔍</button>
-    <a class="rbtn" href="world-calendar/" style="text-decoration:none" title="World calendar: elections, summits, global health, EU/NL">📅 CALENDAR</a>
-    <button class="rbtn" id="csv" onclick="downloadArchief()" title="Full archive as spreadsheet">⤓ CSV</button>
-    <button class="rbtn" id="bb" onclick="toggleTicker()" title="Show or hide the news ticker at the bottom">▬ TICKER</button>
-    <button class="rbtn" id="tb" onclick="toggleAlles()">TOP 30</button>
-    <a class="rbtn" href="ticker.html" target="_blank" style="text-decoration:none" title="Open the ticker in a separate window, e.g. for a second screen">⬒ DETACH</a>
-    <button class="rbtn" id="rb" onclick="loadAll()">↻ REFRESH</button>
+    <button class="rbtn" id="sb" onclick="toggleSearch()" title="Search news and archive (press /)" aria-label="Search">🔍<span class="lbl"> SEARCH</span></button>
+    <a class="rbtn" href="world-calendar/" title="World calendar: elections, summits, global health, EU/NL" aria-label="Calendar">📅<span class="lbl"> CALENDAR</span></a>
+    <details class="meer" id="meer">
+      <summary class="rbtn" aria-label="More options">⋯<span class="lbl"> MORE</span></summary>
+      <div class="meer-menu">
+        <button id="rb" onclick="loadAll(true)">↻ Refresh now</button>
+        <button id="csv" onclick="downloadArchief()" title="Full archive as spreadsheet">⤓ Download archive (CSV)</button>
+        <button id="bb" class="alleen-breed" onclick="toggleTicker()">▬ Hide ticker</button>
+        <a href="ticker.html" target="_blank" class="alleen-breed" title="E.g. for a second screen">⬒ Ticker in its own window</a>
+      </div>
+    </details>
   </div>
 </div>
-
 
 <div class="search-bar" id="sbar" hidden>
   <input id="q" type="search" placeholder="Search news and archive…" autocomplete="off" aria-label="Search">
@@ -378,23 +426,26 @@ footer {
   <button class="rbtn" onclick="toggleSearch()" aria-label="Close search">✕</button>
 </div>
 
-<div class="filter-bar">
-  <span class="flbl">Alerts:</span>
-  <button class="fbtn on" data-c="who"    onclick="tog('who')">   <span class="dot"></span>WHO</button>
-  <button class="fbtn on" data-c="promed" onclick="tog('promed')"><span class="dot"></span>Outbreaks</button>
-  <button class="fbtn on" data-c="emerg"  onclick="tog('emerg')"> <span class="dot"></span>Emergency</button>
-  <button class="fbtn on" data-c="global" onclick="tog('global')"><span class="dot"></span>Global Health</button>
-  <button class="fbtn on" data-c="amr"    onclick="tog('amr')">   <span class="dot"></span>AMR</button>
-  <button class="fbtn on" data-c="ntd"    onclick="tog('ntd')">   <span class="dot"></span>NTDs</button>
-  <button class="fbtn on" data-c="pandemic" onclick="tog('pandemic')"><span class="dot"></span>Pandemic accord</button>
-  <button class="fbtn on" data-c="srhr"   onclick="tog('srhr')">  <span class="dot"></span>SRHR</button>
-  <button class="fbtn on" data-c="eu"     onclick="tog('eu')">    <span class="dot"></span>EU &amp; NL</button>
+<div class="filter-bar" id="filters" role="group" aria-label="Choose what to show">
+  <button class="fbtn on" data-v="all" onclick="kiesAlles()">All</button>
+  <button class="fbtn" data-v="new" onclick="kiesView('new')" title="Not here yet on your previous visit" hidden>New <b id="n-new"></b></button>
+  <button class="fbtn" data-v="saved" onclick="kiesView('saved')" title="Stories you starred, kept in this browser">★ Saved <b id="n-saved"></b></button>
+  <button class="fbtn" data-v="partners" onclick="kiesView('partners')" title="Indonesia, India, China, US, Kenya, Uganda, Ethiopia, South Africa, Colombia, Canada">Partner countries</button>
   <div class="filter-sep"></div>
-  <span class="flbl">RSS:</span>
-  <button class="fbtn on" data-c="journal" onclick="tog('journal')"><span class="dot"></span>Journals</button>
-  <button class="fbtn on" data-c="policy"  onclick="tog('policy')"> <span class="dot"></span>Policy</button>
-  <button class="fbtn on" data-c="news"    onclick="tog('news')">   <span class="dot"></span>News</button>
+  <button class="fbtn" data-c="who"      onclick="tog('who')"><span class="dot"></span>WHO</button>
+  <button class="fbtn" data-c="promed"   onclick="tog('promed')"><span class="dot"></span>Outbreaks</button>
+  <button class="fbtn" data-c="emerg"    onclick="tog('emerg')"><span class="dot"></span>Emergency</button>
+  <button class="fbtn" data-c="global"   onclick="tog('global')"><span class="dot"></span>Global Health</button>
+  <button class="fbtn" data-c="amr"      onclick="tog('amr')"><span class="dot"></span>AMR</button>
+  <button class="fbtn" data-c="ntd"      onclick="tog('ntd')"><span class="dot"></span>NTDs</button>
+  <button class="fbtn" data-c="pandemic" onclick="tog('pandemic')"><span class="dot"></span>Pandemic accord</button>
+  <button class="fbtn" data-c="srhr"     onclick="tog('srhr')"><span class="dot"></span>SRHR</button>
+  <button class="fbtn" data-c="eu"       onclick="tog('eu')"><span class="dot"></span>EU &amp; NL</button>
+  <button class="fbtn" data-c="policy"   onclick="tog('policy')"><span class="dot"></span>Policy</button>
+  <button class="fbtn" data-c="news"     onclick="tog('news')"><span class="dot"></span>News</button>
+  <button class="fbtn" data-c="journal"  onclick="tog('journal')"><span class="dot"></span>Journals</button>
 </div>
+</header>
 
 <nav class="week-strip" id="wk" hidden aria-label="This week in the world calendar">
   <span class="wk-lbl">THIS WEEK</span>
@@ -408,17 +459,20 @@ footer {
     <ol id="today-list"></ol>
   </section>
   <div class="sec-hd">
-    <span class="sec-title">Global Health Intelligence</span>
+    <span class="sec-title" id="kop-titel" aria-live="polite">Latest</span>
     <span class="sec-count" id="cnt">loading…</span>
     <span class="sec-count" id="upd"></span>
   </div>
   <div class="grid" id="grid"></div>
+  <div class="meer-rij"><button class="rbtn groot" id="meer-knop" onclick="toonMeer()" hidden></button></div>
 </main>
 
 <footer>
   <span><span id="nsrc">40+</span> sources · WHO · CIDRAP · ECDC · Africa CDC · Eurosurveillance · Lancet · BMJ · PLOS · Health Policy Watch · Geneva Health Files · Politico · Rapporteur · STAT · Devex</span>
   <span id="ft">—</span>
 </footer>
+
+<button class="vers-pil" id="vers-pil" onclick="toonVers()" hidden>↑ New stories</button>
 
 <div class="ticker-wrap">
   <div class="ticker-badge">LIVE</div>
@@ -439,8 +493,49 @@ const DATA = 'data/feeds.json';
 
 let allItems = [];
 let feedStatus = {};
-let active = new Set(['who','promed','emerg','global','amr','ntd','pandemic','srhr','eu','journal','policy','news']);
-const ALLE_CATS = active.size;
+// Keuze van de lezer. Geen onderwerp gekozen = alles. 'weergave' is all, new, saved of partners
+// en werkt samen met de onderwerpen: Partner countries + AMR geeft AMR-nieuws over partnerlanden.
+let gekozen = new Set();
+let weergave = 'all';
+const mag = cat => !gekozen.size || gekozen.has(cat);
+const geenKeuze = () => !gekozen.size && weergave === 'all';
+
+// ── Geheugen van deze browser: gelezen, bewaard, vorige bezoek. Niets gaat naar buiten. ──
+const lees = (k, anders) => { try { return JSON.parse(localStorage.getItem('ghribbon.' + k)) ?? anders; } catch (_) { return anders; } };
+const schrijf = (k, v) => { try { localStorage.setItem('ghribbon.' + k, JSON.stringify(v)); } catch (_) {} };
+// Korte sleutel op de kop: een link kan veranderen (Google News wordt later opgelost), de kop niet.
+function sleutel(i) {
+  let h = 5381; const s = String(i.title || '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+  for (let n = 0; n < s.length; n++) h = ((h * 33) ^ s.charCodeAt(n)) >>> 0;
+  return h.toString(36);
+}
+let gelezen = new Set(lees('read', []));
+let bewaard = lees('saved', []);
+let vorigBezoek = null;        // Set met sleutels van wat er de vorige keer stond; null = eerste bezoek
+const PAUZE_MIN = 30;          // zo lang weg = een nieuw bezoek
+function boekBezoek() {
+  const v = lees('visit', null), nu = Date.now();
+  let basis = v ? v.basis : null;
+  if (v && nu - v.t > PAUZE_MIN * 60000) basis = v.gezien;
+  vorigBezoek = basis ? new Set(basis) : null;
+  schrijf('visit', { t: nu, basis, gezien: allItems.map(sleutel) });
+}
+const isBewaard = i => { const k = sleutel(i); return bewaard.some(b => sleutel(b) === k); };
+
+// Partnerlanden: dezelfde lijst als de harvester en de wereldagenda.
+let partners = [];
+fetch('partners.json').then(r => r.json()).then(p => {
+  partners = Object.values(p.countries).map(c => ({ naam: c.names[0],
+    re: new RegExp('(?<![\\p{L}\\p{N}])(' + c.names.map(n => n.replace(/[.]/g, '\\.')).join('|') + ')(?![\\p{L}\\p{N}])', 'u') }));
+  if (allItems.length) renderCards();
+}).catch(() => {});
+// 'MERS - China' telt, ' - China Daily HK' is een krant: een staart telt alleen als die precies een land is.
+const landenVan = i => {
+  const kop = (i.title || '').replace(/\s[-|–—]\s([^-|–—]+)$/, (m, s) => partners.some(p => (s.trim().match(p.re) || [])[0] === s.trim()) ? m : '');
+  return partners.filter(p => p.re.test(kop)).map(p => p.naam);
+};
+
+let briefUrls = new Set();     // wat in Today staat, hoeft er niet nog eens onder
 
 setInterval(() => {
   document.getElementById('clk').textContent =
@@ -500,7 +595,8 @@ const URGENT_RE = new RegExp([
   'ebola outbreak', 'mpox (outbreak|clade)', 'disease outbreak news'
 ].join('|'), 'i');
 
-let toonAlles = false;
+const STAP = 30;       // 'Show more' voegt er zoveel toe
+let extra = 0;
 
 function uren(i) {
   if (!i.date) return Infinity;
@@ -509,7 +605,8 @@ function uren(i) {
 }
 function isVers(i)   { return uren(i) < VERS_UREN; }
 function inVerseLaag(i) { return isVers(i) && (typeof i.score === 'number' ? i.score : 1) >= VERS_MIN; }
-function isNieuw(i)  { return uren(i) < NIEUW_UREN; }
+// NEW = stond er bij je vorige bezoek nog niet; bij een eerste bezoek: van de laatste uren.
+function isNieuw(i)  { return vorigBezoek ? !vorigBezoek.has(sleutel(i)) : uren(i) < NIEUW_UREN; }
 function isUrgent(i) {
   if (!isVers(i) || i.fallback) return false;   // a Google News stand-in is never URGENT
   // Feed telt alleen als de link echt van WHO/ECDC is: valt de officiële feed
@@ -535,7 +632,6 @@ function rank(i) {
 // het beste van de luidruchtigste feed maakt de ribbon juist slechter.
 function prioriteer(items) {
   const gesorteerd = [...items].sort((a,b) => rank(b) - rank(a));
-  if (toonAlles) return gesorteerd;
 
   // Te oud of te irrelevant valt af -- tenzij er dan te weinig overblijft.
   // Vers eerst (rank() zet alles onder 24 uur bovenaan); daarna vullen oudere
@@ -544,7 +640,7 @@ function prioriteer(items) {
   const vers = gesorteerd.filter(inVerseLaag);
   let kandidaten = vers.concat(gesorteerd.filter(i => !inVerseLaag(i) && rank(i) >= MIN_RANK));
   if (kandidaten.length < 8) kandidaten = gesorteerd;
-  if (active.size === ALLE_CATS) {
+  if (geenKeuze()) {
     const perZiekte = {};
     kandidaten = kandidaten.filter(i => {
       const z = i.topics || [];
@@ -589,68 +685,191 @@ function renderTicker(items) {
   requestAnimationFrame(() => track.classList.add('running'));
 }
 
-function renderCards() {
-  let visible;
-  document.getElementById('qx').hidden = !zoekterm;
-  if (zoekterm) {
-    visible = zoekResultaten();
-    document.getElementById('cnt').textContent =
-      `${visible.length}${visible.length === MAX_ZOEK ? '+' : ''} ${visible.length === 1 ? 'result' : 'results'} for “${zoekterm}”` +
-      (archief === null ? ' — loading archive…' : ' (incl. archive)');
-  } else {
-    const gefilterd = allItems.filter(i => active.has(i.cat) && !i.lead);   // leden van een verhaal zitten in de kaart
-    visible = prioriteer(gefilterd);
-    document.getElementById('cnt').textContent =
-      toonAlles ? `${visible.length} items`
-                : `top ${visible.length} of ${gefilterd.length}`;
-  }
-  if (!visible.length) {
-    document.getElementById('grid').innerHTML = zoekterm
-      ? '<div class="state">Nothing found — try other words or enable more categories.</div>'
-      : '<div class="state">No items — enable more categories.</div>';
-    return;
-  }
-  document.getElementById('grid').innerHTML = visible.map((item, idx) => `
-    <a class="card${idx===0?' feat':''}" data-c="${item.cat}"
-       href="${esc(item.url)}" target="_blank" rel="noopener noreferrer nofollow"
-       style="animation-delay:${Math.min(idx,20)*.025}s">
-      <div class="card-hd">
-        <span class="hd-l"><span class="badge">${CAT_LABEL[item.cat]||item.cat}</span>${isUrgent(item) ? '<span class="tag tag-urgent">URGENT</span>' : isNieuw(item) ? '<span class="tag tag-new">NEW</span>' : ''}</span>
-        <span class="card-date">${relDate(item.date)}</span>
-      </div>
-      <div class="card-src">${htmlesc(item.src)}${viaDomain(item) ? ` · <span class="card-via">via ${htmlesc(viaDomain(item))}</span>` : ''}</div>
-      <div class="card-title">${htmlesc(item.title)}</div>
-      ${item.summary ? `<div class="card-sum">${htmlesc(item.summary)}</div>` : ''}
-      ${alsoHtml(item)}
-      <span class="card-link">Read more ↗</span>
-    </a>`).join('');
+const ICOON = {
+  ster: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9l-5.2 2.8 1-5.9L3.5 9.7l5.9-.8z"/></svg>',
+  deel: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M8 7.5L12 3.5l4 4M6 12v7.5h12V12"/></svg>'
+};
+// Alerts heten naar hun zoekterm; de lezer wil weten welke site het is.
+const ALERTS = new Set(['WHO Alert', 'Health Emergency', 'Global Health']);
+function bron(i) {
+  const d = viaDomain(i), src = i.src || '';
+  if (ALERTS.has(src)) return d || src;
+  const kaal = s => s.toLowerCase().replace(/[^a-z0-9]/g, '');
+  const dubbel = d.split('.').slice(0, -1).some(l => l.length > 2 && kaal(src).includes(kaal(l)));   // 'Health Policy Watch · healthpolicy-watch.news'
+  return i.fallback || !d || dubbel ? src : `${src} · ${d}`;
 }
 
-// Andere outlets met hetzelfde verhaal. Geen <a> (een link in een link mag
-// niet): klikken gaat via de handler hieronder.
+function kaart(item, idx) {
+  const landen = weergave === 'partners' ? landenVan(item) : [];
+  const ster = isBewaard(item);
+  return `
+    <article class="card${idx === 0 && !zoekterm ? ' feat' : ''}${gelezen.has(sleutel(item)) ? ' gelezen' : ''}" data-c="${htmlesc(item.cat)}" data-n="${idx}"
+       style="animation-delay:${Math.min(idx, 20) * .02}s">
+      <div class="card-hd">
+        <span class="hd-l"><span class="badge">${CAT_LABEL[item.cat] || htmlesc(item.cat)}</span>${isUrgent(item) ? '<span class="tag tag-urgent">URGENT</span>' : !zoekterm && weergave !== 'saved' && isNieuw(item) ? '<span class="tag tag-new">NEW</span>' : ''}</span>
+        <span class="card-date">${relDate(item.date)}</span>
+      </div>
+      <h3 class="card-title"><a href="${esc(item.url)}" target="_blank" rel="noopener noreferrer nofollow">${htmlesc(item.title)}</a></h3>
+      ${item.summary ? `<div class="card-sum">${htmlesc(item.summary)}</div>` : ''}
+      ${alsoHtml(item)}
+      <div class="card-ft">
+        <span class="card-src">${htmlesc(bron(item))}${landen.length ? ` · <span class="land">${landen.map(htmlesc).join(', ')}</span>` : ''}</span>
+        <span class="acties">
+          <button class="actie${ster ? ' aan' : ''}" data-doe="bewaar" aria-pressed="${ster}" aria-label="Save story" title="Save for later">${ICOON.ster}</button>
+          <button class="actie" data-doe="deel" aria-label="Share story" title="${navigator.share ? 'Share' : 'Copy title and link'}">${ICOON.deel}</button>
+        </span>
+      </div>
+    </article>`;
+}
+
+let zichtbaar = [];            // wat er nu in het raster staat, voor de knoppen op de kaarten
+function renderCards() {
+  const cnt = document.getElementById('cnt'), knop = document.getElementById('meer-knop');
+  document.getElementById('qx').hidden = !zoekterm;
+  document.getElementById('today').hidden = !briefUrls.size || !geenKeuze() || !!zoekterm;
+  let leeg = 'Nothing here right now.';
+  knop.hidden = true;
+  if (zoekterm) {
+    zichtbaar = zoekResultaten();
+    cnt.textContent =
+      `${zichtbaar.length}${zichtbaar.length === MAX_ZOEK ? '+' : ''} ${zichtbaar.length === 1 ? 'result' : 'results'} for “${zoekterm}”` +
+      (archief === null ? ' — loading archive…' : ' (incl. archive)');
+    leeg = 'Nothing found. Try other words' + (gekozen.size ? ', or press All to search every topic.' : '.');
+  } else if (weergave === 'saved') {
+    zichtbaar = bewaard.filter(i => mag(i.cat));
+    cnt.textContent = `${zichtbaar.length} ${zichtbaar.length === 1 ? 'story' : 'stories'}, kept in this browser`;
+    leeg = 'Nothing saved yet. Press the star on a story to keep it here.';
+  } else {
+    const pool = allItems.filter(i => mag(i.cat) && !i.lead    // leden van een verhaal zitten in de kaart
+      && (weergave !== 'new' || isNieuw(i))
+      && (weergave !== 'partners' || landenVan(i).length)
+      && !(geenKeuze() && briefUrls.has(i.url)));
+    const top = prioriteer(pool);
+    // Binnen een onderwerp meteen een volle pagina; de strenge selectie geldt voor de voorpagina.
+    const bij = extra + (geenKeuze() ? 0 : Math.max(0, STAP - top.length));
+    const rest = bij ? pool.filter(i => !top.includes(i)).sort((a, b) => rank(b) - rank(a)) : [];
+    zichtbaar = top.concat(rest.slice(0, bij));
+    cnt.textContent = `${zichtbaar.length} of ${pool.length}`;
+    const over = pool.length - zichtbaar.length;
+    knop.hidden = over <= 0;
+    knop.textContent = `Show ${Math.min(STAP, over)} more`;
+    if (weergave === 'new') leeg = 'Nothing new since your last visit.';
+  }
+  document.getElementById('grid').innerHTML = zichtbaar.length
+    ? zichtbaar.map(kaart).join('') : `<div class="state">${leeg}</div>`;
+  toonKeuze();
+  if (zichtbaar.length) setTimeout(() => raster.classList.add('stil'), 900);
+}
+function toonMeer() { extra += STAP; renderCards(); }
+
+// Knoppen, kop boven de lijst en adresbalk laten kloppen met de keuze.
+const WEERGAVE_NAAM = { all: '', new: 'New since last visit', saved: 'Saved', partners: 'Partner countries' };
+function toonKeuze() {
+  document.querySelectorAll('.fbtn').forEach(b => {
+    const aan = b.dataset.c ? gekozen.has(b.dataset.c) : b.dataset.v === 'all' ? geenKeuze() : b.dataset.v === weergave;
+    b.classList.toggle('on', aan); b.setAttribute('aria-pressed', aan);
+  });
+  const namen = [WEERGAVE_NAAM[weergave], ...[...gekozen].map(c => document.querySelector(`.fbtn[data-c="${c}"]`).textContent.trim())].filter(Boolean);
+  document.getElementById('kop-titel').textContent = zoekterm ? 'Search' : namen.join(' + ') || 'Latest';
+  const nieuw = vorigBezoek ? allItems.filter(i => !i.lead && isNieuw(i)).length : 0;
+  document.getElementById('n-new').textContent = nieuw || '';
+  document.querySelector('.fbtn[data-v="new"]').hidden = !nieuw && weergave !== 'new';
+  document.getElementById('n-saved').textContent = bewaard.length || '';
+  const deel = [...(weergave !== 'all' ? [weergave] : []), ...gekozen].join('+');
+  if (decodeURIComponent(location.hash.slice(1)) !== deel) history.replaceState(null, '', deel ? '#' + deel : location.pathname + location.search);
+}
+function naKeuze() {
+  extra = 0; renderCards();
+  if (scrollY > 200) scrollTo({ top: 0 });
+}
+function kiesAlles() { gekozen.clear(); weergave = 'all'; naKeuze(); }
+function kiesView(v) { weergave = weergave === v ? 'all' : v; naKeuze(); }
+function tog(cat)    { gekozen.has(cat) ? gekozen.delete(cat) : gekozen.add(cat); naKeuze(); }
+// Een link als .../gh-ribbon/#amr opent meteen dat onderwerp (bv. als icoon op het beginscherm).
+function uitAdres() {
+  gekozen = new Set(); weergave = 'all';
+  for (const d of decodeURIComponent(location.hash.slice(1)).split('+')) {
+    if (CAT_LABEL[d]) gekozen.add(d); else if (d !== 'all' && WEERGAVE_NAAM[d]) weergave = d;
+  }
+}
+uitAdres();
+addEventListener('hashchange', () => { uitAdres(); naKeuze(); });
+if (!geenKeuze()) {            // telefoon: het gekozen onderwerp in de rij in beeld schuiven
+  const b = document.querySelector(`.fbtn[data-c="${[...gekozen][0]}"]`), rij = document.getElementById('filters');
+  if (b) rij.scrollLeft = b.offsetLeft - 60;
+}
+
+// Andere outlets met hetzelfde verhaal, ingeklapt.
 function alsoHtml(item) {
   const also = item.also || [];
   if (!also.length) return '';
   const n = also.length;
-  return `<span class="card-also" role="button" tabindex="0">+${n} other outlet${n === 1 ? '' : 's'} ▾</span>
+  return `<button class="card-also" data-doe="also" aria-expanded="false">+${n} other outlet${n === 1 ? '' : 's'} ▾</button>
     <div class="also-list">${also.map(a =>
-      `<span class="also-item" role="link" tabindex="0" data-href="${esc(a.url)}"><b>${htmlesc(a.src)}</b> — ${htmlesc(a.title)}</span>`).join('')}</div>`;
+      `<a class="also-item" href="${esc(a.url)}" target="_blank" rel="noopener noreferrer nofollow"><b>${htmlesc(a.src)}</b> — ${htmlesc(a.title)}</a>`).join('')}</div>`;
 }
-function alsoKlik(e) {
-  const t = e.target.closest('.card-also, .also-item');
-  if (!t) return;
-  if (e.type === 'keydown' && e.key !== 'Enter' && e.key !== ' ') return;
-  e.preventDefault(); e.stopPropagation();
-  if (t.classList.contains('card-also')) {
-    t.classList.toggle('open');
-    t.nextElementSibling.classList.toggle('open');
-    t.textContent = t.textContent.replace(/[▾▴]$/, t.classList.contains('open') ? '▴' : '▾');
-  } else if (t.dataset.href && t.dataset.href !== '#') {
-    window.open(t.dataset.href, '_blank', 'noopener,noreferrer');
+
+function markeerGelezen(i) {
+  gelezen.add(sleutel(i));
+  schrijf('read', [...gelezen].slice(-1500));
+}
+async function deel(item, b) {
+  if (navigator.share) { try { await navigator.share({ title: item.title, url: item.url }); } catch (_) {} return; }
+  try { await navigator.clipboard.writeText(item.title + '\n' + item.url); meld('Title and link copied'); }
+  catch (_) { meld('Copying was blocked by the browser'); }
+}
+let meldTimer;
+function meld(tekst) {
+  let m = document.getElementById('melding');
+  if (!m) {
+    m = document.createElement('div'); m.id = 'melding'; m.setAttribute('role', 'status');
+    m.style.cssText = 'position:fixed;left:50%;transform:translateX(-50%);bottom:80px;z-index:500;background:var(--bright);color:#030a05;padding:10px 18px;border-radius:3px;font-size:13px;transition:opacity .2s';
+    document.body.appendChild(m);
+  }
+  m.textContent = tekst; m.style.opacity = 1;
+  clearTimeout(meldTimer); meldTimer = setTimeout(() => { m.style.opacity = 0; }, 1800);
+}
+const raster = document.getElementById('grid');
+function rasterKlik(e) {
+  const el = e.target.closest('.card'); if (!el) return;
+  const item = zichtbaar[+el.dataset.n]; if (!item) return;
+  const b = e.target.closest('[data-doe]');
+  if (!b) {
+    if (e.target.closest('.card-title a') && e.button !== 2) { markeerGelezen(item); el.classList.add('gelezen'); }
+    return;
+  }
+  if (e.type !== 'click') return;
+  if (b.dataset.doe === 'also') {
+    const open = b.classList.toggle('open');
+    b.nextElementSibling.classList.toggle('open', open); b.setAttribute('aria-expanded', open);
+    b.textContent = b.textContent.replace(/[▾▴]$/, open ? '▴' : '▾');
+  } else if (b.dataset.doe === 'deel') deel(item, b);
+  else {
+    const was = isBewaard(item), k = sleutel(item);
+    if (was) bewaard = bewaard.filter(x => sleutel(x) !== k);
+    else {
+      const { title, url, src, feed, cat, date, summary, domain, also, fallback } = item;
+      bewaard = [{ title, url, src, feed, cat, date, summary, domain, also, fallback }, ...bewaard];
+    }
+    schrijf('saved', bewaard);
+    b.classList.toggle('aan', !was); b.setAttribute('aria-pressed', !was);
+    meld(was ? 'Removed from Saved' : 'Saved');
+    if (weergave === 'saved') renderCards(); else toonKeuze();
   }
 }
-document.getElementById('grid').addEventListener('click', alsoKlik);
-document.getElementById('grid').addEventListener('keydown', alsoKlik);
+raster.addEventListener('click', rasterKlik);
+raster.addEventListener('auxclick', rasterKlik);
+
+// Sneltoets / voor zoeken, Esc sluit; het menu sluit na een keuze of een klik ernaast.
+document.addEventListener('keydown', e => {
+  const bar = document.getElementById('sbar'), typt = /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName);
+  if (e.key === '/' && !typt && !e.metaKey && !e.ctrlKey) { e.preventDefault(); bar.hidden ? toggleSearch() : document.getElementById('q').focus(); }
+  if (e.key === 'Escape') { document.getElementById('meer').open = false; if (!bar.hidden) toggleSearch(); }
+});
+document.addEventListener('click', e => {
+  const m = document.getElementById('meer');
+  if (m.open && (!m.contains(e.target) || e.target.closest('.meer-menu > *'))) m.open = false;
+});
 
 // Statusregel onderaan: welke bronnen deden het bij de laatste harvest.
 function renderDiag(meta) {
@@ -677,7 +896,19 @@ function renderDiag(meta) {
   const n = document.getElementById('nsrc'); if (n && st.length) n.textContent = st.length;
 }
 
-async function loadAll() {
+let laatsteOogst = '';         // 'generated' van wat er op het scherm staat
+let wachtend = null;           // nieuwere oogst die klaarstaat terwijl je leest
+function toepassen(data) {
+  allItems = data.items || [];
+  laatsteOogst = data.generated || '';
+  wachtend = null; document.getElementById('vers-pil').hidden = true;
+  boekBezoek();
+  renderCards();
+  renderTicker(prioriteer(allItems.filter(i => !i.lead)));
+}
+function toonVers() { if (wachtend) toepassen(wachtend); loadBrief(); scrollTo({ top: 0 }); }
+
+async function loadAll(handmatig) {
   const rb = document.getElementById('rb');
   const dot = document.getElementById('dot');
   const st = document.getElementById('st');
@@ -689,9 +920,9 @@ async function loadAll() {
     if (!res.ok) throw new Error('HTTP ' + res.status);
     const data = await res.json();
     feedStatus = data.status || {};
-    allItems = data.items || [];
-    renderCards();
-    renderTicker(prioriteer(allItems.filter(i => !i.lead)));
+    // Midden in het lezen verspringt de lijst niet: dan staat het nieuws achter een knop klaar.
+    if (!laatsteOogst || handmatig || (data.generated !== laatsteOogst && scrollY < 300 && !zoekterm)) toepassen(data);
+    else if (data.generated !== laatsteOogst) { wachtend = data; document.getElementById('vers-pil').hidden = false; }
     renderDiag(data);
     dot.className = 'live-dot';
     // Eerlijk over de versheid: 'LIVE' alleen als de oogst van de laatste twee uur is.
@@ -705,11 +936,11 @@ async function loadAll() {
   } catch (e) {
     dot.className = 'live-dot err';
     st.textContent = 'ERROR';
-    document.getElementById('grid').innerHTML =
+    if (!allItems.length) document.getElementById('grid').innerHTML =
       '<div class="state err">data/feeds.json could not be loaded.<br>' +
       '<small>' + htmlesc(e.message) + ' — has the Actions workflow run yet? ' +
       'Check the Actions tab of the repo.</small></div>';
-    document.getElementById('cnt').textContent = '0 items';
+    if (!allItems.length) document.getElementById('cnt').textContent = '';
   }
   rb.disabled = false;
 }
@@ -779,7 +1010,7 @@ function laadArchief() {
 // Volledig archief als één spreadsheet, samengevoegd uit de maandbestanden.
 async function downloadArchief() {
   const b = document.getElementById('csv'); const label = b.textContent;
-  b.disabled = true; b.textContent = '⤓ …';
+  b.disabled = true; b.textContent = '⤓ Collecting…';
   try {
     const idx = await archiefIndex();
     const delen = [];
@@ -799,7 +1030,7 @@ function zoekResultaten(alles) {
   const woorden = norm(zoekterm).split(/\s+/).filter(Boolean);
   const gezien = new Set(), uit = [];
   for (const i of allItems.concat(archief || [])) {
-    if (!active.has(i.cat) || !i.url || gezien.has(i.url)) continue;
+    if (!mag(i.cat) || !i.url || gezien.has(i.url)) continue;
     gezien.add(i.url);
     const tekst = norm(i.title + ' ' + i.src + ' ' + (i.summary || ''));
     const treffers = woorden.filter(w => tekst.includes(w)).length;
@@ -842,8 +1073,7 @@ const TICKER_KEY = 'ghribbon.ticker';
 function pasTickerToe(aan) {
   document.body.classList.toggle('geen-ticker', !aan);
   const b = document.getElementById('bb');
-  b.textContent = aan ? '▬ TICKER' : '▬ TICKER OFF';
-  b.style.opacity = aan ? '' : '.45';
+  b.textContent = aan ? '▬ Hide ticker' : '▬ Show ticker';
 }
 
 function toggleTicker() {
@@ -855,19 +1085,6 @@ function toggleTicker() {
 // Bij het laden de opgeslagen keuze herstellen (standaard: aan).
 try { pasTickerToe(localStorage.getItem(TICKER_KEY) !== '0'); }
 catch (_) { pasTickerToe(true); }
-
-function toggleAlles() {
-  toonAlles = !toonAlles;
-  document.getElementById('tb').textContent = toonAlles ? 'ALL' : 'TOP 30';
-  renderCards();
-}
-
-function tog(cat) {
-  const b = document.querySelector(`.fbtn[data-c="${cat}"]`);
-  if (active.has(cat)) { active.delete(cat); b.classList.remove('on'); }
-  else                 { active.add(cat);    b.classList.add('on'); }
-  renderCards();
-}
 
 // Toon de CSV-knop alleen als het archief daadwerkelijk bestaat.
 fetch(ARCH_DIR + 'index.json', { method: 'HEAD' })
@@ -924,19 +1141,27 @@ async function loadBrief() {
     const oud = (Date.now() - new Date(b.generated)) / 3600000;
     const picks = (b.items || []).filter(i => /^https?:\/\//i.test(i.url || '') && i.title).slice(0, 5);
     if (!(oud < 30) || !picks.length) { el.hidden = true; return; }
-    document.getElementById('today-list').innerHTML = picks.map(i =>
-      `<li><a href="${esc(i.url)}" target="_blank" rel="noopener noreferrer nofollow">${htmlesc(i.title)}</a>` +
-      `<span class="why">${htmlesc(i.why || '')}${i.src ? ` <span class="src">· ${htmlesc(i.src)}</span>` : ''}</span></li>`).join('');
+    briefUrls = new Set(picks.map(i => i.url));
+    document.getElementById('today-list').innerHTML = picks.map((i, n) => {
+      const vol = allItems.find(x => x.url === i.url) || {};
+      const info = [i.src, relDate(vol.date), i.outlets > 1 ? i.why : ''].filter(Boolean);
+      return `<li data-n="${n}"${gelezen.has(sleutel(i)) ? ' class="gelezen"' : ''}><a href="${esc(i.url)}" target="_blank" rel="noopener noreferrer nofollow">${htmlesc(i.title)}</a>` +
+        (vol.summary ? `<span class="kort">${htmlesc(vol.summary)}</span>` : '') +
+        `<span class="why">${htmlesc(info.join(' · '))}</span></li>`;
+    }).join('');
+    document.getElementById('today-list').onclick = e => {
+      const li = e.target.closest('a') && e.target.closest('li');
+      if (li) { markeerGelezen(picks[+li.dataset.n]); li.classList.add('gelezen'); }
+    };
     document.getElementById('today-meta').textContent =
       'selected ' + new Date(b.generated).toLocaleString('en-GB', { weekday: 'short', hour: '2-digit', minute: '2-digit' });
-    el.hidden = false;
+    renderCards();             // beslist zelf of Today zichtbaar is
   } catch (e) { el.hidden = true; }
 }
 
-loadAll();
+loadAll().then(loadBrief);
 loadWeek();
-loadBrief();
-setInterval(loadAll, 15 * 60 * 1000);
+setInterval(() => loadAll(), 15 * 60 * 1000);
 setInterval(loadBrief, 60 * 60 * 1000);
 </script>
 <script src="/shared/zone-log.js" defer></script>
