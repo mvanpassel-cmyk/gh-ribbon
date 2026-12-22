@@ -546,6 +546,18 @@ function htmlesc(s) {
   return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;')
                       .replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 }
+// Veel feeds zetten in de samenvatting alleen de kop nog eens: Google News met de bron erachter, WHO Africa met
+// een e-mailadres en een tijdstip. Haal dat eraf en toon alleen wat er echt bij komt. Korte koppen (tot 4 woorden)
+// blijven staan: die zijn vaak gewoon het begin van de eerste zin.
+function samenvatting(i) {
+  const s = String(i.summary || '').trim()
+    .replace(/^[\w.+-]+@[\w-]+(?:\.[\w-]+)+\s*/, '')
+    .replace(/\s\S+\s+(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun), \d\d\/\d\d\/\d{4} - \d\d:\d\d[\s\S]*$/, '');
+  const t = String(i.title || '').trim(), bron = String(i.src || '').trim().toLowerCase();
+  if (!s || t.split(/\s+/).length < 5 || !s.toLowerCase().startsWith(t.toLowerCase())) return s;
+  const rest = s.slice(t.length).replace(/^[\s\-–—:.|]+/, '').replace(/^\d{1,2} [A-Z][a-z]+ \d{4}[.\s]*/, '').trim();
+  return rest.toLowerCase().replace(bron, '').trim().length < 40 ? '' : rest;
+}
 // Only http(s) links from feeds; anything else (javascript:, data:) becomes '#'.
 function esc(u) { u = String(u || ''); if (!/^https?:\/\//i.test(u)) return '#'; return u.replace(/"/g,'%22').replace(/'/g,'%27'); }
 // Echte website achter een item, voor de "via"-regel. Google News verbergt
@@ -710,7 +722,7 @@ function kaart(item, idx) {
         <span class="card-date">${relDate(item.date)}</span>
       </div>
       <h3 class="card-title"><a href="${esc(item.url)}" target="_blank" rel="noopener noreferrer nofollow">${htmlesc(item.title)}</a></h3>
-      ${item.summary ? `<div class="card-sum">${htmlesc(item.summary)}</div>` : ''}
+      ${samenvatting(item) ? `<div class="card-sum">${htmlesc(samenvatting(item))}</div>` : ''}
       ${alsoHtml(item)}
       <div class="card-ft">
         <span class="card-src">${htmlesc(bron(item))}${landen.length ? ` · <span class="land">${landen.map(htmlesc).join(', ')}</span>` : ''}</span>
@@ -1146,7 +1158,7 @@ async function loadBrief() {
       const vol = allItems.find(x => x.url === i.url) || {};
       const info = [i.src, relDate(vol.date), i.outlets > 1 ? i.why : ''].filter(Boolean);
       return `<li data-n="${n}"${gelezen.has(sleutel(i)) ? ' class="gelezen"' : ''}><a href="${esc(i.url)}" target="_blank" rel="noopener noreferrer nofollow">${htmlesc(i.title)}</a>` +
-        (vol.summary ? `<span class="kort">${htmlesc(vol.summary)}</span>` : '') +
+        (samenvatting(vol) ? `<span class="kort">${htmlesc(samenvatting(vol))}</span>` : '') +
         `<span class="why">${htmlesc(info.join(' · '))}</span></li>`;
     }).join('');
     document.getElementById('today-list').onclick = e => {
