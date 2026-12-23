@@ -1,17 +1,12 @@
 {
- "generated": "2026-12-22T20:52:55+00:00",
- "feeds_ok": 62,
+ "generated": "2026-12-23T01:20:20+00:00",
+ "feeds_ok": 61,
  "feeds_tot": 62,
  "status": {
   "WHO News": {
-   "ok": true,
-   "msg": "12 items (via kandidaat 2)",
-   "cat": "who",
-   "via": 2,
-   "fallback": false,
-   "newest": "2026-10-10",
-   "stale": true,
-   "errors": "[1] HTTPError: HTTP Error 404: Not Found"
+   "ok": false,
+   "msg": "RuntimeError: [1] HTTPError: HTTP Error 404: Not Found | [2] HTTPError: HTTP Error 500: Internal Server Error",
+   "cat": "who"
   },
   "WHO Disease Outbreak News": {
    "ok": true,
@@ -105,7 +100,7 @@
   },
   "ReliefWeb Health": {
    "ok": true,
-   "msg": "9 items (via kandidaat 2)",
+   "msg": "10 items (via kandidaat 2)",
    "cat": "emerg",
    "via": 2,
    "fallback": true,
@@ -126,7 +121,7 @@
    "cat": "global",
    "via": 1,
    "fallback": false,
-   "newest": "2026-12-22"
+   "newest": "2026-12-23"
   },
   "ECDC": {
    "ok": true,
@@ -254,7 +249,7 @@
   },
   "Council of the EU (health)": {
    "ok": true,
-   "msg": "6 items",
+   "msg": "5 items",
    "cat": "eu",
    "via": 1,
    "fallback": true,
@@ -527,6 +522,163 @@
  },
  "items": [
   {
+   "title": "Worst case for China's mysterious 'camel coronavirus' outbreak revealed - New York Post",
+   "url": "https://nypost.com/2026/12/22/world-news/expert-reveals-worst-case-scenario-for-chinese-coronavirus-outbreak-and-it-looks-nothing-like-covid-19/",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-22T22:32:04+00:00",
+   "summary": "The World Health Organization set off global alarm bells this week when it revealed that investigators cannot find the common source of an ...",
+   "domain": "nypost.com",
+   "inhoud": 9,
+   "score": 9,
+   "topics": [
+    "coronaviru"
+   ]
+  },
+  {
+   "title": "Using sensor technology and AI to protect human, animal and environmental health",
+   "url": "https://phys.org/news/2026-12-sensor-technology-ai-human-animal.html",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2026-12-22T22:26:46+00:00",
+   "summary": "... Global Health and Interdisciplinary Center for Scientific Computing. In ... Climate change, biodiversity loss and increasing global mobility ...",
+   "domain": "phys.org",
+   "inhoud": 6,
+   "score": 6
+  },
+  {
+   "title": "How Vietnam Fumbled, and Then Fixed, Its Measles Control",
+   "url": "https://www.thinkglobalhealth.org/article/how-vietnam-fumbled-and-then-fixed-its-measles-control",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-22T22:12:46+00:00",
+   "summary": "About 274,000 kids missed all the shots, according to the UN Children's Fund (UNICEF) and the World Health Organization (WHO), as part of a steep ...",
+   "domain": "thinkglobalhealth.org",
+   "inhoud": 13,
+   "score": 19,
+   "topics": [
+    "measle"
+   ]
+  },
+  {
+   "title": "More than 70 quarantined in Swiss border city after measles outbreak",
+   "url": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-22T22:10:57+00:00",
+   "summary": "The World Health Organization (WHO) says at least 95 percent coverage with two vaccination doses is required to stop transmission and protect ...",
+   "domain": "aljazeera.com",
+   "inhoud": 12,
+   "score": 17,
+   "topics": [
+    "measle"
+   ]
+  },
+  {
+   "title": "Khanna, Moolenaar, Tokuda Urge Trump Administration to Address Antibiotic Supply Chain ...",
+   "url": "https://democrats-selectcommitteeontheccp.house.gov/media/press-releases/khanna-moolenaar-tokuda-urge-trump-administration-address-antibiotic-supply",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2026-12-22T22:07:01+00:00",
+   "summary": "... Global Supply Chains David Copley and Health and Human Services (HHS) Secretary Robert F. Kennedy urging action to secure a durable, non-People's ...",
+   "domain": "democrats-selectcommitteeontheccp.house.gov",
+   "inhoud": 4,
+   "score": 7
+  },
+  {
+   "title": "Ebola in DR Congo: Rebuilding trust amid gaps in the international response",
+   "url": "https://www.doctorswithoutborders.org/latest/ebola-dr-congo-rebuilding-trust-amid-gaps-international-response",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-22T21:59:29+00:00",
+   "summary": "According to the World Health Organization (WHO), North Kivu now accounts for the highest number of new cases in the country. Nearly 1,400 people ...",
+   "domain": "doctorswithoutborders.org",
+   "inhoud": 6,
+   "score": 12,
+   "topics": [
+    "ebola"
+   ]
+  },
+  {
+   "title": "CDC announces strategy to regain measles elimination status, but some say it doesn’t address the root cause",
+   "url": "https://www.cidrap.umn.edu/measles/cdc-announces-strategy-regain-measles-elimination-status-some-say-it-doesn-t-address-root",
+   "src": "CIDRAP",
+   "feed": "CIDRAP Public Health",
+   "cat": "promed",
+   "date": "2026-12-22T21:34:00+00:00",
+   "summary": "CDC announces strategy to regain measles elimination status, but some say it doesn’t address the root cause CIDRAP",
+   "domain": "cidrap.umn.edu",
+   "fallback": true,
+   "inhoud": 8,
+   "score": 12,
+   "gnews": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWDE2UVRrYnJTMktjRmp0cTNRMXVXMDBIX1VZWF9CdlR1cHgyeFBnYldNNS0xajlJLVhMNF9nYXZpZ29mOHpsZGVma0JHWGl4dnlLSktFTk1MbnZWX000RTJkR2lCMlR1MzBjLUtaa05qWXgtYml0MUJsS2RhMkw2VW9UT21FZm9sVEl4TzEyM0N2NWg4dFJmNW5BT2RxMjFnZzVIWmVfSGRqbFN5MDFkRGlSY1Fpb0xxS0JMQkpfc01Gdw?oc=5",
+   "topics": [
+    "measle"
+   ]
+  },
+  {
+   "title": "Why Is the 2026 Ebola Outbreak in Congo So Hard to Contain?",
+   "url": "https://news.northeastern.edu/2026/12/22/ebola-outbreak-2026-kinshasa/",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-22T21:01:53+00:00",
+   "summary": "... World Health Organization , WHO. Someone could pass a health screening and board the ferry, only to fall ill halfway through the journey. In ...",
+   "domain": "news.northeastern.edu",
+   "inhoud": 12,
+   "score": 15,
+   "topics": [
+    "ebola"
+   ]
+  },
+  {
+   "title": "CDC warns mpox clade 1b is becoming predominant in US",
+   "url": "https://www.cidrap.umn.edu/mpox/cdc-warns-mpox-clade-1b-becoming-predominant-us",
+   "src": "CIDRAP",
+   "feed": "CIDRAP Public Health",
+   "cat": "promed",
+   "date": "2026-12-22T20:48:00+00:00",
+   "summary": "CDC warns mpox clade 1b is becoming predominant in US CIDRAP",
+   "domain": "cidrap.umn.edu",
+   "fallback": true,
+   "inhoud": 4,
+   "score": 8,
+   "gnews": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVDlwTVVmUDJuZjJBWWJZaTVCM0FXSE1rbG5DMFJvQ0IxSVMwTFNqNEZPQkRLanNYMDFXQ2ZiRVB3UFVQU1VMS21XNzkwQVJvMDRzdzRjcFNFcWlTTGJISkYwVlRtVDVjQzU3U3p3VHBScmlFWXZmOTJxWkN6S3VTX0JjYWdyQQ?oc=5",
+   "topics": [
+    "mpox"
+   ]
+  },
+  {
+   "title": "As famine looms, the people of the world's youngest nation are losing hope",
+   "url": "https://www.wyso.org/2026-12-22/as-famine-looms-the-people-of-the-worlds-youngest-nation-are-losing-hope",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2026-12-22T20:44:37+00:00",
+   "summary": "The International Rescue Committee says that they had to close 21 facilities after U.S. funding cuts. Mothers wait to be seen by staff at the health ...",
+   "domain": "wyso.org",
+   "inhoud": 8,
+   "score": 8
+  },
+  {
+   "title": "International Day of Epidemic Preparedness 2026",
+   "url": "https://www.who.int/news-room/events/detail/2026/12/27/default-calendar/international-day-of-epidemic-preparedness-2026",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-22T20:41:38+00:00",
+   "summary": "... health coverage · Mega Menu · Comparison of the World Health Organization (WHO) Child Growth Standards and the National Center for Health Statistics ...",
+   "domain": "who.int",
+   "inhoud": 6,
+   "score": 13
+  },
+  {
    "title": "Court blocks federal cuts to Oregon family planning funds",
    "url": "https://www.kezi.com/news/local/court-blocks-federal-cuts-to-oregon-family-planning-funds/article_46f56b9b-3889-4906-90de-245dba23f0ca.html",
    "src": "KEZI",
@@ -557,15 +709,15 @@
    "lead": "https://www.aha.org/news/headline/2026-12-22-cdc-issues-health-advisory-increased-domestic-transmission-monkeypox"
   },
   {
-   "title": "CDC outlines its plan to fix America’s measles problem",
-   "url": "https://www.politico.com/news/2026/12/22/cdc-outlines-its-plan-to-fix-americas-measles-problem-01224274?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "src": "Politico EU Health",
-   "feed": "Politico EU Health",
-   "cat": "policy",
+   "title": "CDC outlines its plan to fix America's measles problem",
+   "url": "https://www.politico.com/news/2026/12/22/cdc-outlines-its-plan-to-fix-americas-measles-problem-01224274",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
    "date": "2026-12-22T19:36:15+00:00",
-   "summary": "The plan to win back the nation's measles-eliminations status includes improving immunization coverage.",
+   "summary": "... World Health Organization determined that measles is once again endemic in the country. ... When a country loses measles-elimination status, the Pan ...",
    "domain": "politico.com",
-   "inhoud": 8,
+   "inhoud": 6,
    "score": 10,
    "topics": [
     "measle"
@@ -631,16 +783,18 @@
    "score": 4
   },
   {
-   "title": "Latin America And Caribbean Launch Plan To Halve Air Pollution Deaths By 2040",
-   "url": "https://healthpolicy-watch.news/latin-america-and-caribbean-launch-plan-to-halve-air-pollution-deaths-by-2040/",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-22T18:10:31+00:00",
-   "summary": "... World Health Organization's (WHO) global goal. The plan from the Pan American Health Organization (PAHO), WHO's regional office for the Americas ...",
-   "domain": "healthpolicy-watch.news",
-   "inhoud": 8,
-   "score": 14
+   "title": "Maine wins lawsuit with Trump Administration over family planning service funding",
+   "url": "https://www.newscentermaine.com/video/news/local/courts-news/maine-wins-lawsuit-with-trump-administration-over-family-planning-service-funding/97-c296a629-d5a5-4f41-9083-3c47e8973c4d",
+   "src": "newscentermaine.com",
+   "feed": "SRHR news",
+   "cat": "srhr",
+   "date": "2026-12-22T18:12:00+00:00",
+   "summary": "Maine wins lawsuit with Trump Administration over family planning service funding newscentermaine.com",
+   "domain": "newscentermaine.com",
+   "inhoud": 0,
+   "score": 2,
+   "gnews": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPMnJMQlJRMzRlWmVvMzlEczZnMGExTktjNENvSE5GRWNnZXR0SzRmV0VoZndBZlNPN0RURkpadGFuWEgxRlQ5c2xVNUxkdWU3TFFNVG9VNzJyRGRaenVlMnNzZ0hEdFhrRkhsYTE0NV9TTDZ0YWVZeEEtYm54T0pCclJ4OXVGdlcwOEdIY3M0cjdYaUdGS1ZtYk1YMExzajE2dmtBUVJZV3pvRXI4ZmVtdmNtSDkzMEp2aTJjUUtRamV3Y2NNV2pvN3JNSUg3a21FSE5nNEV6U3lmbWJZQ2J3YlJPVkZ4aThmNGNJa3Iyb25zN2VYbGU0UU5nSFVhMTJTMFh3bmg5VnE4M0FtSTdv?oc=5",
+   "lead": "https://voz.us/en/politics/261222/1001511/federal-judge-blocks-trump-s-restrictions-on-funding-for-family-planning-and-contraceptive.html"
   },
   {
    "title": "Trump Bets on Drone Startup to Deliver America-First Foreign Aid",
@@ -722,6 +876,18 @@
    "topics": [
     "leishmaniasi"
    ]
+  },
+  {
+   "title": "Latin America and the Caribbean Launch Plan to Halve Air Pollution Deaths by 2040",
+   "url": "https://healthpolicy-watch.news/latin-america-and-caribbean-launch-plan-to-halve-air-pollution-deaths-by-2040/",
+   "src": "Health Policy Watch",
+   "feed": "Health Policy Watch",
+   "cat": "policy",
+   "date": "2026-12-22T17:24:42+00:00",
+   "summary": "Health officials across Latin America and the Caribbean have unveiled a plan to halve air pollution-related deaths by 2040, in line with the World Health Organization’s (WHO) global goal. The plan from the Pan American Health Organization (PAHO), WHO’s regional office for the Americas, is the first ",
+   "domain": "healthpolicy-watch.news",
+   "inhoud": 14,
+   "score": 18
   },
   {
    "title": "STAT+: CDC releases plan to eliminate measles again — but says it will take years",
@@ -1687,6 +1853,11 @@
    "gnews": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWnFtSVFYazg3X2tRdERSUHZjaTFvU1ZyQ2VDTmsyZFkyZHJkQm9qUlZsNk5nMVNXVWpxbmpaaDlCRmZUalVPRVcxSkhkbk5fX1FrWU05TzRFRkdsbzc2eGkwYjlteFZnYVFQbUN4TkhNQS13QjFZcW1qTVZaR0M4X0RydW5vRFNtcG1vZ29rdjRXNkVqd0R4eVN4cXVyU1hXb0lRQWF3UkRSVGJHQ2FTVlVYOXNVMTJyVWxfbXpBOUduVzBzSjl6TGowLXdIS1ZGMzVn?oc=5",
    "also": [
     {
+     "src": "Reuters",
+     "title": "US judge blocks Trump efforts to restrict family planning funding",
+     "url": "https://www.reuters.com/legal/government/us-judge-blocks-trump-efforts-restrict-family-planning-funding-2026-12-21/"
+    },
+    {
      "src": "LEX 18 News",
      "title": "Federal judge strikes down Trump administration's family planning funding restrictions in Kentucky lawsuit",
      "url": "https://www.lex18.com/news/covering-kentucky/federal-judge-strikes-down-trump-administrations-family-planning-funding-restrictions-in-kentucky-lawsuit"
@@ -1697,14 +1868,19 @@
      "url": "https://stateline.org/2026/12/21/family-planning-grants-under-title-x-cant-hinge-on-trump-administration-priorities-judge-rules/"
     },
     {
+     "src": "newscentermaine.com",
+     "title": "Maine wins lawsuit with Trump Administration over family planning service funding",
+     "url": "https://www.newscentermaine.com/video/news/local/courts-news/maine-wins-lawsuit-with-trump-administration-over-family-planning-service-funding/97-c296a629-d5a5-4f41-9083-3c47e8973c4d"
+    },
+    {
+     "src": "The Portland Press Herald",
+     "title": "Maine, 22 other states win lawsuit over Title X family planning funding",
+     "url": "https://www.pressherald.com/2026/12/21/maine-22-other-states-win-lawsuit-over-title-x-family-planning-funding/"
+    },
+    {
      "src": "WABI",
      "title": "Federal judge blocks new Title X family planning funding conditions",
      "url": "https://www.wabi.tv/2026/12/22/federal-judge-blocks-new-title-x-family-planning-funding-conditions/"
-    },
-    {
-     "src": "Missouri Lawyers Media",
-     "title": "US judge blocks Trump efforts to restrict family planning funding",
-     "url": "https://molawyersmedia.com/2026/12/22/us-judge-blocks-trump-efforts-to-restrict-family-planning-funding/"
     },
     {
      "src": "Forth.News",
@@ -1712,7 +1888,7 @@
      "url": "https://www.forth.news/stories/CiFk88pLEJx2Zu2EFeBd5"
     }
    ],
-   "outlets": 6
+   "outlets": 8
   },
   {
    "title": "Innovation Exchange with mike Reid",
@@ -1751,7 +1927,8 @@
    "domain": "pressherald.com",
    "inhoud": 0,
    "score": 2,
-   "gnews": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRUl1T1ozTTUtejhiTThNeGFNai10dmFrZ1Y1ek5iRnFwb21GUlgta2I5VzljOTdtMEVKNC14M0VMZU5MU0xzWnFScWFwSUJHdnBtTjQ1UHk4bnN3T2V2aXQxRkZQQXNMOEljRFFLTzZqZFlOSnpEN1ZMRmJLa1pGM3V6NHJ1dFBGRVcwYjNRQmUzV0F0c0VIYTQ4SXk1alo4SVY2bUNJTWpldGNlX21J?oc=5"
+   "gnews": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRUl1T1ozTTUtejhiTThNeGFNai10dmFrZ1Y1ek5iRnFwb21GUlgta2I5VzljOTdtMEVKNC14M0VMZU5MU0xzWnFScWFwSUJHdnBtTjQ1UHk4bnN3T2V2aXQxRkZQQXNMOEljRFFLTzZqZFlOSnpEN1ZMRmJLa1pGM3V6NHJ1dFBGRVcwYjNRQmUzV0F0c0VIYTQ4SXk1alo4SVY2bUNJTWpldGNlX21J?oc=5",
+   "lead": "https://voz.us/en/politics/261222/1001511/federal-judge-blocks-trump-s-restrictions-on-funding-for-family-planning-and-contraceptive.html"
   },
   {
    "title": "Judge Blocks Trump Effort to Tie Family‑Planning Grants to Political Conditions",
@@ -2847,6 +3024,20 @@
    ]
   },
   {
+   "title": "Protection Manager (Women’s Protection and Empowerment)",
+   "url": "https://reliefweb.int/job/4243769/protection-manager-womens-protection-and-empowerment",
+   "src": "ReliefWeb",
+   "feed": "ReliefWeb Health",
+   "cat": "emerg",
+   "date": "2026-12-21T10:43:46+00:00",
+   "summary": "Protection Manager (Women’s Protection and Empowerment) ReliefWeb",
+   "domain": "reliefweb.int",
+   "fallback": true,
+   "inhoud": -20,
+   "score": -16,
+   "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeUZNZGNlcHN3VzdGSllaWjhPakFfMDV3M2dpUWJYSjE0M1FhZUh0dS04bF9KRXVES0Y0akRFWmxRTTZXQUU2T05wTEdMams4WTNwcmJ3eHQ5ZWQ3QTdLcXBoRjV2VkVucktTdXFxbFgtVFJ5aXZOVDdhMkp5cDdwX3NDUGpJSnRrVUZlamZYYw?oc=5"
+  },
+  {
    "title": "Sudan: MSF condemns drone attack in Nyala that killed at least 43 people",
    "url": "https://www.msf.org/sudan-msf-condemns-drone-attack-nyala-killed-least-43-people",
    "src": "MSF",
@@ -3070,8 +3261,7 @@
    "score": 6,
    "topics": [
     "ebola"
-   ],
-   "lead": "https://www.euronews.com/2026/12/20/who-chief-visits-ebola-stricken-eastern-congo-as-he-calls-for-humanitarian-truces"
+   ]
   },
   {
    "title": "Disease Outbreak News: Middle East respiratory syndrome (MERS) – China",
@@ -3215,16 +3405,16 @@
   },
   {
    "title": "US judge blocks Trump efforts to restrict family planning funding",
-   "url": "https://molawyersmedia.com/2026/12/22/us-judge-blocks-trump-efforts-to-restrict-family-planning-funding/",
-   "src": "Missouri Lawyers Media",
+   "url": "https://www.reuters.com/legal/government/us-judge-blocks-trump-efforts-restrict-family-planning-funding-2026-12-21/",
+   "src": "Reuters",
    "feed": "SRHR news",
    "cat": "srhr",
    "date": "2026-12-21T00:00:00+00:00",
-   "summary": "US judge blocks Trump efforts to restrict family planning funding Missouri Lawyers Media",
-   "domain": "molawyersmedia.com",
+   "summary": "US judge blocks Trump efforts to restrict family planning funding Reuters",
+   "domain": "reuters.com",
    "inhoud": 0,
-   "score": 2,
-   "gnews": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU1J1S3NLNV80UWE3c3p0YXdjTVl1Z29OTklYUE1vNENVd3c5ZFI3T1c3ci1wM3BwbmdzUzRmdHRTVDdpRjIxTUZOUjNEeGstLTZHVU1jbmZEQ2xLdk44bkFnQmtvTEtTZk1rNGxtVW1VZXFFX1VmclhVX1g1SkJVZmVlTFlvM1dWSEdVa1N5MXByTGpUWUNVQTdzMTJKNzhwellVSEVKcw?oc=5",
+   "score": 4,
+   "gnews": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUTA1RFpqYjhQTG93STlGZ3pFUm10V0xhOW95ODJkUVFiTXJuVm12Wl9wTk84QkgxZS14dGZpc09TNjhadUtXZ1Vqc1B0dlRhOEZ5V3FJaXNfY0N0bkpxcW9kaVF1V2pvNTgwMjIydF9uY3hIeUNaeHoxdDZkdUJCaER4YnZsM0IwT1NhaWVOOUFpQlltZmdub0ZBb0JXekJaWGFjRDgwd0FLQjVjVFUtXzlQTjc2Zw?oc=5",
    "lead": "https://voz.us/en/politics/261222/1001511/federal-judge-blocks-trump-s-restrictions-on-funding-for-family-planning-and-contraceptive.html"
   },
   {
@@ -3383,21 +3573,6 @@
    "score": -5
   },
   {
-   "title": "WHO chief urges truce as violence undermines Ebola response in DRC",
-   "url": "https://www.dailysabah.com/world/africa/who-chief-urges-truce-as-violence-undermines-ebola-response-in-drc",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-20T19:17:52+00:00",
-   "summary": "The head of the World Health Organization (WHO) visited conflict-hit North Kivu province in eastern Congo on Sunday, as fighting between rebel ...",
-   "domain": "dailysabah.com",
-   "inhoud": 6,
-   "score": 6,
-   "topics": [
-    "ebola"
-   ]
-  },
-  {
    "title": "High-level conference on mental health at work",
    "url": "https://lithuanian-presidency.consilium.europa.eu/en/political-events/high-level-conference-on-mental-health-at-work/",
    "src": "lithuanian-presidency.consilium.europa.eu",
@@ -3436,22 +3611,6 @@
    "score": 4
   },
   {
-   "title": "WHO chief visits town stricken by Ebola and attacks",
-   "url": "https://www.arabnews.com/world/who-chief-visits-town-stricken-by-ebola-and-attacks-3017203",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-20T18:22:27+00:00",
-   "summary": "MABALAKO: The head of the World Health Organization on Sunday toured a Democratic Republic of Congo district stricken by the Ebola virus but also ...",
-   "domain": "arabnews.com",
-   "inhoud": 4,
-   "score": 4,
-   "topics": [
-    "ebola"
-   ],
-   "lead": "https://www.euronews.com/2026/12/20/who-chief-visits-ebola-stricken-eastern-congo-as-he-calls-for-humanitarian-truces"
-  },
-  {
    "title": "California bans quartz countertop fabrication",
    "url": "https://www.npr.org/2026/12/19/nx-s1-6085467/california-bans-quartz-countertop-fabrication",
    "src": "Global Health",
@@ -3474,22 +3633,6 @@
    "domain": "genevasolutions.news",
    "inhoud": 9,
    "score": 9
-  },
-  {
-   "title": "WHO chief visits Ebola epicentre in eastern Congo as fighting disrupts efforts to contain Ebola",
-   "url": "https://www.ctvnews.ca/health/article/who-chief-visits-ebola-epicentre-in-eastern-congo-as-fighting-disrupts-efforts-to-contain-ebola/",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-20T16:46:53+00:00",
-   "summary": "The head of the World Health Organization on Sunday visited eastern Congo's conflict-torn North Kivu province, the epicentre of the ...",
-   "domain": "ctvnews.ca",
-   "inhoud": 6,
-   "score": 9,
-   "topics": [
-    "ebola"
-   ],
-   "lead": "https://www.euronews.com/2026/12/20/who-chief-visits-ebola-stricken-eastern-congo-as-he-calls-for-humanitarian-truces"
   },
   {
    "title": "Middle East respiratory syndrome (MERS) - China",
@@ -3528,34 +3671,6 @@
    "gnews": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdV9RMV9iUnNPT3NicmlUcUFQaXE4N0R5azJDd2VWNlZmenJ5ZzNxd1dXaDlYdUw4SWtHQjBSODRwTFZmTnFJc04xR1pPRC1fcDVxLXAtZGVlUDlaWlU0WkgzMTFDcjBQOS1QTUU3S1ZYdWJ5aXJNRFZ3OFVJOFdfckZsWWx2cEtjMWVscUQzX09faGh3MjU3a0dhYWIwRVk?oc=5"
   },
   {
-   "title": "Kenya Achieves Historic WHO Maturity Level 3 in Medicines and Vaccines Regulation",
-   "url": "https://www.health.go.ke/kenya-achieves-historic-who-maturity-level-3-medicines-and-vaccines-regulation",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-20T16:05:06+00:00",
-   "summary": "Nairobi, Kenya, 17 December 2026 – Kenya has achieved a historic milestone in its health sector with the attainment of World Health Organization ...",
-   "domain": "health.go.ke",
-   "inhoud": 4,
-   "score": 7,
-   "lead": "https://www.afro.who.int/countries/kenya/news/kenyas-medicines-regulator-reaches-who-maturity-level-3-milestone-kenyan-made-medicines"
-  },
-  {
-   "title": "Some U.S. adults may need another measles shot. Here's who should ask",
-   "url": "https://www.sfchronicle.com/health/article/measles-vaccine-shot-immune-22584765.php",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-20T15:55:04+00:00",
-   "summary": "In October, the Pan American Health Organization, a branch of the World Health Organization , revoked the United States' measles elimination status ...",
-   "domain": "sfchronicle.com",
-   "inhoud": 8,
-   "score": 8,
-   "topics": [
-    "measle"
-   ]
-  },
-  {
    "title": "I&ORV: Influenza Antiviral Production Capacity and Availability (2025) - Avian Flu Diary",
    "url": "https://afludiary.blogspot.com/2026/12/i-influenza-antiviral-production.html",
    "src": "Health Emergency",
@@ -3571,39 +3686,6 @@
     "flu",
     "influenza"
    ]
-  },
-  {
-   "title": "WHO chief visits Ebola-stricken eastern Congo as he calls for truces",
-   "url": "https://www.euronews.com/2026/12/20/who-chief-visits-ebola-stricken-eastern-congo-as-he-calls-for-humanitarian-truces",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-20T15:05:20+00:00",
-   "summary": "World Health Organization chief Tedros Adhanom Ghebreyesus visited eastern Congo on Sunday, the epicentre of the Ebola outbreak, as he pushed for ...",
-   "domain": "euronews.com",
-   "inhoud": 10,
-   "score": 11,
-   "topics": [
-    "ebola"
-   ],
-   "also": [
-    {
-     "src": "ctvnews.ca",
-     "title": "WHO chief visits Ebola epicentre in eastern Congo as fighting disrupts efforts to contain Ebola",
-     "url": "https://www.ctvnews.ca/health/article/who-chief-visits-ebola-epicentre-in-eastern-congo-as-fighting-disrupts-efforts-to-contain-ebola/"
-    },
-    {
-     "src": "ca.news.yahoo.com",
-     "title": "WHO's chief visits eastern Congo as violence disrupts Ebola response",
-     "url": "https://ca.news.yahoo.com/chief-visits-eastern-congo-violence-062455236.html"
-    },
-    {
-     "src": "arabnews.com",
-     "title": "WHO chief visits town stricken by Ebola and attacks",
-     "url": "https://www.arabnews.com/world/who-chief-visits-town-stricken-by-ebola-and-attacks-3017203"
-    }
-   ],
-   "outlets": 4
   },
   {
    "title": "Senate green-lights surgeon general nominee in slew of confirmations",
@@ -3755,42 +3837,6 @@
    "score": 2
   },
   {
-   "title": "Girls and women are not a peripheral concern: we owe them more than our outrage | Ashley Judd",
-   "url": "https://www.theguardian.com/global-development/2026/dec/19/crisis-humanitarian-gender-violence-services-cuts-unfpa-girls-women",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-19T20:33:29+00:00",
-   "summary": "One in six of the health facilities it supports and one in five safe spaces for survivors were affected by cuts. Funding was withdrawn from 266 UNFPA- ...",
-   "domain": "theguardian.com",
-   "inhoud": 5,
-   "score": 10
-  },
-  {
-   "title": "Global health representatives demand unrestricted medical aid for Gaza",
-   "url": "https://ilkha.com/english/latest/global-health-representatives-demand-unrestricted-medical-aid-for-gaza-583393",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-19T20:04:27+00:00",
-   "summary": "A international forum in Ankara has called on the global community to take concrete action to end Israel's destruction of Gaza's healthcare system ...",
-   "domain": "ilkha.com",
-   "inhoud": 9,
-   "score": 9
-  },
-  {
-   "title": "Global patient data helps AI spot rare genetic disorders more accurately",
-   "url": "https://medicalxpress.com/news/2026-12-global-patient-ai-rare-genetic.html",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-19T19:13:19+00:00",
-   "summary": "This global dataset was made possible by the international GestaltMatcher ... Allied health · Occupational medicine · Sports medicine · Clinical ...",
-   "domain": "medicalxpress.com",
-   "inhoud": 5,
-   "score": 5
-  },
-  {
    "title": "Nipah virus infection-India",
    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634",
    "src": "WHO Disease Outbreak News",
@@ -3921,6 +3967,20 @@
    "topics": [
     "ebola"
    ]
+  },
+  {
+   "title": "Health and Wellbeing Technical Advisor",
+   "url": "https://reliefweb.int/job/4243631/health-and-wellbeing-technical-advisor",
+   "src": "ReliefWeb",
+   "feed": "ReliefWeb Health",
+   "cat": "emerg",
+   "date": "2026-12-19T02:10:46+00:00",
+   "summary": "Health and Wellbeing Technical Advisor ReliefWeb",
+   "domain": "reliefweb.int",
+   "fallback": true,
+   "inhoud": -20,
+   "score": -16,
+   "gnews": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8wQTBuejNVYkZsLUdRYWl5ZWhOUzBjUlpYTXRZTDVpZVpId01nNTJ0RkRTXzE4N3Y3SndXU3lLcEtxYllaTmkydVZvQ0haZ2NBdi00SzRkOUdnY2JGbmRpVTF4bmNQbUFBU1pXZVZGZHIwMWpHN1BndFBBaUY?oc=5"
   },
   {
    "title": "European Commission To Open Public Consultation On Review Of Health Claims Regulation",
@@ -4926,16 +4986,16 @@
   },
   {
    "title": "Commission provides additional €3.4 million to World Health Organization to tackle Ebola and strengthen preparedness for future outbreaks",
-   "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/commission-provides-additional-eur34-million-world-health-organization-tackle-ebola-and-strengthen-2026-12-18_en",
-   "src": "European Civil Protection and Humanitarian Aid Operations",
+   "url": "https://www.eureporter.co/health/ebola/2026/12/21/commission-provides-additional-e3-4-million-to-world-health-organization-to-tackle-ebola-and-strengthen-preparedness-for-future-outbreaks/",
+   "src": "EU Reporter",
    "feed": "EU health policy",
    "cat": "eu",
    "date": "2026-12-18T00:00:00+00:00",
-   "summary": "Commission provides additional €3.4 million to World Health Organization to tackle Ebola and strengthen preparedness for future outbreaks European Civil Protection and Humanitarian Aid Operations",
-   "domain": "civil-protection-humanitarian-aid.ec.europa.eu",
-   "inhoud": 14,
+   "summary": "Commission provides additional €3.4 million to World Health Organization to tackle Ebola and strengthen preparedness for future outbreaks EU Reporter",
+   "domain": "eureporter.co",
+   "inhoud": 10,
    "score": 21,
-   "gnews": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOZXZmVHMxb3BIakJCWWJZdV9oX19BR280MHo3MnZrUG42SlhfWkREanpWdmpwRl9TNlU2ZnRhZTBWd2JKODZwOHlESVF0Q1JPV1NRLVdxc1JUMWliSHIxYnlkM09GRlZHZlEyVk9YcEVkLVlZNnV4aGdGSnlCcGc5SlM3bE9LRGU5SEdRa1ZlMWtXdUlYS2lmWkViMWxnNFpGelcyNm5WU2hsWmt4aWdxTEFuY1hhYTE0Z3NReWx5QklEYWdJMDN1eEktTGNJSEh2R3FBN1J0bmJHa1NjdnphVHY3Y1laeVdMTXY3S3FTb1pPRkt1ZnZWOUlzUmlsb3hJSlF6TGdTNV9VSHkwYkVmZzFxOA?oc=5",
+   "gnews": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNUUJ0MHlQb2tDX3pBZWZjX1diT0VGcWk5QXNEZUNidzFKZFNILTRvWFdLMUFXMHZQODh3OTY4U2M0UEhMNUU5SFVKQ2tWUEM0QXJLTHV0TzFKVTVWTk5pOHB0WmZXSGtiOHNLX1QzV1ZNdExDQWFYaDRWWFk0QmJsbGlhRDI0VFlFaFMwUXN1bzMtN05wOVpodWYzWGJwZUxkOElfNGd1ckpWUFdvVUZENGluOTRtNjBfQWZNdXJOY3VkandvbnR6M25aZGt1d2J0U1FXMWxZUEp0RHcyVDhESHZ1d1BYZFRYYldUWUp0UzNOUk80X0xORGFVZUVOWjNZczctRWtPMWl5UTN0Z2psU1EtYmpNUG8?oc=5",
    "topics": [
     "ebola"
    ]
@@ -5217,15 +5277,7 @@
    "summary": "Kenya’s medicines regulator reaches WHO Maturity Level 3, a milestone for Kenyan-made medicines printg@who.int Thu, 17/12/2026 - 17:42 17 December 2026",
    "domain": "afro.who.int",
    "inhoud": 8,
-   "score": 11,
-   "also": [
-    {
-     "src": "health.go.ke",
-     "title": "Kenya Achieves Historic WHO Maturity Level 3 in Medicines and Vaccines Regulation",
-     "url": "https://www.health.go.ke/kenya-achieves-historic-who-maturity-level-3-medicines-and-vaccines-regulation"
-    }
-   ],
-   "outlets": 2
+   "score": 11
   },
   {
    "title": "A day in the life of the Gorilla Doctor",
@@ -5807,6 +5859,22 @@
    "gnews": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5sblpfUnQ5Ym9FM0xrN1hCaWJNd0dYbEVPMHpFV0VGQVZjbkFZdU82d0I0TmdMOFZZcmdXZ2pVRml1bUVfWUtISVNlX1dnTVdpcG93Wk44dG5QY0JwMVQzcjlDdVBqdFJSeHE2QVVTZXVsUEF0cEUtTA?oc=5"
   },
   {
+   "title": "Eritrea’s Quiet Victory Over Trachoma: How Sustained Public Health Beat Preventable Blindness",
+   "url": "https://euroweeklynews.com/2026/12/17/eritreas-quiet-victory-over-trachoma-how-sustained-public-health-beat-preventable-blindness/",
+   "src": "Euro Weekly News",
+   "feed": "NTD news",
+   "cat": "ntd",
+   "date": "2026-12-17T08:00:00+00:00",
+   "summary": "Eritrea’s Quiet Victory Over Trachoma: How Sustained Public Health Beat Preventable Blindness Euro Weekly News",
+   "domain": "euroweeklynews.com",
+   "inhoud": 0,
+   "score": 2,
+   "gnews": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNV09PTUpWWDRXdXQ1MU9GdXNRb1gxRmN3aUNWWFZpY0NrNU16czRJdVZMTmFuSWsxTXdacklaYlFaSXlfd1BFd2hrV0JjMDhFOGYta1FKRGdTUExTNzRkc0xuWlQ3Sy1ZMUI3R01pUERodUs1NEdmU1dyT3R4Z1JzUm9zZWdpU0E5bjkxQnNXMEk2bFh3OFc2bHAyR0d6T1BFMEJjV3lJM2ZhLVRCZjA2UlJxUzFLVnJTcHRTS1UxV2RZekFRQVNYQzBB?oc=5",
+   "topics": [
+    "trachoma"
+   ]
+  },
+  {
    "title": "PROTECTION OFFICER (THEMATIC AREAS), P3",
    "url": "https://reliefweb.int/job/4243252/protection-officer-thematic-areas-p3",
    "src": "ReliefWeb",
@@ -5870,7 +5938,7 @@
    "src": "The Manila Times",
    "feed": "Antibiotic R&D (GARDP, CARB-X)",
    "cat": "amr",
-   "date": "2026-12-17T06:00:00+00:00",
+   "date": "2026-12-17T06:20:44+00:00",
    "summary": "Basilea announces in-licensing of a preclinical program for a novel broad-spectrum antibiotic from Oxford Drug Design with related funding by CARB-X The Manila Times",
    "domain": "manilatimes.net",
    "inhoud": 4,
@@ -7239,20 +7307,6 @@
    ]
   },
   {
-   "title": "ICS Administrator – Endpoint Management",
-   "url": "https://reliefweb.int/job/4242847/ics-administrator-endpoint-management",
-   "src": "ReliefWeb",
-   "feed": "ReliefWeb Health",
-   "cat": "emerg",
-   "date": "2026-12-15T15:12:02+00:00",
-   "summary": "ICS Administrator – Endpoint Management ReliefWeb",
-   "domain": "reliefweb.int",
-   "fallback": true,
-   "inhoud": -20,
-   "score": -16,
-   "gnews": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9UNFVGeExDNnNDZVktcnZLWVEwZkNRYk1GZmwwWUpMYlBrY0hWaFZQVDVaYjl3ZG11OFFnNzE1NjV4U0xGODJPZ05RblRJRFA0TFRJN1Qwa2NEalduRkk1OHdRZUV6NDcweUw5RXdaTzlfS2UwZEE4T0FrUQ?oc=5"
-  },
-  {
    "title": "Wockhardt Plans April US Debut of New Antibiotic for Superbugs",
    "url": "https://www.bloomberg.com/news/articles/2026-12-15/wockhardt-plans-april-us-debut-of-new-antibiotic-for-superbugs",
    "src": "Bloomberg",
@@ -7429,20 +7483,6 @@
    "lead": "https://www.manilatimes.net/2026/12/17/tmt-newswire/globenewswire/basilea-announces-in-licensing-of-a-preclinical-program-for-a-novel-broad-spectrum-antibiotic-from-oxford-drug-design-with-related-funding-by-carb-x/2493223"
   },
   {
-   "title": "ICLA Project Manager North West Syria",
-   "url": "https://reliefweb.int/job/4242829/icla-project-manager-north-west-syria",
-   "src": "ReliefWeb",
-   "feed": "ReliefWeb Health",
-   "cat": "emerg",
-   "date": "2026-12-15T12:53:56+00:00",
-   "summary": "ICLA Project Manager North West Syria ReliefWeb",
-   "domain": "reliefweb.int",
-   "fallback": true,
-   "inhoud": -20,
-   "score": -16,
-   "gnews": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9LbG5SV0g3ckE3bnZ1MHpHcFlSb21XTTY2ejdPLWFHYklGY2F3WFVUcDcyS0U1MmlQWXJJQkNHeHdiOS03NzZsd0lrYU01Nm9PTFo2SUdkU2ltNno3RnMtT3pJTTVGSkZ6cC1hVGdDcjdaZVhMbWJYemNWcw?oc=5"
-  },
-  {
    "title": "South Africa: MSF hands over activities in Eastern Cape after strengthening diabetes and hypertension care",
    "url": "https://www.msf.org/south-africa-msf-hands-over-activities-eastern-cape-after-strengthening-diabetes-and-hypertension",
    "src": "MSF",
@@ -7484,21 +7524,6 @@
    "gnews": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1xTzNUUkx6cjN5MndSY2IzdTlmU05HcWd4QlJ2YzczZGlBUlpVNjNfQ1ZwVDk3ZlByZmxvenY5ODU2bzNCYU92UlloOG43bU9EazZydTBVZw?oc=5"
   },
   {
-   "title": "“No patent is worth more than a life”: Duda Salabert’s fight to make HIV innovation accessible",
-   "url": "http://www.unaids.org/en/resources/presscentre/featurestories/2026/december/20261215_Duda_Salabert_len",
-   "src": "UNAIDS",
-   "feed": "UNAIDS",
-   "cat": "global",
-   "date": "2026-12-15T10:33:03+00:00",
-   "summary": "“No patent is worth more than a life”: Duda Salabert’s fight to make HIV innovation accessible For Brazilian Congresswoman Duda Salabert, the fight for dignity is inseparable from the fight for health and human rights. That conviction has placed her at the centre of Brazil's debate about long-acting",
-   "domain": "unaids.org",
-   "inhoud": 4,
-   "score": 7,
-   "topics": [
-    "hiv"
-   ]
-  },
-  {
    "title": "EU Agencies Link Antibiotic Use in Poultry to Drug-Resistant Campylobacter Infections in Humans",
    "url": "https://www.food-safety.com/articles/12100-eu-agencies-link-antibiotic-use-in-poultry-to-drug-resistant-campylobacter-infections-in-humans",
    "src": "Food Safety Magazine",
@@ -7510,18 +7535,6 @@
    "inhoud": 4,
    "score": 6,
    "gnews": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMEEzLXlCMGI4cWJuOUZJZkgtOVZtVjBaQUNvdTBYT2MzTFVVeEN5dURzWm9HcXlpV1RxVTZpSWY5RUtQWTZoeTR0d2dpRlJuZ0tWdnV0bDhmY2NRaE45Q2RjbWJlZzkwa1AtQWJqLW84b0F5ak9CbWthTmJidllaV1N3OWJOZjlqWlkxMlFncXVNZkNRdFBjSkttYlhGSXlTSC1hWjlMTzFOaFJLRjB1LVh5SVlTelR5TFRjRnY4dGg0eDRjcld3cXJwWC1XZ2U3VzdOUA?oc=5"
-  },
-  {
-   "title": "Multi-agency report emphasises need for sustained action on antimicrobial use to tackle resistance",
-   "url": "https://www.ecdc.europa.eu/en/news-events/multi-agency-report-emphasises-need-sustained-action-antimicrobial-use-tackle",
-   "src": "ECDC",
-   "feed": "ECDC",
-   "cat": "global",
-   "date": "2026-12-15T09:59:35+00:00",
-   "summary": "Lower antimicrobial consumption is linked to lower resistance; latest findings reinforce the importance of prudent antimicrobial use in both people and animals.",
-   "domain": "ecdc.europa.eu",
-   "inhoud": 0,
-   "score": 3
   },
   {
    "title": "Europe's 'rare disease nation' is still waiting",
@@ -7546,7 +7559,7 @@
    "summary": "Basilea and CARB-X enter strategic collaboration framework to strengthen antibiotic innovation GlobeNewswire",
    "domain": "globenewswire.com",
    "inhoud": 0,
-   "score": -1,
+   "score": -4,
    "gnews": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNcndxZ2doRHVrYVF3RmpvOVltRG0xcEVhUVViVGd0R3ljcHRmd1pjYkN2R2k0NzhVU0d0b0QwOTViTWdYOGc5R2o3VzEtYXJFMnVtcThfUUN3cnRHbDFUSGVUUFNNcEpLS1oxSGUzbVlGOFZPZFlNcTJXYUlXRFV3ekdYYUNGa2lKbFVlX0J0SS1yeUppbDZ2Y0prbWRKZFA4UG5od2QzVm5ubWZSYzYzNlRtUV9nU19vZkZ1S2lTckwzOHNUV3Y2bnBLSngyTGZvSDJpR1o4QWNCWTZHZEhqN2k3emd4X29QRS0yYW05UmdMLUpUN0Y0N1dR?oc=5",
    "lead": "https://www.manilatimes.net/2026/12/17/tmt-newswire/globenewswire/basilea-announces-in-licensing-of-a-preclinical-program-for-a-novel-broad-spectrum-antibiotic-from-oxford-drug-design-with-related-funding-by-carb-x/2493223"
   },
@@ -7915,19 +7928,6 @@
    "gnews": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNR1QwRS1pNTloX1AxZWhMV2JfVmZka2xqaFY2MWRRZ2tncVlUTl96NG1JYTgxYk9WUV9wSDUyY0VqaUdNWTB5dHdIVXFiM01aVDdmQzI0NHBXTGhuNmFBUmp0NWxsSHh4ZFJPYWxFWkYyOVJoWjVqWnVJekhpNm5zUUs2ZjhqcEQtYVY1U2RTbFF3S1l0cVdXcUVnNUMtQXY3WEstX3YzYw?oc=5"
   },
   {
-   "title": "CARB-X supports McMaster University’s larocidin research",
-   "url": "https://www.bioworld.com/articles/735907-carb-x-supports-mcmaster-universitys-larocidin-research",
-   "src": "BioWorld News",
-   "feed": "Antibiotic R&D (GARDP, CARB-X)",
-   "cat": "amr",
-   "date": "2026-12-11T13:00:00+00:00",
-   "summary": "CARB-X supports McMaster University’s larocidin research BioWorld News",
-   "domain": "bioworld.com",
-   "inhoud": 0,
-   "score": 2,
-   "gnews": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNDUxREp2aHRncTVHMG8yXzRmX0hVZE9QREE5NWVMMXhpZTJXSk1leXhoRDZtWXpNQ0pOWGNTbWVZM2t5cHI2RVhjMlJsbWltS1hIYm43bE1MV0hwZzR0cnkxUldneUVYV1cyb3VVRWVjOFlWd2xJcXVNbW56WVA1cFNIeWdkMVBCU3RYYjlCSnVjT3k2M1dXVnB4Smk?oc=5"
-  },
-  {
    "title": "The European Commission designates three reference laboratories to strengthen public health",
    "url": "https://www.democrata.es/en/health/the-european-commission-designates-three-reference-laboratories-to-strengthen-public-health/",
    "src": "Demócrata",
@@ -8036,6 +8036,19 @@
    "domain": "dndi.org",
    "inhoud": 10,
    "score": 13
+  },
+  {
+   "title": "CARB-X supports McMaster University’s larocidin research",
+   "url": "https://www.bioworld.com/articles/735907-carb-x-supports-mcmaster-universitys-larocidin-research",
+   "src": "BioWorld News",
+   "feed": "Antibiotic R&D (GARDP, CARB-X)",
+   "cat": "amr",
+   "date": "2026-12-11T08:00:00+00:00",
+   "summary": "CARB-X supports McMaster University’s larocidin research BioWorld News",
+   "domain": "bioworld.com",
+   "inhoud": 0,
+   "score": 2,
+   "gnews": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNDUxREp2aHRncTVHMG8yXzRmX0hVZE9QREE5NWVMMXhpZTJXSk1leXhoRDZtWXpNQ0pOWGNTbWVZM2t5cHI2RVhjMlJsbWltS1hIYm43bE1MV0hwZzR0cnkxUldneUVYV1cyb3VVRWVjOFlWd2xJcXVNbW56WVA1cFNIeWdkMVBCU3RYYjlCSnVjT3k2M1dXVnB4Smk?oc=5"
   },
   {
    "title": "Nigeria Has Family Planning Goals. Does It Have the Funding to Deliver It?",
@@ -8988,19 +9001,6 @@
    "gnews": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNa1AzRElGNnhpMm13MGlKX2pnWHlEVGNjVzF6N0dyQUNSTG9MeUdZYm1qM01TQ3B4WjhwM0hpbkhIWEhGOGlBaUFKWC1aRlZtc1hCUWdOQ19fd1ZoZ0xMZE1QUlRaZnlXWjA1aXljcDBVZERRWXFIZVVmZTdHU0tyM0xjOHlHS2RHMHgwWm04ZXR2Zw?oc=5"
   },
   {
-   "title": "Senate Health Committee Chair Calls for Boosted Funding and Stronger Accountability in Family Planning",
-   "url": "https://naltf.gov.ng/senate-health-committee-chair-calls-for-boosted-funding-and-stronger-accountability-in-family-planning/",
-   "src": "NALTF",
-   "feed": "SRHR news",
-   "cat": "srhr",
-   "date": "2026-12-04T15:21:07+00:00",
-   "summary": "Senate Health Committee Chair Calls for Boosted Funding and Stronger Accountability in Family Planning NALTF",
-   "domain": "naltf.gov.ng",
-   "inhoud": 0,
-   "score": 2,
-   "gnews": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTUs4Yl9kM0tLLTNWb2hVLUoxRTFfSmpoa0d4RXVlSmFnbTdINjlFd3NIUmphTGVKaWtPR3Job3pNU0RDTEZkckQ3QXRwVmd0cGNyUUxkbVYxLWNNOW9YZVhRRllqbGF2SVBnN24yRHlNUGx6aDRNd21RMUktd1RyZzZwTXhFM25RbU1rVEFXM3VXQ1lVQk5hQWpaVzl4NC1yRnZ0NGJ3a1BORXFCNFY2M3RNZnQzOGh0OVA3TUJDcnFvdw?oc=5"
-  },
-  {
    "title": "WHO confirms Namibia free of blinding eye disease Trachoma",
    "url": "https://economist.com.na/who-confirms-namibia-free-of-blinding-eye-disease-trachoma/",
    "src": "Namibia Economist",
@@ -9087,19 +9087,6 @@
     "scabie",
     "trachoma"
    ]
-  },
-  {
-   "title": "Distinct Leishmania infantum population found in northern Italy tegumentary cases",
-   "url": "https://bioengineer.org/distinct-leishmania-infantum-population-found-in-northern-italy-tegumentary-cases/",
-   "src": "Bioengineer.org",
-   "feed": "NTD news",
-   "cat": "ntd",
-   "date": "2026-12-03T21:32:18+00:00",
-   "summary": "Distinct Leishmania infantum population found in northern Italy tegumentary cases Bioengineer.org",
-   "domain": "bioengineer.org",
-   "inhoud": 0,
-   "score": -4,
-   "gnews": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRll5eThjZElmbDFOM1VSM0dlQlJTM1RWRHhsZXNKU3hGYllsdEw1cE5pM3pHVGxZVzlXZ2tGOW5PRkZQZndwWDFyS0RQQndmb2tiQktteXBxS1B6TTNpbUhFdDFaM1ZYOHE3cG1lUnNCTEFTRzBfVUE4bDFuVXNqNzEzQXNValVYcm1IdU1HMVpNX29CVmhScHA4bFlCb2dSM2RXUjg5cUJ0QQ?oc=5"
   },
   {
    "title": "Quick takes: Definition of measles death, plan to re-earn US measles elimination, CARB-X award for diarrhea drug",
@@ -9452,8 +9439,8 @@
    "gnews": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMjZpS3g3OHZkaXctdlNhYlo1UXdpWW1pcWRrYjA1NGZ2RVRHajA0ZHgyamZqNGVIVlphTEpUM3FoTDlYQXcwQVczMGxEZVVscFAtd0Q2MlB5SWIwVWJnWEQ4UmNLRU9zUHhXOEg4Q01ET2dBOTFyckxnbnlQQzRDSGNYcFJiLU5lZWI3RVFn?oc=5"
   },
   {
-   "title": "Painting our futures: Murals with a message",
-   "url": "https://www.unfpa.org/stories/painting-our-futures-murals-message",
+   "title": "“My arms are the only place where I feel she is safe”",
+   "url": "https://www.unfpa.org/stories/%E2%80%9Cmy-arms-are-only-place-where-i-feel-she-safe%E2%80%9D",
    "src": "UNFPA",
    "feed": "UNFPA",
    "cat": "srhr",
@@ -9464,8 +9451,8 @@
    "score": 3
   },
   {
-   "title": "“My arms are the only place where I feel she is safe”",
-   "url": "https://www.unfpa.org/stories/%E2%80%9Cmy-arms-are-only-place-where-i-feel-she-safe%E2%80%9D",
+   "title": "Painting our futures: Murals with a message",
+   "url": "https://www.unfpa.org/stories/painting-our-futures-murals-message",
    "src": "UNFPA",
    "feed": "UNFPA",
    "cat": "srhr",
