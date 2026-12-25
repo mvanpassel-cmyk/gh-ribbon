@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T01:18:37+00:00",
+ "generated": "2026-12-25T07:57:26+00:00",
  "feeds_ok": 62,
  "feeds_tot": 62,
  "status": {
@@ -25,7 +25,7 @@
    "cat": "who",
    "via": 1,
    "fallback": false,
-   "newest": "2026-12-24"
+   "newest": "2026-12-25"
   },
   "UN News Health": {
    "ok": true,
@@ -70,7 +70,7 @@
   },
   "CIDRAP Pandemic Influenza": {
    "ok": true,
-   "msg": "6 items (via kandidaat 2)",
+   "msg": "5 items (via kandidaat 2)",
    "cat": "promed",
    "via": 2,
    "fallback": true,
@@ -99,11 +99,11 @@
    "cat": "emerg",
    "via": 1,
    "fallback": false,
-   "newest": "2026-12-24"
+   "newest": "2026-12-25"
   },
   "ReliefWeb Health": {
    "ok": true,
-   "msg": "6 items (via kandidaat 2)",
+   "msg": "7 items (via kandidaat 2)",
    "cat": "emerg",
    "via": 2,
    "fallback": true,
@@ -124,7 +124,7 @@
    "cat": "global",
    "via": 1,
    "fallback": false,
-   "newest": "2026-12-24"
+   "newest": "2026-12-25"
   },
   "ECDC": {
    "ok": true,
@@ -182,7 +182,7 @@
    "via": 1,
    "fallback": false,
    "search": true,
-   "newest": "2026-12-25"
+   "newest": "2026-12-24"
   },
   "UNAIDS": {
    "ok": true,
@@ -378,7 +378,7 @@
    "via": 1,
    "fallback": false,
    "search": true,
-   "newest": "2026-12-23"
+   "newest": "2026-11-13"
   },
   "PABS / IGWG": {
    "ok": true,
@@ -387,7 +387,7 @@
    "via": 1,
    "fallback": false,
    "search": true,
-   "newest": "2026-12-24"
+   "newest": "2026-11-13"
   },
   "IHR amendments": {
    "ok": true,
@@ -406,7 +406,8 @@
    "via": 1,
    "fallback": false,
    "search": true,
-   "newest": "2026-11-25"
+   "newest": "2026-10-13",
+   "stale": true
   },
   "The Lancet": {
    "ok": true,
@@ -488,7 +489,7 @@
    "cat": "policy",
    "via": 1,
    "fallback": false,
-   "newest": "2026-12-24"
+   "newest": "2026-12-25"
   },
   "STAT News": {
    "ok": true,
@@ -526,12 +527,117 @@
  },
  "items": [
   {
+   "title": "Weight-loss drugs challenge Christmas habits",
+   "url": "https://www.rapporteur.com/news/weight-loss-drugs-challenge-christmas-habits/",
+   "src": "Rapporteur (ex-Euractiv)",
+   "feed": "Rapporteur (ex-Euractiv)",
+   "cat": "policy",
+   "date": "2026-12-25T05:00:29+00:00",
+   "summary": "Some consider skipping their injections. Others swear by a chia bowl before heading to the Christmas market",
+   "domain": "rapporteur.com",
+   "inhoud": 0,
+   "score": 5
+  },
+  {
+   "title": "12 children at risk of dying within hours as Gaza hospital generators lack fuel",
+   "url": "https://www.aa.com.tr/en/middle-east/12-children-at-risk-of-dying-within-hours-as-gaza-hospital-generators-lack-fuel/4170536",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-25T03:47:23+00:00",
+   "summary": "“The hospital administration had contacted the World Health Organization (WHO), UNICEF and other humanitarian organizations to secure fuel and ...",
+   "domain": "aa.com.tr",
+   "inhoud": 6,
+   "score": 6
+  },
+  {
+   "title": "Patients vaccinated against mpox experience milder illness",
+   "url": "https://www.cidrap.umn.edu/mpox/patients-vaccinated-against-mpox-experience-milder-illness",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-25T02:53:10+00:00",
+   "summary": "Currently, the CDC and World Health Organization do not recommend additional doses of Jynneos beyond the two-shot regimen for most people at high risk ...",
+   "domain": "cidrap.umn.edu",
+   "inhoud": 4,
+   "score": 10,
+   "topics": [
+    "mpox"
+   ]
+  },
+  {
+   "title": "At AIDS 2026, activists disrupt session led by PEPFAR official",
+   "url": "https://positivelyaware.com/articles/aids-2026-activists-disrupt-session-led-pepfar-official/",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2026-12-25T02:39:12+00:00",
+   "summary": "... Global Health Strategy.” (photo by Juan Michael Porter II). At AIDS 2026, activists disrupt session led by PEPFAR official. Protesters confront the ...",
+   "domain": "positivelyaware.com",
+   "inhoud": 10,
+   "score": 10,
+   "topics": [
+    "aids"
+   ]
+  },
+  {
+   "title": "We'll soon find out if banning social media boosts children's mental health",
+   "url": "https://www.newscientist.com/article/2602885-well-soon-find-out-if-banning-social-media-boosts-childrens-mental-health/",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2026-12-25T02:02:14+00:00",
+   "summary": "An acceleration in the rate of global warming, coupled with a super-sized El Niño, means 2027 is expected to smash temperature records. 4 min read ...",
+   "domain": "newscientist.com",
+   "inhoud": 4,
+   "score": 4
+  },
+  {
+   "title": "$2 billion committed to address eye care interventions",
+   "url": "https://www.healio.com/news/ophthalmology/20261223/2-billion-committed-to-address-eye-care-interventions",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2026-12-25T01:54:11+00:00",
+   "summary": "WHO aims to eliminate cataracts as a global health problem by 2045. Delegates from around the world agreed to commit more than $2 billion to ...",
+   "domain": "healio.com",
+   "inhoud": 5,
+   "score": 5
+  },
+  {
+   "title": "The 2027 Claims-Based Maternity Care Measure Framework",
+   "url": "https://policycentermmh.org/maternity-care-measures/",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2026-12-25T01:16:06+00:00",
+   "summary": "... global obstetric billing codes (such as 59400 and 59510) will officially ... The Policy Center for Maternal Mental Health and Healthy Moms Health ...",
+   "domain": "policycentermmh.org",
+   "inhoud": 4,
+   "score": 4
+  },
+  {
+   "title": "Canadian doctors release new guidelines for prevention of long COVID",
+   "url": "https://globalnews.ca/news/12206348/long-covid-guidelines-cmaj/",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-24T22:27:05+00:00",
+   "summary": "... health and CEO of Lakelands Public Health in Peterborough, said in a news release. The World Health Organization defines post-COVID-19 condition ...",
+   "domain": "globalnews.ca",
+   "inhoud": 8,
+   "score": 8,
+   "topics": [
+    "covid"
+   ]
+  },
+  {
    "title": "Global Fund cuts: Zim to set priorities",
    "url": "https://www.heraldonline.co.zw/global-fund-cuts-zim-to-set-priorities/",
    "src": "Herald.co.zw",
    "feed": "Gavi / Global Fund / CEPI",
    "cat": "global",
-   "date": "2026-12-25T00:00:39+00:00",
+   "date": "2026-12-24T22:02:57+00:00",
    "summary": "Global Fund cuts: Zim to set priorities Herald.co.zw",
    "domain": "heraldonline.co.zw",
    "inhoud": 0,
@@ -2189,21 +2295,6 @@
    ]
   },
   {
-   "title": "More than 70 quarantined in Swiss border city after measles outbreak",
-   "url": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-22T22:10:57+00:00",
-   "summary": "The World Health Organization (WHO) says at least 95 percent coverage with two vaccination doses is required to stop transmission and protect ...",
-   "domain": "aljazeera.com",
-   "inhoud": 12,
-   "score": 17,
-   "topics": [
-    "measle"
-   ]
-  },
-  {
    "title": "Khanna, Moolenaar, Tokuda Urge Trump Administration to Address Antibiotic Supply Chain ...",
    "url": "https://democrats-selectcommitteeontheccp.house.gov/media/press-releases/khanna-moolenaar-tokuda-urge-trump-administration-address-antibiotic-supply",
    "src": "Global Health",
@@ -2214,21 +2305,6 @@
    "domain": "democrats-selectcommitteeontheccp.house.gov",
    "inhoud": 4,
    "score": 7
-  },
-  {
-   "title": "Ebola in DR Congo: Rebuilding trust amid gaps in the international response",
-   "url": "https://www.doctorswithoutborders.org/latest/ebola-dr-congo-rebuilding-trust-amid-gaps-international-response",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-22T21:59:29+00:00",
-   "summary": "According to the World Health Organization (WHO), North Kivu now accounts for the highest number of new cases in the country. Nearly 1,400 people ...",
-   "domain": "doctorswithoutborders.org",
-   "inhoud": 6,
-   "score": 12,
-   "topics": [
-    "ebola"
-   ]
   },
   {
    "title": "CDC announces strategy to regain measles elimination status, but some say it doesn’t address the root cause",
@@ -2247,18 +2323,6 @@
     "measle"
    ],
    "lead": "https://www.npr.org/2026/12/23/nx-s1-6089087/cdc-unveils-plan-to-regain-measles-eliminations-status-in-the-u-s"
-  },
-  {
-   "title": "Global Respiratory Virus Activity: Weekly Update N° 609",
-   "url": "https://www.who.int/publications/m/item/global-respiratory-virus-activity--weekly-update-n--609",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-22T21:17:59+00:00",
-   "summary": "SARS-CoV-2 positivity also increased to around 10%. Influenza positivity continued to increase in the northern hemisphere temperate and subtropical ...",
-   "domain": "who.int",
-   "inhoud": 4,
-   "score": 11
   },
   {
    "title": "CDC warns mpox clade 1b is becoming predominant in US",
@@ -2686,14 +2750,13 @@
    "title": "Almost half of UTIs in elderly are caused by superbugs, study suggests",
    "url": "https://www.cidrap.umn.edu/antimicrobial-stewardship/almost-half-utis-elderly-are-caused-superbugs-study-suggests",
    "src": "CIDRAP",
-   "feed": "CIDRAP Public Health",
-   "cat": "promed",
+   "feed": "AMR policy & research",
+   "cat": "amr",
    "date": "2026-12-22T15:07:00+00:00",
    "summary": "Almost half of UTIs in elderly are caused by superbugs, study suggests CIDRAP",
    "domain": "cidrap.umn.edu",
-   "fallback": true,
    "inhoud": 4,
-   "score": 8,
+   "score": 9,
    "gnews": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdml2SXVlZWJ3dEFkR3ZXU1h3aE1DVXd5b1RFQVZVSW84amZfQ3hldkdSQ2k2Uk4zODMyRkd1eVo0b3pXQVNPU2RRM29leHJ3bzBNWVNXeGVTdXRyYUhHYXFsb3RIVnNURDg2VUVsdDZHUFc5MFgzOTByR29keFZWbGYwMWlhT3l6Tm9QY1BRU05UZG05UjVFSmxwdmZrRUM2MHFrNm1mYTBQQXVIb3NxVUowRQ?oc=5"
   },
   {
@@ -3117,18 +3180,6 @@
    "score": 14
   },
   {
-   "title": "Noncommunicable Diseases and Injuries - Global Health: Science and Practice",
-   "url": "https://ghspjournal.org/index.php/ghsp/catalog/category/ncd",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-22T10:47:09+00:00",
-   "summary": "GHSP publishes evidence on NCD prevention, management, and health system approaches that address this rising global health challenge. Explore the ...",
-   "domain": "ghspjournal.org",
-   "inhoud": 6,
-   "score": 6
-  },
-  {
    "title": "The De Facto American Access to the WHO; The U.S. Back in the Room in IHR Talks, Objects References to Equitable Access to Medical Products",
    "url": "https://newsletter.genevahealthfiles.com/the-de-facto-american-access-to-the-who-the-u-s-back-in-the-room-in-ihr-talks-objects-references-to-equitable-access-to-medical-products/",
    "src": "Geneva Health Files",
@@ -3330,18 +3381,6 @@
    "score": -5
   },
   {
-   "title": "PEAC 113. Global Health and Conflict -",
-   "url": "https://catalog.swarthmore.edu/preview_course_nopop.php?catoid=32&coid=112811",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-22T09:12:03+00:00",
-   "summary": "Sub-themes include international aid, health infrastructures, global health interventions, public health emergency policymaking, the role of doctors ...",
-   "domain": "catalog.swarthmore.edu",
-   "inhoud": 10,
-   "score": 13
-  },
-  {
    "title": "NJ attorney general, multistate coalition win court ruling protecting federal family planning funding",
    "url": "https://wrnjradio.com/nj-attorney-general-multistate-coalition-win-court-ruling-protecting-federal-family-planning-funding/",
    "src": "WRNJ Radio",
@@ -3515,18 +3554,6 @@
    "outlets": 10
   },
   {
-   "title": "Innovation Exchange with mike Reid",
-   "url": "https://globalhealthsciences.ucsf.edu/event/innovation-exchange-with-mike-reid/",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-22T00:58:32+00:00",
-   "summary": "Reid will briefly introduce the Lancet Global Health Commission on AI and HIV, which he chairs, and its focus on responsible, equitable AI adoption.",
-   "domain": "globalhealthsciences.ucsf.edu",
-   "inhoud": 4,
-   "score": 7
-  },
-  {
    "title": "Federal judge blocks new Title X family planning funding conditions",
    "url": "https://www.wabi.tv/2026/12/22/federal-judge-blocks-new-title-x-family-planning-funding-conditions/",
    "src": "WABI",
@@ -3695,18 +3722,6 @@
    "score": -1,
    "gnews": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbVZ1aXRwbjdKUFFhSHhhbGQwdXY1bUlTNGVOQ1p6cWlMcExIVEZTQmRBNkRyUzZpZ3NsV2lsc0xvR0tqMWlXU1pQTGUtdXFYTnpCNXRieVc1YlNsbFplNjVzZVpBNWZOZU5VaDl4QnQ0TnZYdlRwOWZkUEttdG1GOWxtUXdJbmVPYndSWWZqMk8tZjg?oc=5",
    "lead": "https://voz.us/en/politics/261222/1001511/federal-judge-blocks-trump-s-restrictions-on-funding-for-family-planning-and-contraceptive.html"
-  },
-  {
-   "title": "Best of 2026: A Year of Global Health News",
-   "url": "https://www.thinkglobalhealth.org/article/best-of-2026-a-year-of-global-health-news",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-21T22:17:05+00:00",
-   "summary": "Global health saw both setbacks and successes in 2026. Deadly new disease outbreaks—like Ebola Bundibugyo virus in central Africa—tore through ...",
-   "domain": "thinkglobalhealth.org",
-   "inhoud": 5,
-   "score": 11
   },
   {
    "title": "Family planning grants under Title X can’t hinge on Trump administration priorities, judge rules",
@@ -5434,6 +5449,21 @@
    "score": 5
   },
   {
+   "title": "Latin America and the Caribbean advance integrated HIV services, with communities as key partners",
+   "url": "http://www.unaids.org/en/resources/presscentre/featurestories/2026/december/20261218_LAC_integration_project",
+   "src": "UNAIDS",
+   "feed": "UNAIDS",
+   "cat": "global",
+   "date": "2026-12-18T17:24:23+00:00",
+   "summary": "Latin America and the Caribbean advance integrated HIV services, with communities as key partners A new two-year project is bringing HIV services closer to the people who need them by weaving them into primary health care. Imberss Fri, 12/18/2026 - 18:24 Story type Feature Story Add this gallery to ",
+   "domain": "unaids.org",
+   "inhoud": 4,
+   "score": 7,
+   "topics": [
+    "hiv"
+   ]
+  },
+  {
    "title": "England’s vaccine gap hits deprived areas hardest, first official report shows",
    "url": "http://www.bmj.com/content/395/bmj-2026-101786.short?rss=1",
    "src": "BMJ",
@@ -6013,21 +6043,6 @@
    "score": 5
   },
   {
-   "title": "Latin America and the Caribbean advance integrated HIV services, with communities as key partners",
-   "url": "http://www.unaids.org/en/resources/presscentre/featurestories/2026/december/20261218_LAC_integration_project",
-   "src": "UNAIDS",
-   "feed": "UNAIDS",
-   "cat": "global",
-   "date": "2026-12-18T08:00:00+00:00",
-   "summary": "Latin America and the Caribbean advance integrated HIV services, with communities as key partners A new two-year project is bringing HIV services closer to the people who need them by weaving them into primary health care. Imberss Fri, 12/18/2026 - 18:24 Story type Feature Story Add this gallery to ",
-   "domain": "unaids.org",
-   "inhoud": 4,
-   "score": 12,
-   "topics": [
-    "hiv"
-   ]
-  },
-  {
    "title": "Study uncovers new mechanism driving drug-resistant epilepsy",
    "url": "https://www.news-medical.net/news/20261217/Study-uncovers-new-mechanism-driving-drug-resistant-epilepsy.aspx",
    "src": "News-Medical",
@@ -6066,16 +6081,16 @@
   },
   {
    "title": "Commission provides additional €3.4 million to World Health Organization to tackle Ebola and strengthen preparedness for future outbreaks",
-   "url": "https://www.eureporter.co/health/ebola/2026/12/21/commission-provides-additional-e3-4-million-to-world-health-organization-to-tackle-ebola-and-strengthen-preparedness-for-future-outbreaks/",
-   "src": "EU Reporter",
+   "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/commission-provides-additional-eur34-million-world-health-organization-tackle-ebola-and-strengthen-2026-12-18_en",
+   "src": "European Civil Protection and Humanitarian Aid Operations",
    "feed": "EU health policy",
    "cat": "eu",
    "date": "2026-12-18T00:00:00+00:00",
-   "summary": "Commission provides additional €3.4 million to World Health Organization to tackle Ebola and strengthen preparedness for future outbreaks EU Reporter",
-   "domain": "eureporter.co",
-   "inhoud": 10,
+   "summary": "Commission provides additional €3.4 million to World Health Organization to tackle Ebola and strengthen preparedness for future outbreaks European Civil Protection and Humanitarian Aid Operations",
+   "domain": "civil-protection-humanitarian-aid.ec.europa.eu",
+   "inhoud": 14,
    "score": 21,
-   "gnews": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNUUJ0MHlQb2tDX3pBZWZjX1diT0VGcWk5QXNEZUNidzFKZFNILTRvWFdLMUFXMHZQODh3OTY4U2M0UEhMNUU5SFVKQ2tWUEM0QXJLTHV0TzFKVTVWTk5pOHB0WmZXSGtiOHNLX1QzV1ZNdExDQWFYaDRWWFk0QmJsbGlhRDI0VFlFaFMwUXN1bzMtN05wOVpodWYzWGJwZUxkOElfNGd1ckpWUFdvVUZENGluOTRtNjBfQWZNdXJOY3VkandvbnR6M25aZGt1d2J0U1FXMWxZUEp0RHcyVDhESHZ1d1BYZFRYYldUWUp0UzNOUk80X0xORGFVZUVOWjNZczctRWtPMWl5UTN0Z2psU1EtYmpNUG8?oc=5",
+   "gnews": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOZXZmVHMxb3BIakJCWWJZdV9oX19BR280MHo3MnZrUG42SlhfWkREanpWdmpwRl9TNlU2ZnRhZTBWd2JKODZwOHlESVF0Q1JPV1NRLVdxc1JUMWliSHIxYnlkM09GRlZHZlEyVk9YcEVkLVlZNnV4aGdGSnlCcGc5SlM3bE9LRGU5SEdRa1ZlMWtXdUlYS2lmWkViMWxnNFpGelcyNm5WU2hsWmt4aWdxTEFuY1hhYTE0Z3NReWx5QklEYWdJMDN1eEktTGNJSEh2R3FBN1J0bmJHa1NjdnphVHY3Y1laeVdMTXY3S3FTb1pPRkt1ZnZWOUlzUmlsb3hJSlF6TGdTNV9VSHkwYkVmZzFxOA?oc=5",
    "topics": [
     "ebola"
    ]
@@ -7449,6 +7464,30 @@
    "gnews": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE80LUtQMGFoSnVaQ3FTWGFNNUhKcE5iV1J5RThoY0ZTNk1ybEY2ZHJSOWhwX2tVUjRRTE93WnpEMnFvTGpRbFhaQzcweHh2V2FJWVBfUU8xSQ?oc=5"
   },
   {
+   "title": "Interim Global Health Reform Blueprint Faces Test Over Shifting Power to Countries",
+   "url": "https://healthpolicy-watch.news/global-health-reform-faces-test/",
+   "src": "Health Policy Watch",
+   "feed": "Health Policy Watch",
+   "cat": "policy",
+   "date": "2026-12-16T16:29:05+00:00",
+   "summary": "Barred from recommending mergers, a WHO-hosted task force has tabled preliminary global health reform options – drawing scrutiny from civil society organisations and the Accra Reset coalition over whether the proposals go beyond coordination at the margins. Global health reform is entering a decisiv",
+   "domain": "healthpolicy-watch.news",
+   "inhoud": 15,
+   "score": 19
+  },
+  {
+   "title": "Institutional Response to Recent Petitions, Anonymous Correspondence and Allegations Concerning Africa CDC",
+   "url": "https://africacdc.org/news-item/institutional-response-to-recent-petitions-anonymous-correspondence-and-allegations-concerning-africa-cdc/",
+   "src": "Africa CDC",
+   "feed": "Africa CDC",
+   "cat": "global",
+   "date": "2026-12-16T15:50:49+00:00",
+   "summary": "December 16, 2026 1. Introduction Africa CDC is guided by the principles of transparency, accountability, integrity, good governance and respect for the rule of law in the discharge of its continental public health mandate. These principles underpin the institution’s responsibilities to the African ",
+   "domain": "africacdc.org",
+   "inhoud": 6,
+   "score": 9
+  },
+  {
    "title": "Basilea Pharmaceutica and CARB-X sign five-year framework to co-support up to five antibiotic projects",
    "url": "https://allsci.com/news/licensing-and-partnerships/antibiotic-research-basilea-pharmaceutica-and/",
    "src": "AllSci",
@@ -8003,19 +8042,6 @@
    "inhoud": 0,
    "score": 2,
    "gnews": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMEVtZmhISGRNT3BQX2RjdXFMZVk0d3dKckVvRlJxeGVPcDQ1ekNiU0RDUjIzOEN2UWttYnU1dER4M0JnaEYtR3Ywc2F2M09vLTFSSklBejYybVltaDRBX1NjcTVPUW1OQi1rRjVyd2xQczlFMGRqS1dreDZ3UUxYY3FmbmdFYUtxSk9MRFBfX1pmMzJDbDdNa3JQeE1tbXNEbXFZcHJRSGZLdzMtWmpET3VyUThsWVIxb3U0Tl90SHpBRTBCZzh3TFFzaEhjeHh5MFZIOHBhQQ?oc=5"
-  },
-  {
-   "title": "CDC identifies four superbugs that are becoming particularly difficult for doctors",
-   "url": "https://latination.com/drug-resistant-superbugs-four-major-threats-americans",
-   "src": "https://latination.com/",
-   "feed": "AMR policy & research",
-   "cat": "amr",
-   "date": "2026-12-12T19:03:03+00:00",
-   "summary": "CDC identifies four superbugs that are becoming particularly difficult for doctors https://latination.com/",
-   "domain": "latination.com",
-   "inhoud": 4,
-   "score": 6,
-   "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQY0ZmeEl3V2stajNOY2dlc2FsTURocU1kMVVTVEpzRzlwLTduRG5IcEd2b0dZemxxVWNSSVdIazloWHVtMkNzdDFKQS1tVVoyckFBalR2N0czSWExOUFQYmx3dk11LUpxUGhudDFmbFViX016S2twRzR3Q3NWSmc3RFVn?oc=5"
   },
   {
    "title": "Health economist urges increased funding for family planning services",
@@ -9494,18 +9520,6 @@
    "gnews": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FTlhHVHdneEJNNjRMX1pDZTdaWm1yVUR1bjhNeVZ3SDlydkM4UGlYbUlHd1dpNF95X05OeG9hSVhNTEtyYTJINER2a0dQVVlYQmc?oc=5"
   },
   {
-   "title": "Experts warn against risks of direct-to-consumer antimicrobial kits",
-   "url": "https://www.news-medical.net/news/20261124/Experts-warn-against-risks-of-direct-to-consumer-antimicrobial-kits.aspx",
-   "src": "AMR Industry / news",
-   "feed": "AMR Industry / news",
-   "cat": "amr",
-   "date": "2026-11-25T02:24:18+00:00",
-   "summary": "Sometimes, inspiration can spark from interesting places. For Wesley Kufel, clinical professor of pharmacy practice at the School of Pharmacy and Pharmaceutical Sciences, a call to action didn't start in his lab, but from a pitch for an \"urgent care at home\" antimicrobial kit that caught his attenti",
-   "domain": "news-medical.net",
-   "inhoud": 0,
-   "score": -1
-  },
-  {
    "title": "Qatar highlights global health security readiness as WHO dialogue advances",
    "url": "https://www.gulf-times.com/article/738953/opinion/qatar-highlights-global-health-security-readiness-as-who-dialogue-advances",
    "src": "Gulf Times",
@@ -9992,19 +10006,6 @@
     }
    ],
    "outlets": 2
-  },
-  {
-   "title": "WHO: 63 countries have eliminated at least one neglected tropical disease",
-   "url": "https://3news.com/health/who-63-countries-eliminate-neglected-tropical-disease",
-   "src": "3News",
-   "feed": "WHO NTDs",
-   "cat": "ntd",
-   "date": "2026-11-10T07:28:16+00:00",
-   "summary": "WHO: 63 countries have eliminated at least one neglected tropical disease 3News",
-   "domain": "3news.com",
-   "inhoud": 2,
-   "score": 5,
-   "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVDZVSUpaZF9QdV9ibUo1c0NBWllINnZzZ0hsSkNGZGw4aTgwZDlCMHluTzVLenlLVkNHUEhzVFVxdS1YVDhOREl5UjY5N013TDhGbmJYaUNDZWEwMmVuY0VVVTdCTk9sYWNrc0dzTjlqR092ZEcyUjF4d09Vd2dQVElzYzM?oc=5"
   },
   {
    "title": "Oman Elected as Vice-Chair of Bureau of WHO Intergovernmental Working Group on Pandemic Agreement",
