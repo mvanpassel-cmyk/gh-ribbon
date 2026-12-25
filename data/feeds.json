@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T20:52:54+00:00",
+ "generated": "2026-12-25T01:18:37+00:00",
  "feeds_ok": 62,
  "feeds_tot": 62,
  "status": {
@@ -103,11 +103,11 @@
   },
   "ReliefWeb Health": {
    "ok": true,
-   "msg": "9 items (via kandidaat 2)",
+   "msg": "6 items (via kandidaat 2)",
    "cat": "emerg",
    "via": 2,
    "fallback": true,
-   "newest": "2026-12-23",
+   "newest": "2026-12-24",
    "errors": "[1] ValueError: geen RELIEFWEB_APPNAME"
   },
   "MSF": {
@@ -182,16 +182,15 @@
    "via": 1,
    "fallback": false,
    "search": true,
-   "newest": "2026-12-22"
+   "newest": "2026-12-25"
   },
   "UNAIDS": {
    "ok": true,
-   "msg": "8 items (via kandidaat 2)",
+   "msg": "10 items",
    "cat": "global",
-   "via": 2,
-   "fallback": true,
-   "newest": "2026-12-23",
-   "errors": "[1] HTTPError: HTTP Error 403: Forbidden"
+   "via": 1,
+   "fallback": false,
+   "newest": "2026-12-18"
   },
   "Lancet Countdown": {
    "ok": true,
@@ -254,11 +253,11 @@
   },
   "Council of the EU (health)": {
    "ok": true,
-   "msg": "4 items",
+   "msg": "5 items",
    "cat": "eu",
    "via": 1,
    "fallback": true,
-   "newest": "2026-12-20"
+   "newest": "2026-12-24"
   },
   "Rijksoverheid VWS": {
    "ok": true,
@@ -270,13 +269,11 @@
   },
   "RIVM": {
    "ok": true,
-   "msg": "8 items (via kandidaat 2)",
+   "msg": "12 items",
    "cat": "eu",
-   "via": 2,
-   "fallback": true,
-   "newest": "2026-08-26",
-   "stale": true,
-   "errors": "[1] URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "via": 1,
+   "fallback": false,
+   "newest": "2026-12-14"
   },
   "CIDRAP Stewardship": {
    "ok": true,
@@ -320,7 +317,7 @@
    "via": 1,
    "fallback": false,
    "search": true,
-   "newest": "2026-12-16"
+   "newest": "2026-12-17"
   },
   "ReAct": {
    "ok": true,
@@ -381,7 +378,7 @@
    "via": 1,
    "fallback": false,
    "search": true,
-   "newest": "2026-11-13"
+   "newest": "2026-12-23"
   },
   "PABS / IGWG": {
    "ok": true,
@@ -529,6 +526,46 @@
  },
  "items": [
   {
+   "title": "Global Fund cuts: Zim to set priorities",
+   "url": "https://www.heraldonline.co.zw/global-fund-cuts-zim-to-set-priorities/",
+   "src": "Herald.co.zw",
+   "feed": "Gavi / Global Fund / CEPI",
+   "cat": "global",
+   "date": "2026-12-25T00:00:39+00:00",
+   "summary": "Global Fund cuts: Zim to set priorities Herald.co.zw",
+   "domain": "heraldonline.co.zw",
+   "inhoud": 0,
+   "score": 3,
+   "gnews": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5FVTZTZnRCdkVZYngyRkRoR09udDFKeFVzTVcwN19HYW9ISzBJM3dTUzlRTEdaUng4aE9kNG01d0FRRFFsQjRHRThUNXZSWmtJQTM1OUh3NmJfN1hpQ1MwTEFKdlN4Qjl0N19mbmFyYTltSmZOTnlaVWhn?oc=5"
+  },
+  {
+   "title": "Science Talk: What Do Drought and Flooding Have to Do with HIV Prevention and Care?",
+   "url": "https://unu.edu/inweh/event/science-talk-what-do-drought-and-flooding-have-do-hiv-prevention-and-care",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2026-12-24T20:16:33+00:00",
+   "summary": "Carmen Logie, Full Professor and Tier 1 Canada Research Chair in Social and Environmental Justice for Global Health Equity at the Factor-Inwentash ...",
+   "domain": "unu.edu",
+   "inhoud": 9,
+   "score": 12,
+   "topics": [
+    "hiv"
+   ]
+  },
+  {
+   "title": "The Perception of Air Quality and Community Resilience Towards Air Pollution Issues in the ...",
+   "url": "https://www.vitalstrategies.org/resources/the-perception-of-air-quality-and-community-resilience-towards-air-pollution-issues-in-the-province-of-dki-jakarta/",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2026-12-24T19:54:28+00:00",
+   "summary": "5 concentration levels exceeded the World Health Organization's air quality guidelines. The study—which also includes evaluation of current community- ...",
+   "domain": "vitalstrategies.org",
+   "inhoud": 13,
+   "score": 13
+  },
+  {
    "title": "Why some infections spark outbreaks",
    "url": "https://www.science.org/doi/10.1126/science.aen7008",
    "src": "WHO Alert",
@@ -551,6 +588,21 @@
    "domain": "middleeasteye.net",
    "inhoud": 4,
    "score": 4
+  },
+  {
+   "title": "WHO says Chinese authorities reported no epidemiological links between MERS cases",
+   "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/who-says-chinese-authorities-reported-no-epidemiological-links-between-mers-2026-12-24/",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2026-12-24T19:06:56+00:00",
+   "summary": "... , but ​that the source of ⁠infection is still ​under investigation, the World ​ Health Organization said on Thursday.",
+   "domain": "reuters.com",
+   "inhoud": 8,
+   "score": 13,
+   "topics": [
+    "mers"
+   ]
   },
   {
    "title": "STAT+: AI chatbots can give safe medical advice — until they get pushback",
@@ -644,6 +696,21 @@
    "score": -1
   },
   {
+   "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
+   "url": "https://www.knkx.org/2026-12-24/taliban-just-ousted-female-polio-vaccinators-one-womans-reaction-i-wept-for-days",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-24T16:30:21+00:00",
+   "summary": "Not one to give up easily, ZH pursued vocational courses and odd jobs from home, till she found work with the World Health Organization -backed polio ...",
+   "domain": "knkx.org",
+   "inhoud": 4,
+   "score": 4,
+   "topics": [
+    "polio"
+   ]
+  },
+  {
    "title": "Public health officials warn RFK Jr. could undermine CDC's measles plan",
    "url": "https://thehill.com/policy/healthcare/6299836-public-health-officials-support-framework/",
    "src": "Global Health",
@@ -676,6 +743,20 @@
    ]
   },
   {
+   "title": "Monitoring, Evaluation, Research and Learning (MERL) Lead",
+   "url": "https://reliefweb.int/job/4244405/monitoring-evaluation-research-and-learning-merl-lead",
+   "src": "ReliefWeb",
+   "feed": "ReliefWeb Health",
+   "cat": "emerg",
+   "date": "2026-12-24T14:36:30+00:00",
+   "summary": "Monitoring, Evaluation, Research and Learning (MERL) Lead ReliefWeb",
+   "domain": "reliefweb.int",
+   "fallback": true,
+   "inhoud": -20,
+   "score": -16,
+   "gnews": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLTVxX2NzdWZCbjV3RmJwci1kZWZjbFZHd0s2MnZ3VnhwNXctT0VXYUE2VXNiRE5qS0lhNV9MU3lySEcxNUJXLW9nUkM2ZkNvNzFsVU9iNEVIY01lc0dVSFRNcjk3TmJTMEZfVmhrVkZpbHd1UzMxaUZGWGwwM2xHRkNGRzFHWXgxSEdMWTJrWGU?oc=5"
+  },
+  {
    "title": "Attorney General Raoul Secures Victory Protecting Title X Family Planning Funding",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQT3NvMnhtZjE4NktNQWpWcmxYQ0FRQUYydXVfTEZxX01xRllBTWs2VDFKZ1JCMktuR0FmYUJlb05vN1dIU0N6M0E0RzdNaTFVVU1ZTGQ1aDFYV1l1UFhTYzNmdnJ1QW9nTjVyc0FZdC1faDA1Q2w3S1lYWEhGT0R5VUlmQkhlSVRiUDlQZU5KRzU4OVNPRkZDdmtZR0RUWU1fcEZxdDdhNE4xMUFFajhUZV9rN2gwNkt2a0xWU3FNOXFiU2huQWpNbGVGdGk?oc=5",
    "src": "RiverBender.com",
@@ -686,7 +767,7 @@
    "domain": "riverbender.com",
    "inhoud": 0,
    "score": 2,
-   "lead": "https://voz.us/en/politics/261222/1001511/federal-judge-blocks-trump-s-restrictions-on-funding-for-family-planning-and-contraceptive.html"
+   "lead": "https://wrnjradio.com/nj-attorney-general-multistate-coalition-win-court-ruling-protecting-federal-family-planning-funding/"
   },
   {
    "title": "Dutch court bans sales of Meta smartglasses",
@@ -703,6 +784,20 @@
    "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVjFaZEgxdFk1bEVwV1QxRUZvbk1ETlZHdzJRdW1FN0o4SlZIVW1ZTk90S3d3aDBCNWhKQk5NaEVLYzZQRVlaeVdTQ285akRkTFhweEluR2VUWjBzZFFBMDFrNTltTW04U2pnY0ViZ1lwaUpJSHpzVjJfVVpYVlZVTmhn?oc=5"
   },
   {
+   "title": "European leaders call for full Ukraine ceasefire over holiday period",
+   "url": "https://www.politico.eu/article/european-leaders-call-for-full-ukraine-ceasefire-over-holiday-period/",
+   "src": "POLITICO.eu",
+   "feed": "Politico EU Health",
+   "cat": "policy",
+   "date": "2026-12-24T13:21:00+00:00",
+   "summary": "European leaders call for full Ukraine ceasefire over holiday period POLITICO.eu",
+   "domain": "politico.eu",
+   "fallback": true,
+   "inhoud": 0,
+   "score": 4,
+   "gnews": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbmxFNGh1LWZGSkFMeV9aNmYwUElfdEx2ejV3cFVjMTZCQjNDc3RHTkJFb0FzYWR3b3EzV0pNVjFLN25Uc2ltTmdFSE9Pb0IyY1czTFV4ekhkMWd2VVNydV82Y2U2b0FIRGIzQVpzMkhtXzRqSWU1aVJDQ0NJdlE0RDI5dWxQZXZKRW1iYk5fUEp0em5OSHB0bTlBVVVwWklCV0ZZ?oc=5"
+  },
+  {
    "title": "Slow medical evacuations from Gaza leave many Palestinians at risk of dying",
    "url": "https://www.ft.com/content/1b9fa522-e82d-42f0-9f30-b1a7dd3dd05c?syn-25a6b1a6=1",
    "src": "WHO Alert",
@@ -713,6 +808,20 @@
    "domain": "ft.com",
    "inhoud": 4,
    "score": 9
+  },
+  {
+   "title": "Adjoint au coordinateur général en charge des programmes (F/H) - République Démocratique du Congo",
+   "url": "https://reliefweb.int/job/4244393/adjoint-au-coordinateur-general-en-charge-des-programmes-fh-republique-democratique-du-congo",
+   "src": "ReliefWeb",
+   "feed": "ReliefWeb Health",
+   "cat": "emerg",
+   "date": "2026-12-24T12:29:54+00:00",
+   "summary": "Adjoint au coordinateur général en charge des programmes (F/H) - République Démocratique du Congo ReliefWeb",
+   "domain": "reliefweb.int",
+   "fallback": true,
+   "inhoud": -20,
+   "score": -16,
+   "gnews": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMlNBQ1pWSnlqYjBkM2Q1Z2VUOXBJWVlwMjcwanlqeHhaN01sMmJQMGdLOGFhNjFIYnVRTDZkQ2p3eFpnRHhGa2hfbXJfRVNnMDRSVnVIdkU5M09GMURCbDNUZ2x0bDhOaHhtaV9xd1NnMy1wY1EzaHNOeHRyTnc2MG9ham9BRnh4bUYzT0xmS0ozY2xsLTN2Y19veHR6SGIyYTVKNlpyZHA3RFBDMXNpLXF2NjNYZG5ESGpFbHlwME1uX3Ft?oc=5"
   },
   {
    "title": "Mental health support for British nationals in Mauritius - GOV.UK",
@@ -809,21 +918,6 @@
    "score": 15,
    "topics": [
     "ebola"
-   ]
-  },
-  {
-   "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
-   "url": "https://www.knkx.org/2026-12-24/taliban-just-ousted-female-polio-vaccinators-one-womans-reaction-i-wept-for-days",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-24T11:01:21+00:00",
-   "summary": "Not one to give up easily, ZH pursued vocational courses and odd jobs from home, till she found work with the World Health Organization -backed polio ...",
-   "domain": "knkx.org",
-   "inhoud": 4,
-   "score": 7,
-   "topics": [
-    "polio"
    ]
   },
   {
@@ -1527,6 +1621,19 @@
    "outlets": 5
   },
   {
+   "title": "Health: WHO chief urges countries to complete pandemic agree",
+   "url": "https://www.newvision.co.ug/category/health/who-chief-urges-countries-to-complete-pandemi-NV_230419_122026",
+   "src": "NewVision.co.ug",
+   "feed": "Pandemic Agreement",
+   "cat": "pandemic",
+   "date": "2026-12-23T13:00:05+00:00",
+   "summary": "Health: WHO chief urges countries to complete pandemic agree NewVision.co.ug",
+   "domain": "newvision.co.ug",
+   "inhoud": 2,
+   "score": 6,
+   "gnews": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNGFJQ1FRajUyUk9mYU00TW90N0QzNm5uN3RwMkhBUTRTei1OTGF1Ui1HTV9wUmRBNUhWOVg1V3VNZXlZRlY2MW1qcWFiemQ4QXlJRVc2ck1wV0JnMjM5bmVwMlBuWTR2MkVtOHVpUERvbUY2MmViQVFQajVFdFBDNVVjMGRnSVdJakZVWkwta0xWRjRZRVRzbFNUTUN2bHhsaThVTkZ1ZzJ5QQ?oc=5"
+  },
+  {
    "title": "The Pandemic Treaty Has No Engine Yet, and Bird Flu Isn’t Waiting",
    "url": "https://www.geneonline.com/the-pandemic-treaty-has-no-engine-yet-and-bird-flu-isnt-waiting/",
    "src": "GeneOnline",
@@ -1556,6 +1663,20 @@
    "topics": [
     "tuberculosi"
    ]
+  },
+  {
+   "title": "HEAD OF PEOPLE SAFEGUARDING AND INCLUSION(RE-ADVERTISEMENT)",
+   "url": "https://reliefweb.int/job/4244239/head-people-safeguarding-and-inclusionre-advertisement",
+   "src": "ReliefWeb",
+   "feed": "ReliefWeb Health",
+   "cat": "emerg",
+   "date": "2026-12-23T12:02:10+00:00",
+   "summary": "HEAD OF PEOPLE SAFEGUARDING AND INCLUSION(RE-ADVERTISEMENT) ReliefWeb",
+   "domain": "reliefweb.int",
+   "fallback": true,
+   "inhoud": -20,
+   "score": -16,
+   "gnews": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRk1DVEhLQ0tGY25VNWR4dXFVbjBBeWM4UXBjNlJWcW44TXFlMGJZaGtSS3FTTktfeEZaWEZTelBZTXhKbHVqTUV1b3dDM1FUNDZXZnZUQkZ2anRiQnVuR1NKdXl6aXZ4alVOd0g1bDhyQTJmbUo5NFJMeWV5OUZQV2I0S3NmX2NxaU1ySm5hQWFYQQ?oc=5"
   },
   {
    "title": "Logistics coordinator (F/M) - Yemen",
@@ -1626,6 +1747,20 @@
    "inhoud": 0,
    "score": 4,
    "gnews": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNjFNVjcxY0ZZOVJ4Y293bUF5MWNmZ1E3eVBzT2ZKMExJbnBFZ0d3ZDBfNDFwWHVvbS1yTmd5eDBMSGFrN1Q5VW5GemFJdnJyUmhDbERFOU53ekhaZkF2cnozWlhIZHFUZFIwSC10Q2RqOTdlRTcxRzlJLWJBSVR6RmdjVHZsUlBmRWh0Q2s0SWp1MjVyQVE?oc=5"
+  },
+  {
+   "title": "Responsable de Programme ECHO - Tchad",
+   "url": "https://reliefweb.int/job/4244218/responsable-de-programme-echo-tchad",
+   "src": "ReliefWeb",
+   "feed": "ReliefWeb Health",
+   "cat": "emerg",
+   "date": "2026-12-23T10:50:13+00:00",
+   "summary": "Responsable de Programme ECHO - Tchad ReliefWeb",
+   "domain": "reliefweb.int",
+   "fallback": true,
+   "inhoud": -20,
+   "score": -16,
+   "gnews": "https://news.google.com/rss/articles/CBMieEFVX3lxTE90RURaeUd4N0VKMGhKcXFKMDBYVGdaOVdEWDJZMm0yN3lNZEROMHc1aXdKQUl2U2JTYTNJN1RSM3JabkQzQ3hxNVVQY3hWNUpybzlrYTdaSHNQZ0dvM2dMb09DeVFYVUk2dGNoanpqaVVpdDhnWEFOZQ?oc=5"
   },
   {
    "title": "Mental Health and PsychoSocial Support Manager - Emergency Roster position",
@@ -1913,7 +2048,7 @@
    "inhoud": 0,
    "score": 2,
    "gnews": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc1JDLVNEWG9DcXpkQWRkaHNSWGhkTWxSS252Sm9oRm55RTlsVlNhMkZ0ZkpwUTZIWVp0V3BFaGlzT01xd3VRczVrZXIweXM4TXhfS1hQYzRKQW5nMVhId3hfQUFJRU52Uk8wMjhfeG5QNWF6c3lFcXE0VjhpaHZ0QVFBM0JZSDFaaXBiWFpnQ0hVdC1PaUYxM29aTmxrdlhMZHc?oc=5",
-   "lead": "https://voz.us/en/politics/261222/1001511/federal-judge-blocks-trump-s-restrictions-on-funding-for-family-planning-and-contraceptive.html"
+   "lead": "https://wrnjradio.com/nj-attorney-general-multistate-coalition-win-court-ruling-protecting-federal-family-planning-funding/"
   },
   {
    "title": "Kenya Ends Ebola Outbreak as Africa CDC Commends Response",
@@ -3216,9 +3351,31 @@
    "summary": "NJ attorney general, multistate coalition win court ruling protecting federal family planning funding WRNJ Radio",
    "domain": "wrnjradio.com",
    "inhoud": 0,
-   "score": 2,
+   "score": 3,
    "gnews": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQckQzRWVEMXJHWjJ1S3RFcy1lX1ptVlJDLXNRZ2FObUUtaFZEZHRiTGNkZ0tXd2VGeElEMC1GWkNjNk9oQkFrSWk0M3phMHZqbzhZdUVJOV8teEZtWFJsbXJuTWJBek1KaWd4Vjc5elZ6eC1ob0plMG1SNWxReU1nLTZtTGlvOFZnNWtJTm5pNVRZbUJFVVZXU09VYTdlR014UDcwbnN3dUJ4cy16cUk5NGpRbWRsa2ZraGRwSFRhS1U?oc=5",
-   "lead": "https://voz.us/en/politics/261222/1001511/federal-judge-blocks-trump-s-restrictions-on-funding-for-family-planning-and-contraceptive.html"
+   "also": [
+    {
+     "src": "Red Lake Nation News",
+     "title": "Attorney General Ellison secures victory protecting Title X family planning services",
+     "url": "https://www.redlakenationnews.com/story/2026/12/22/news/attorney-general-ellison-secures-victory-protecting-title-x-family-planning-services/144905.html"
+    },
+    {
+     "src": "Brooklyn Eagle",
+     "title": "Attorney General James wins Title X family planning funding case",
+     "url": "https://brooklyneagle.com/436981/attorney-general-james-wins-title-x-family-planning-funding-case/"
+    },
+    {
+     "src": "Hudson Valley Press",
+     "title": "AG Letitia James Protects Title X Family Planning Services",
+     "url": "https://hudsonvalleypress.com/2026/12/23/ag-letitia-james-protects-title-x-family-planning-services/"
+    },
+    {
+     "src": "RiverBender.com",
+     "title": "Attorney General Raoul Secures Victory Protecting Title X Family Planning Funding",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQT3NvMnhtZjE4NktNQWpWcmxYQ0FRQUYydXVfTEZxX01xRllBTWs2VDFKZ1JCMktuR0FmYUJlb05vN1dIU0N6M0E0RzdNaTFVVU1ZTGQ1aDFYV1l1UFhTYzNmdnJ1QW9nTjVyc0FZdC1faDA1Q2w3S1lYWEhGT0R5VUlmQkhlSVRiUDlQZU5KRzU4OVNPRkZDdmtZR0RUWU1fcEZxdDdhNE4xMUFFajhUZV9rN2gwNkt2a0xWU3FNOXFiU2huQWpNbGVGdGk?oc=5"
+    }
+   ],
+   "outlets": 5
   },
   {
    "title": "The big global development news quiz of 2026",
@@ -3315,11 +3472,6 @@
      "url": "https://www.lex18.com/news/covering-kentucky/federal-judge-strikes-down-trump-administrations-family-planning-funding-restrictions-in-kentucky-lawsuit"
     },
     {
-     "src": "WRNJ Radio",
-     "title": "NJ attorney general, multistate coalition win court ruling protecting federal family planning funding",
-     "url": "https://wrnjradio.com/nj-attorney-general-multistate-coalition-win-court-ruling-protecting-federal-family-planning-funding/"
-    },
-    {
      "src": "Stateline",
      "title": "Family planning grants under Title X can’t hinge on Trump administration priorities, judge rules",
      "url": "https://stateline.org/2026/12/21/family-planning-grants-under-title-x-cant-hinge-on-trump-administration-priorities-judge-rules/"
@@ -3328,11 +3480,6 @@
      "src": "WUKY",
      "title": "Judge hands Kentucky a win over Trump administration in family planning funding debate",
      "url": "https://www.wuky.org/wuky-news/2026-12-23/judge-hands-kentucky-a-win-over-trump-administration-in-family-planning-funding-debate"
-    },
-    {
-     "src": "Red Lake Nation News",
-     "title": "Attorney General Ellison secures victory protecting Title X family planning services",
-     "url": "https://www.redlakenationnews.com/story/2026/12/22/news/attorney-general-ellison-secures-victory-protecting-title-x-family-planning-services/144905.html"
     },
     {
      "src": "newscentermaine.com",
@@ -3355,22 +3502,17 @@
      "url": "https://www.wabi.tv/2026/12/22/federal-judge-blocks-new-title-x-family-planning-funding-conditions/"
     },
     {
-     "src": "Brooklyn Eagle",
-     "title": "Attorney General James wins Title X family planning funding case",
-     "url": "https://brooklyneagle.com/436981/attorney-general-james-wins-title-x-family-planning-funding-case/"
-    },
-    {
-     "src": "Hudson Valley Press",
-     "title": "AG Letitia James Protects Title X Family Planning Services",
-     "url": "https://hudsonvalleypress.com/2026/12/23/ag-letitia-james-protects-title-x-family-planning-services/"
-    },
-    {
      "src": "Forth.News",
      "title": "Judge Blocks Trump Effort to Tie Family‑Planning Grants to Political Conditions",
      "url": "https://www.forth.news/stories/CiFk88pLEJx2Zu2EFeBd5"
+    },
+    {
+     "src": "Yahoo",
+     "title": "US judge blocks Trump efforts to restrict family planning funding",
+     "url": "https://www.yahoo.com/news/politics/articles/us-judge-blocks-trump-efforts-222106153.html"
     }
    ],
-   "outlets": 15
+   "outlets": 10
   },
   {
    "title": "Innovation Exchange with mike Reid",
@@ -3567,18 +3709,6 @@
    "score": 11
   },
   {
-   "title": "What's on the Research Horizon for 2027",
-   "url": "https://www.amfar.org/news/research-predictions-2027/",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-21T21:52:58+00:00",
-   "summary": "And clinical data released at the International AIDS Conference showed a once-weekly HIV treatment was as effective as daily treatment, bringing long- ...",
-   "domain": "amfar.org",
-   "inhoud": 5,
-   "score": 5
-  },
-  {
    "title": "Family planning grants under Title X can’t hinge on Trump administration priorities, judge rules",
    "url": "https://stateline.org/2026/12/21/family-planning-grants-under-title-x-cant-hinge-on-trump-administration-priorities-judge-rules/",
    "src": "Stateline",
@@ -3591,18 +3721,6 @@
    "score": 2,
    "gnews": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNS1BtMVRUanRuOEJnQ01KSEJnQmNHa2xVWllfLVRrLTRmV0E4NkhyT3I5U1NwZnRoVEFSMjVDTzVWaFdxWFhsVnlmeGZsVTlFbnJ0SnRZOU5IbXpQdXlFMzBackdxNDNSWXNBd3l1dkY4bzJJZTNCWTZEYW9YZW4zalQxQ0dUSlk2V2tTWDZKbTB6UElLSTJIcWFTWmtuWWt0dzBMOVJOSy1aNUhxTlRGbmVNT2gxWi1JcGFVd3Z2dXBlVGRKMWtV?oc=5",
    "lead": "https://voz.us/en/politics/261222/1001511/federal-judge-blocks-trump-s-restrictions-on-funding-for-family-planning-and-contraceptive.html"
-  },
-  {
-   "title": "The Bed Nets Paradox: Why Does the Lowest-Hanging Fruit in Global Health Not Get Picked?",
-   "url": "https://www.cgdev.org/publication/bed-nets-paradox",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-21T21:15:00+00:00",
-   "summary": "GiveWell, a pioneer of the effective altruism movement, says a donation for bed nets, malaria drugs, or vaccination campaigns can save a life for ...",
-   "domain": "cgdev.org",
-   "inhoud": 4,
-   "score": 7
   },
   {
    "title": "China reports 3 MERS cases in people with no travel history",
@@ -3664,19 +3782,7 @@
    "inhoud": 0,
    "score": 2,
    "gnews": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWlQxU3BYckdmTlotUWtSeWNnYkQyMWUzRjBqRjFtTV9YSXlScHpyRzMzZTVYTmRIX0VXS2xURlQ1Q25UYWFTUThOS0VoSWxaQWQ1TVRqdFg3eW44NmxXMC1ITTVzSXpPenllWkJ1UkQ0NmQ2MlF1eFZmekk4THZXdTFKWXpDNlduRUVBc1AzNXBzRGJrb0IzbGJvdTBVNjQ?oc=5",
-   "lead": "https://voz.us/en/politics/261222/1001511/federal-judge-blocks-trump-s-restrictions-on-funding-for-family-planning-and-contraceptive.html"
-  },
-  {
-   "title": "A Proposed One Health Framework Broadens Global Health Security",
-   "url": "https://bioengineer.org/a-proposed-one-health-framework-broadens-global-health-security/",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-21T20:47:44+00:00",
-   "summary": "A Perspective proposes Global One Health Security, a framework linking health threats across human, animal, environmental and political systems.",
-   "domain": "bioengineer.org",
-   "inhoud": 16,
-   "score": 10
+   "lead": "https://wrnjradio.com/nj-attorney-general-multistate-coalition-win-court-ruling-protecting-federal-family-planning-funding/"
   },
   {
    "title": "Ghana supports Namibia to strengthen national health security preparedness",
@@ -4309,6 +4415,20 @@
    "gnews": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNGtGS29oVkRxV1JqWEhyZFVPU2NDdHhPWWJvVnFmUm1vR2JYNDl1YmdhX2tjY3lka2dtTFJXUUtBMjhwdHd4Rm9rSHB6YXk1YjNUQ2VwQVVoal96UmxVLTJ6ME53a2JkZ3hJX29SZTBRMUt6UndleERXSEljTldBLWNXS0VQaGgwRWNiY0F6R2VOQXB1T200MDNUSVk4a0pQM1NsT3czbDhCVlVTVjFLWWppVUs4REFUN19mdlRWYlE4NnpLdUMtWUs2YTdRSERVV3c?oc=5"
   },
   {
+   "title": "Three ways the strongest El Niño on record will threaten children in 2027",
+   "url": "https://reliefweb.int/report/world/three-ways-strongest-el-nino-record-will-threaten-children-2027",
+   "src": "ReliefWeb",
+   "feed": "ReliefWeb Health",
+   "cat": "emerg",
+   "date": "2026-12-21T13:03:04+00:00",
+   "summary": "Three ways the strongest El Niño on record will threaten children in 2027 ReliefWeb",
+   "domain": "reliefweb.int",
+   "fallback": true,
+   "inhoud": 0,
+   "score": 4,
+   "gnews": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcEdZUUV6MEZjVV9ldnVaWGhmTlQ0VFo3a05FNHBNOFlHcUF4T0tiUkM1ZnB3VHN6Y3d6YUlLVFFVRUdvQmhZdVpRdVAxTFdhOERDWkxNUGprSmxUdnQ3SWdISTFfbzFkQjVoU1otaHJQWVRyRlN6V3BEOWh6S092RzBPTXNZTHg4TF9sR0paSml2SzU2cVEtM29RcGZjVmc?oc=5"
+  },
+  {
    "title": "Statement by WHO Director-General, Dr Tedros Adhanom Ghebreyesus, after meeting Ugandan Vice President Jessica Alupo",
    "url": "https://www.who.int/news/item/21-12-2026-statement-by-who-director-general--dr-tedros-adhanom-ghebreyesus--after-meeting-ugandan-vice-president-jessica-alupo",
    "src": "WHO News",
@@ -4700,7 +4820,7 @@
    "inhoud": 0,
    "score": 2,
    "gnews": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQY0F3ODdabjRzdHdneEZXV0w2RnZnX1RkcXpYS2VFWDhwVHI2TVJOc0d2eDE0Rk1DUFIwNzZzY19CMFZnMU50am15a0dLSGNBQXlMTzVrd2FGT2pjR0VCMzM3eTRzcWZpSWZENExvTEJyMFhwTHVhSVdkcml3VDJTb2Q4dDY4cWdUYXdYLXA2TERsOEJ1SjdmV0dnSk5nOXpuSmtYelZhMFo4SUxUZHN4MkY3UkFYQm5WckhPa2UzMGQzTXA3Rk5KT3hJaVdpdTFaSW4wbEpZa05ibzlINDRNakI5TGJ3N3c?oc=5",
-   "lead": "https://voz.us/en/politics/261222/1001511/federal-judge-blocks-trump-s-restrictions-on-funding-for-family-planning-and-contraceptive.html"
+   "lead": "https://wrnjradio.com/nj-attorney-general-multistate-coalition-win-court-ruling-protecting-federal-family-planning-funding/"
   },
   {
    "title": "Overview of respiratory virus epidemiology in the EU/EEA, week 50, 2026",
@@ -5724,20 +5844,6 @@
    "score": 15
   },
   {
-   "title": "Corporate Priority Strategic Coordinator (Maternity Cover)",
-   "url": "https://reliefweb.int/job/4243504/corporate-priority-strategic-coordinator-maternity-cover",
-   "src": "ReliefWeb",
-   "feed": "ReliefWeb Health",
-   "cat": "emerg",
-   "date": "2026-12-18T11:44:53+00:00",
-   "summary": "Corporate Priority Strategic Coordinator (Maternity Cover) ReliefWeb",
-   "domain": "reliefweb.int",
-   "fallback": true,
-   "inhoud": -20,
-   "score": -16,
-   "gnews": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbXhHdlk3elBLWjJDR05McHdUaVpFWTh1NzRiWXhjaUZjU3RMV2ZKRDF3emJIR19falpGLWs3MzZrZDdkVUtPMlRkSW9MOTBGSzZQUm5tVVMzWFpZTlRnallvZ0F2WHVoZVVBdTJqNVdXTEh0MWluZWxPQTJVRWp3NHg2cmVTdmF3WVFiZzk2UXhHZzBi?oc=5"
-  },
-  {
    "title": "Drug-Resistant Klebsiella pneumoniae Raises Hypervirulence Concerns",
    "url": "https://www.emjreviews.com/microbiology-infectious-diseases/news/drug-resistant-klebsiella-pneumoniae-raises-hypervirulence-concerns/",
    "src": "EMJ",
@@ -5763,23 +5869,6 @@
    "score": 7,
    "topics": [
     "flu"
-   ]
-  },
-  {
-   "title": "Coordinateur de Projet - Ebola - H/F",
-   "url": "https://reliefweb.int/job/4243483/coordinateur-de-projet-ebola-hf",
-   "src": "ReliefWeb",
-   "feed": "ReliefWeb Health",
-   "cat": "emerg",
-   "date": "2026-12-18T10:20:48+00:00",
-   "summary": "Coordinateur de Projet - Ebola - H/F ReliefWeb",
-   "domain": "reliefweb.int",
-   "fallback": true,
-   "inhoud": -16,
-   "score": -12,
-   "gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10RjJ4elJoZkN1RWkwbzlLblFkVWxkRS1vR3BWTFdsaTdWXzFNYTZWaWRPNEF6U1JHS3JjZ2RjbFFFVmRZcjhEZDJwMVp1R09NSGpKX0tMNkpRYVpUWkx4WDlBcVBaRmVrQ0c5MENSQ082cjg?oc=5",
-   "topics": [
-    "ebola"
    ]
   },
   {
@@ -5888,20 +5977,6 @@
    "score": 4
   },
   {
-   "title": "Regional Epidemiologist (f/m/x) – Abidjan – MSF Belgium",
-   "url": "https://reliefweb.int/job/4243465/regional-epidemiologist-fmx-abidjan-msf-belgium",
-   "src": "ReliefWeb",
-   "feed": "ReliefWeb Health",
-   "cat": "emerg",
-   "date": "2026-12-18T09:08:14+00:00",
-   "summary": "Regional Epidemiologist (f/m/x) – Abidjan – MSF Belgium ReliefWeb",
-   "domain": "reliefweb.int",
-   "fallback": true,
-   "inhoud": -20,
-   "score": -16,
-   "gnews": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbk9QTlJ6NHR1T29QUlRUSm83eTJaU1VGNGxxaW90NFVJOE9vdURzSFB5NzczdEhVZkh3ZVYtYUQzQlA3SnMzTjB3Ry1Sc2pKVl92TE5kbkhwM2hvTW52aGF1R0xNYXhnYUs0UjBlQzJfeWZ6aGJ6aTU1TGUzbFQ5c2JJeDFHNHNx?oc=5"
-  },
-  {
    "title": "Trump’s G20 fertilizer win needs to reach farmers",
    "url": "https://www.devex.com/news/trump-s-g20-fertilizer-win-needs-to-reach-farmers-114147",
    "src": "Devex Global Health",
@@ -5939,17 +6014,15 @@
   },
   {
    "title": "Latin America and the Caribbean advance integrated HIV services, with communities as key partners",
-   "url": "https://www.unaids.org/en/resources/presscentre/featurestories/2026/december/20261218_LAC_integration_project",
+   "url": "http://www.unaids.org/en/resources/presscentre/featurestories/2026/december/20261218_LAC_integration_project",
    "src": "UNAIDS",
    "feed": "UNAIDS",
    "cat": "global",
    "date": "2026-12-18T08:00:00+00:00",
-   "summary": "Latin America and the Caribbean advance integrated HIV services, with communities as key partners UNAIDS",
+   "summary": "Latin America and the Caribbean advance integrated HIV services, with communities as key partners A new two-year project is bringing HIV services closer to the people who need them by weaving them into primary health care. Imberss Fri, 12/18/2026 - 18:24 Story type Feature Story Add this gallery to ",
    "domain": "unaids.org",
-   "fallback": true,
-   "inhoud": 7,
+   "inhoud": 4,
    "score": 12,
-   "gnews": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdWFXWGFSaDBvYjhyYUhXem5XeDJJbWRCYTdYQ2dCbmtJTklPYVQ3RFNBWlM2MlktNzM1SmJMbzYxUl9pOG9PcHZoTkh0bUY5SU9VVmlVY0szSFp6RjBaM3ZKQ2JJTGpVVzNsSE4wYTkwRGpmZktkMDhFa0xrLW5WZ2l3dkRpbXdWUWpMcFNRdGNVZ2ZEWWt6ai1zeDNzMS0zcVZ5dWFEUUVtZGtDbXc?oc=5",
    "topics": [
     "hiv"
    ]
@@ -5992,31 +6065,17 @@
    "score": 15
   },
   {
-   "title": "Baseline Assessment for FP for Men and Boys Engagement",
-   "url": "https://reliefweb.int/job/4243386/baseline-assessment-fp-men-and-boys-engagement",
-   "src": "ReliefWeb",
-   "feed": "ReliefWeb Health",
-   "cat": "emerg",
-   "date": "2026-12-18T00:16:04+00:00",
-   "summary": "Baseline Assessment for FP for Men and Boys Engagement ReliefWeb",
-   "domain": "reliefweb.int",
-   "fallback": true,
-   "inhoud": -20,
-   "score": -16,
-   "gnews": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOUNJUnJQX1VfZ09sMk9PZGFHVGhlZmt6VWVqZzlVc0Q0cWxNLWpwZldpQXZ4bm9yVE5RaTFNaXZYellRUUhvM0hhWjlkUWxxTm1JWTY1MVl4bHpqODhrdnNmUC1KTm9YYlhQVVpadDdaeTdPcm1BYWNaSVRDRXREQnRJQTJnemM?oc=5"
-  },
-  {
    "title": "Commission provides additional €3.4 million to World Health Organization to tackle Ebola and strengthen preparedness for future outbreaks",
-   "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/commission-provides-additional-eur34-million-world-health-organization-tackle-ebola-and-strengthen-2026-12-18_en",
-   "src": "European Civil Protection and Humanitarian Aid Operations",
+   "url": "https://www.eureporter.co/health/ebola/2026/12/21/commission-provides-additional-e3-4-million-to-world-health-organization-to-tackle-ebola-and-strengthen-preparedness-for-future-outbreaks/",
+   "src": "EU Reporter",
    "feed": "EU health policy",
    "cat": "eu",
    "date": "2026-12-18T00:00:00+00:00",
-   "summary": "Commission provides additional €3.4 million to World Health Organization to tackle Ebola and strengthen preparedness for future outbreaks European Civil Protection and Humanitarian Aid Operations",
-   "domain": "civil-protection-humanitarian-aid.ec.europa.eu",
-   "inhoud": 14,
+   "summary": "Commission provides additional €3.4 million to World Health Organization to tackle Ebola and strengthen preparedness for future outbreaks EU Reporter",
+   "domain": "eureporter.co",
+   "inhoud": 10,
    "score": 21,
-   "gnews": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOZXZmVHMxb3BIakJCWWJZdV9oX19BR280MHo3MnZrUG42SlhfWkREanpWdmpwRl9TNlU2ZnRhZTBWd2JKODZwOHlESVF0Q1JPV1NRLVdxc1JUMWliSHIxYnlkM09GRlZHZlEyVk9YcEVkLVlZNnV4aGdGSnlCcGc5SlM3bE9LRGU5SEdRa1ZlMWtXdUlYS2lmWkViMWxnNFpGelcyNm5WU2hsWmt4aWdxTEFuY1hhYTE0Z3NReWx5QklEYWdJMDN1eEktTGNJSEh2R3FBN1J0bmJHa1NjdnphVHY3Y1laeVdMTXY3S3FTb1pPRkt1ZnZWOUlzUmlsb3hJSlF6TGdTNV9VSHkwYkVmZzFxOA?oc=5",
+   "gnews": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNUUJ0MHlQb2tDX3pBZWZjX1diT0VGcWk5QXNEZUNidzFKZFNILTRvWFdLMUFXMHZQODh3OTY4U2M0UEhMNUU5SFVKQ2tWUEM0QXJLTHV0TzFKVTVWTk5pOHB0WmZXSGtiOHNLX1QzV1ZNdExDQWFYaDRWWFk0QmJsbGlhRDI0VFlFaFMwUXN1bzMtN05wOVpodWYzWGJwZUxkOElfNGd1ckpWUFdvVUZENGluOTRtNjBfQWZNdXJOY3VkandvbnR6M25aZGt1d2J0U1FXMWxZUEp0RHcyVDhESHZ1d1BYZFRYYldUWUp0UzNOUk80X0xORGFVZUVOWjNZczctRWtPMWl5UTN0Z2psU1EtYmpNUG8?oc=5",
    "topics": [
     "ebola"
    ]
@@ -6354,20 +6413,6 @@
    "inhoud": 0,
    "score": 5,
    "gnews": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4zdW9IeERFcnJIQkdObGh2NkcxcGkxUUVhMHVpRThxTEtwcTdYdWUyM3M0NnFFUDJBTjRYczhmaWhSY3hGTm5UYnc4aHlFOU5XeXdBdE1nMA?oc=5"
-  },
-  {
-   "title": "Peace and Democracy Advisor (Part-time)",
-   "url": "https://reliefweb.int/job/4243261/peace-and-democracy-advisor-part-time",
-   "src": "ReliefWeb",
-   "feed": "ReliefWeb Health",
-   "cat": "emerg",
-   "date": "2026-12-17T14:35:11+00:00",
-   "summary": "Peace and Democracy Advisor (Part-time) ReliefWeb",
-   "domain": "reliefweb.int",
-   "fallback": true,
-   "inhoud": -20,
-   "score": -16,
-   "gnews": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGVHRScVJJTlVXeDllNzEwWXE0M05wUDU4VUZ6YkVCWnR1VUVTQ0tCemI3TUFsQ2dYNExmYWU3bnM3UTBuRkxuZlM0WVo5LWQyLUc4U1BxdnA1SFVOUWhiZDZHLVVPU3JsbVBvdGdndDVCVy01US0xWTBrbw?oc=5"
   },
   {
    "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
@@ -6870,6 +6915,20 @@
    "gnews": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQ0RXNlJ0OGR3bTNmTHpKMFJvSkE4dVd4bHUzQWVWbEMxTjhJMS1WbFVEc1pUT2hRcXZiaUFOaFgxd3NLTUhUZU9EbGFLMEtVTlFNbXhVbmoxMGNUdTBZLUgyVXZtN1k1YlY3a193VEw4MnRabmZYRGdyNFZ2aVhsdVd4LXE5ZzM1Vm1WVEVmY19ISXFYZ0Y2YnJreVZWNHlSYUtaQVRkOGx5Qy04MnJEQUEwUzdDMWx4VUlJNVMxLUdGWlJlUXdTdkhLcGhCRm15bVFid1RJRWM2UGFOQm9zUmtvMXo5TC1UTHBvVFhNcHM?oc=5"
   },
   {
+   "title": "Basilea Licenses Experimental Antibiotic Program From Oxford Drug Design With CARB-X Funding",
+   "url": "https://www.nasdaq.com/articles/basilea-licenses-experimental-antibiotic-program-oxford-drug-design-carb-x-funding",
+   "src": "Nasdaq",
+   "feed": "Antibiotic R&D (GARDP, CARB-X)",
+   "cat": "amr",
+   "date": "2026-12-17T06:59:00+00:00",
+   "summary": "Basilea Licenses Experimental Antibiotic Program From Oxford Drug Design With CARB-X Funding Nasdaq",
+   "domain": "nasdaq.com",
+   "inhoud": 4,
+   "score": 6,
+   "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVmt1TUZrbHhwYklrNFFuRzNsNW80VWoxV1RUNTl6bWNPbnBlUkw3cnEwX2tUVG90MVVUd19oZm1JbGJTVFBNSE93Ylp1eGFOM0tsWmFaQUVfd3RMTGIzd3QybVRPdTZRbTNPX1dKZHdJNExudS1CT0xhRUF6VXA3Wk5zR25Oc0hUZmZpMHZjcEExcVdkMG5WYUNsNWJVZFFaUlBGb3MxS2NiclFSQm5ZRnNlY0w?oc=5",
+   "lead": "https://www.manilatimes.net/2026/12/17/tmt-newswire/globenewswire/basilea-announces-in-licensing-of-a-preclinical-program-for-a-novel-broad-spectrum-antibiotic-from-oxford-drug-design-with-related-funding-by-carb-x/2493223"
+  },
+  {
    "title": "Simple antibiotic treatment reduces breast implant loss after reconstruction surgery",
    "url": "https://www.news-medical.net/news/20261217/Simple-antibiotic-treatment-reduces-breast-implant-loss-after-reconstruction-surgery.aspx",
    "src": "AMR Industry / news",
@@ -6896,6 +6955,11 @@
    "gnews": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOalg0bFVxY2VHekUwbTNOZHd5RWppenlwZ05wb0l3bGFSQkJKdUY0V0c0VDdiTkdxVS04R1RDNjg0VVlRRG1MQndVcnZMUzZnUnd0OG1iN2MtZHVpbUdMTWFuOGJSb1I4MHNncVl0Tm5Yc2F3aXh4TWMyT21LZmFFREpEa3o0LWw5a0pnRFJ2Y013RGNzaTJsSE1HOG55Znd2Rk5nRjlNRm5YVDR3enlNbjJ2RkJteDRidldrVXJZa1hfMTF5YmhBTTJhZ1E5NHFETUZPYTZ6TTZJNUhsZWJIaHdNc2hOLS1pdXhjcnNIR2diTkt0Sm1uLXNsUUg3VnkwcU1PZ0RBaWJJNGttQndHMV8wQW1helFnVzZxcFJrR3RFc1Z0VDhLcUhNTWhKSzdhcWVkRHJLT1hHNk94WmU4c19XM1PSAcoCQVVfeXFMUFRxd1N1M1ZjT3pNaXl1SVFnZFoyWXZHSUJQdWo4Zi10d3NBcUpBaXFUNHphT0FjX1lHcDIyemcxVV96TDl3MmpTQlJRckdzY2NDNndNc0dTMlR4U0h4aFoyWk5obDhoZFVtNHN0ckN1MnJrVkxERmdrWHBqbUlUMGliUERrTTYya2ZUbjlpbXVEZ3A5MXpIOV9ZdHgtTmpQSTZ4RkptZVJFU1BDMFBoXzVCUHFrZHI2eEprdkppaW9hdXE1MlJxV2FJX2FQMkJHQmFYWGt5M0Q4Y1dpRDZxSFdKX0FDTS1MZnhlaW5lSDd0Z0s4NWV6azA4c1dvVHVDX3N6M3JTdDBXTnNMX3Q2NHZVMmJIV1p2NjJJemxsX0tjMXNBZ1BGMnlYbHJ1dGlJdXBuRFIwOWlkU29zT2FkaVFqN2hZMU9wX3hn?oc=5",
    "also": [
     {
+     "src": "Nasdaq",
+     "title": "Basilea Licenses Experimental Antibiotic Program From Oxford Drug Design With CARB-X Funding",
+     "url": "https://www.nasdaq.com/articles/basilea-licenses-experimental-antibiotic-program-oxford-drug-design-carb-x-funding"
+    },
+    {
      "src": "AllSci",
      "title": "Basilea Pharmaceutica and CARB-X sign five-year framework to co-support up to five antibiotic projects",
      "url": "https://allsci.com/news/licensing-and-partnerships/antibiotic-research-basilea-pharmaceutica-and/"
@@ -6911,7 +6975,7 @@
      "url": "https://finance.yahoo.com/healthcare/articles/basilea-carb-x-enter-strategic-060000300.html"
     }
    ],
-   "outlets": 4
+   "outlets": 5
   },
   {
    "title": "Réponse institutionnelle aux récentes pétitions, correspondances anonymes et allégations concernant Africa CDC",
@@ -7383,35 +7447,6 @@
    "inhoud": 0,
    "score": 5,
    "gnews": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE80LUtQMGFoSnVaQ3FTWGFNNUhKcE5iV1J5RThoY0ZTNk1ybEY2ZHJSOWhwX2tVUjRRTE93WnpEMnFvTGpRbFhaQzcweHh2V2FJWVBfUU8xSQ?oc=5"
-  },
-  {
-   "title": "Scientists discover new hantavirus, plus a novel arenavirus that has likely been silently spreading for millions of years",
-   "url": "https://www.cidrap.umn.edu/hantavirus/scientists-discover-new-hantavirus-plus-novel-arenavirus-has-likely-been-silently",
-   "src": "CIDRAP",
-   "feed": "CIDRAP Public Health",
-   "cat": "promed",
-   "date": "2026-12-16T16:47:00+00:00",
-   "summary": "Scientists discover new hantavirus, plus a novel arenavirus that has likely been silently spreading for millions of years CIDRAP",
-   "domain": "cidrap.umn.edu",
-   "fallback": true,
-   "inhoud": 0,
-   "score": 4,
-   "gnews": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOTFPVTZzSFVITEhLZTV4SWJVZXZWU2ZRbmhlNUl2b09vQ1doeFU2XzFQWEVzbFVCczJ1RktIODV6MDgtOWVyMk56Um05eFJ2YW8tdnZfeGZzY2xGa1RaSWMtLTRSUzVHb3pZTXdQQko3NGVBMmd3UzNIRXdMbk1pWDJEYVVHT2xuMmlkSEFNa0Z4cDhBck8zNUNZOFhfckRQY0piZmVRMWY3X3UyeV9MUHFVZ1hIcUI4V2hV?oc=5",
-   "topics": [
-    "hantaviru"
-   ]
-  },
-  {
-   "title": "Interim Global Health Reform Blueprint Faces Test Over Shifting Power to Countries",
-   "url": "https://healthpolicy-watch.news/global-health-reform-faces-test/",
-   "src": "Health Policy Watch",
-   "feed": "Health Policy Watch",
-   "cat": "policy",
-   "date": "2026-12-16T16:29:05+00:00",
-   "summary": "Barred from recommending mergers, a WHO-hosted task force has tabled preliminary global health reform options – drawing scrutiny from civil society organisations and the Accra Reset coalition over whether the proposals go beyond coordination at the margins. Global health reform is entering a decisiv",
-   "domain": "healthpolicy-watch.news",
-   "inhoud": 15,
-   "score": 19
   },
   {
    "title": "Basilea Pharmaceutica and CARB-X sign five-year framework to co-support up to five antibiotic projects",
@@ -9471,18 +9506,6 @@
    "score": -1
   },
   {
-   "title": "Trial finds no benefit from prehospital antibiotics for sepsis",
-   "url": "https://www.cidrap.umn.edu/antimicrobial-stewardship/trial-finds-no-benefit-prehospital-antibiotics-sepsis",
-   "src": "CIDRAP Stewardship",
-   "feed": "CIDRAP Stewardship",
-   "cat": "amr",
-   "date": "2026-11-24T21:51:00+00:00",
-   "summary": "Patients with suspected sepsis who received an antibiotic shot in an ambulance had a similar in-hospital mortality rate as those who received placebo.",
-   "domain": "cidrap.umn.edu",
-   "inhoud": 4,
-   "score": 9
-  },
-  {
    "title": "Qatar highlights global health security readiness as WHO dialogue advances",
    "url": "https://www.gulf-times.com/article/738953/opinion/qatar-highlights-global-health-security-readiness-as-who-dialogue-advances",
    "src": "Gulf Times",
@@ -9959,21 +9982,16 @@
    "summary": "How regional partnerships are helping countries end neglected tropical disease threat WHO | Regional Office for Africa",
    "domain": "afro.who.int",
    "inhoud": 4,
-   "score": 12,
+   "score": 11,
    "gnews": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb0ozTGU4UjhVeFAybVl6OUtxc19McHJmVm9TTV9NeDhSUDhfYVNSRkVnYWthM2NHaktDZjJlY1Y4UkRubksxTnhkdTlwZE9YZmJtLVpzTEVpdkhuckJueUFJcG1heXlxY1UxcWNBNzB2dFhBR3RBamVJVUk0OFk4WnVoZzZtVVhxTDZscXFiT0VfTmJxc0tWXzc2aV9WaHJBTHlCWDViZWlmQmVHb0kyNzdpekZudw?oc=5",
    "also": [
-    {
-     "src": "MyJoyOnline",
-     "title": "63 countries eliminate at least one neglected tropical disease as WHO reports global progress",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbWJMQUxCMWpWdi1iRnRhY0pSR3hPczNXU1MtUEJ0d01YN3JmVHBJWlFDc2JwWWVQcGNWN01jdW9QR2liRnJvR25IanY1ajkwQjB6a3IxODZrM3V6aFFvTV9CaHFNQzREbTlxVlVaZ1Z2YkpsanpnekNoR3NjTlNxUzBSQmxwc1hLcDMzUGo5VnFnMm5FQmNjZG84bENmUzhrR0hncFdhcHE2V0c2VzVVYjZNQ1VwZmk2bmg2QzhVUQ?oc=5"
-    },
     {
      "src": "3News",
      "title": "WHO: 63 countries eliminate a neglected tropical disease",
      "url": "https://3news.com/news/health/who-63-countries-eliminate-neglected-tropical-disease"
     }
    ],
-   "outlets": 3
+   "outlets": 2
   },
   {
    "title": "WHO: 63 countries have eliminated at least one neglected tropical disease",
@@ -9986,21 +10004,7 @@
    "domain": "3news.com",
    "inhoud": 2,
    "score": 5,
-   "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVDZVSUpaZF9QdV9ibUo1c0NBWllINnZzZ0hsSkNGZGw4aTgwZDlCMHluTzVLenlLVkNHUEhzVFVxdS1YVDhOREl5UjY5N013TDhGbmJYaUNDZWEwMmVuY0VVVTdCTk9sYWNrc0dzTjlqR092ZEcyUjF4d09Vd2dQVElzYzM?oc=5",
-   "lead": "https://www.afro.who.int/news/how-regional-partnerships-are-helping-countries-end-neglected-tropical-disease-threat"
-  },
-  {
-   "title": "63 countries eliminate at least one neglected tropical disease as WHO reports global progress",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbWJMQUxCMWpWdi1iRnRhY0pSR3hPczNXU1MtUEJ0d01YN3JmVHBJWlFDc2JwWWVQcGNWN01jdW9QR2liRnJvR25IanY1ajkwQjB6a3IxODZrM3V6aFFvTV9CaHFNQzREbTlxVlVaZ1Z2YkpsanpnekNoR3NjTlNxUzBSQmxwc1hLcDMzUGo5VnFnMm5FQmNjZG84bENmUzhrR0hncFdhcHE2V0c2VzVVYjZNQ1VwZmk2bmg2QzhVUQ?oc=5",
-   "src": "MyJoyOnline",
-   "feed": "WHO NTDs",
-   "cat": "ntd",
-   "date": "2026-11-09T23:11:07+00:00",
-   "summary": "63 countries eliminate at least one neglected tropical disease as WHO reports global progress MyJoyOnline",
-   "domain": "myjoyonline.com",
-   "inhoud": 8,
-   "score": 11,
-   "lead": "https://www.afro.who.int/news/how-regional-partnerships-are-helping-countries-end-neglected-tropical-disease-threat"
+   "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVDZVSUpaZF9QdV9ibUo1c0NBWllINnZzZ0hsSkNGZGw4aTgwZDlCMHluTzVLenlLVkNHUEhzVFVxdS1YVDhOREl5UjY5N013TDhGbmJYaUNDZWEwMmVuY0VVVTdCTk9sYWNrc0dzTjlqR092ZEcyUjF4d09Vd2dQVElzYzM?oc=5"
   },
   {
    "title": "Oman Elected as Vice-Chair of Bureau of WHO Intergovernmental Working Group on Pandemic Agreement",
