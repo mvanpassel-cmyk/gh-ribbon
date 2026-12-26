@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T01:08:03+00:00",
+ "generated": "2026-12-26T07:17:08+00:00",
  "feeds_ok": 62,
  "feeds_tot": 62,
  "status": {
@@ -25,7 +25,7 @@
    "cat": "who",
    "via": 1,
    "fallback": false,
-   "newest": "2026-12-25"
+   "newest": "2026-12-26"
   },
   "UN News Health": {
    "ok": true,
@@ -65,12 +65,12 @@
    "cat": "promed",
    "via": 2,
    "fallback": true,
-   "newest": "2026-12-23",
+   "newest": "2026-12-24",
    "errors": "[1] HTTPError: HTTP Error 403: Forbidden"
   },
   "CIDRAP Pandemic Influenza": {
    "ok": true,
-   "msg": "5 items (via kandidaat 2)",
+   "msg": "3 items (via kandidaat 2)",
    "cat": "promed",
    "via": 2,
    "fallback": true,
@@ -99,11 +99,11 @@
    "cat": "emerg",
    "via": 1,
    "fallback": false,
-   "newest": "2026-12-25"
+   "newest": "2026-12-26"
   },
   "ReliefWeb Health": {
    "ok": true,
-   "msg": "6 items (via kandidaat 2)",
+   "msg": "7 items (via kandidaat 2)",
    "cat": "emerg",
    "via": 2,
    "fallback": true,
@@ -526,6 +526,57 @@
  },
  "items": [
   {
+   "title": "WHO reports 164 confirmed yellow fever cases and 43 deaths across 10 African countries ...",
+   "url": "https://beaconbio.org/en/report/?reportid=26185d00-2ed9-453d-8647-593fa6e5cec6&filtersOpen=false",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-26T04:26:57+00:00",
+   "summary": "This is a follow-up to BEACON's report dated 07 Nov 2026. Key findings. Between 01 Jan and 14 Dec 2026, the World Health Organization (WHO) reported ...",
+   "domain": "beaconbio.org",
+   "inhoud": 6,
+   "score": 6,
+   "topics": [
+    "yellow"
+   ]
+  },
+  {
+   "title": "Mental health emergency reported near Mason St, Toledo OH",
+   "url": "https://www.newsbreak.com/toledo-oh/crime/4239-10440_1798244905_emootslq-mental-health-emergency-reported-near-mason-st",
+   "src": "Health Emergency",
+   "feed": "Health Emergency",
+   "cat": "emerg",
+   "date": "2026-12-26T00:36:45+00:00",
+   "summary": "As discussed during the dispatch call, dispatch reports a possible mental health emergency involving a woman at a residence on Mason Street, ...",
+   "domain": "newsbreak.com",
+   "inhoud": 4,
+   "score": 1
+  },
+  {
+   "title": "Global health consequences of the 2025 US foreign aid freeze - PMC",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13405021/",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2026-12-26T00:16:52+00:00",
+   "summary": "This study documents impacts of the funding freeze during its early months (February–March 2025) on global health programmes. Methods. This rapid ...",
+   "domain": "pmc.ncbi.nlm.nih.gov",
+   "inhoud": 8,
+   "score": 13
+  },
+  {
+   "title": "AI in patient safety: Seeing harm was never the problem",
+   "url": "https://kevinmd.com/2026/12/ai-in-patient-safety-seeing-harm-was-never-the-problem.html",
+   "src": "Health Emergency",
+   "feed": "Health Emergency",
+   "cat": "emerg",
+   "date": "2026-12-25T23:04:15+00:00",
+   "summary": "He is the author of AI in Emergency Medicine: What All Healthcare Professionals ... Tagged as: Emergency Medicine, Health IT and AI in Medicine.",
+   "domain": "kevinmd.com",
+   "inhoud": 4,
+   "score": 4
+  },
+  {
    "title": "Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria",
    "url": "https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/",
    "src": "WHO Alert",
@@ -866,21 +917,6 @@
    "gnews": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQazllUEMydVV5UFo4VXItWnJFbVRmYkRfeTg5dlJmNVh5Ym9GZEdNejh0UkRSQ01rOE9UcTVCenBhcGUwbDFGVlV0NlNkX3NBbXNGLUFLcGtrZW9pRjRSNlVDQlNldy1kX2wxRXBaOHNBQW1Ea2Qxd080OGZkR29rQTZYdVJaeVdhVUlYXw?oc=5"
   },
   {
-   "title": "Patients vaccinated against mpox experience milder illness",
-   "url": "https://www.cidrap.umn.edu/mpox/patients-vaccinated-against-mpox-experience-milder-illness",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-25T02:53:10+00:00",
-   "summary": "Currently, the CDC and World Health Organization do not recommend additional doses of Jynneos beyond the two-shot regimen for most people at high risk ...",
-   "domain": "cidrap.umn.edu",
-   "inhoud": 4,
-   "score": 10,
-   "topics": [
-    "mpox"
-   ]
-  },
-  {
    "title": "At AIDS 2026, activists disrupt session led by PEPFAR official",
    "url": "https://positivelyaware.com/articles/aids-2026-activists-disrupt-session-led-pepfar-official/",
    "src": "Global Health",
@@ -1182,6 +1218,23 @@
    "inhoud": 0,
    "score": 2,
    "lead": "https://wrnjradio.com/nj-attorney-general-multistate-coalition-win-court-ruling-protecting-federal-family-planning-funding/"
+  },
+  {
+   "title": "Patients vaccinated against mpox experience milder illness",
+   "url": "https://www.cidrap.umn.edu/mpox/patients-vaccinated-against-mpox-experience-milder-illness",
+   "src": "CIDRAP",
+   "feed": "CIDRAP Public Health",
+   "cat": "promed",
+   "date": "2026-12-24T14:08:00+00:00",
+   "summary": "Patients vaccinated against mpox experience milder illness CIDRAP",
+   "domain": "cidrap.umn.edu",
+   "fallback": true,
+   "inhoud": 4,
+   "score": 8,
+   "gnews": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRUJrUk4xcHhhZm9xQWVmM1U5ZlE1ZzVJSml0ZlFpLXd2RUNzMGhhY1RiS3RGZXJQV0RtY0xHNUp3U3ZVNVE5bllwVTBySHNzcUVESG1lNjJHbE9LTUZsRGVuYnhzUlk2OEJSdlo1LUxSb3ZUc09hUExzaUU1RTlXdmRoREp5bE11eFJOVkl1bEl4N21y?oc=5",
+   "topics": [
+    "mpox"
+   ]
   },
   {
    "title": "Dutch court bans sales of Meta smartglasses",
@@ -1959,21 +2012,6 @@
    ]
   },
   {
-   "title": "CDC releases measles response plan, but it's short on specifics",
-   "url": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-23T13:24:40+00:00",
-   "summary": "Global Health · As famine looms, the people of the world's youngest nation are losing hope · Workers of Joinville Wolbaccia BioIndustry work in the ...",
-   "domain": "npr.org",
-   "inhoud": 4,
-   "score": 7,
-   "topics": [
-    "measle"
-   ]
-  },
-  {
    "title": "Business Developer and Grants Manager",
    "url": "https://reliefweb.int/job/4244195/business-developer-and-grants-manager",
    "src": "ReliefWeb",
@@ -2502,8 +2540,7 @@
    "domain": "kezi.com",
    "inhoud": 0,
    "score": 2,
-   "gnews": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbGJHcTBieERsQV9pNnNHQkdhLUwya3JZd2RsX2psVnNGb1hZX1QweGluSldfUXZqUG1WWU43R0dRdF9naDRvdjlCMHVLVE9aQWQxZGNMMi1DSU5adVN2ZmxfZE9CYWtUQWRGTFdROXE4WURnRmlyd2ZLVDdTcnc4ZjVPSXNhSkU5eXMyOVhfaXpON21iNUduc0lKQ0ZSMXFXanRyUDI0OUJ2REpibTd5RUdDZmlOeDdHNkV5R2FZeDRqRWQ3TmdpSDhrSnhEU3doRTJYTG5B?oc=5",
-   "lead": "https://wrnjradio.com/nj-attorney-general-multistate-coalition-win-court-ruling-protecting-federal-family-planning-funding/"
+   "gnews": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbGJHcTBieERsQV9pNnNHQkdhLUwya3JZd2RsX2psVnNGb1hZX1QweGluSldfUXZqUG1WWU43R0dRdF9naDRvdjlCMHVLVE9aQWQxZGNMMi1DSU5adVN2ZmxfZE9CYWtUQWRGTFdROXE4WURnRmlyd2ZLVDdTcnc4ZjVPSXNhSkU5eXMyOVhfaXpON21iNUduc0lKQ0ZSMXFXanRyUDI0OUJ2REpibTd5RUdDZmlOeDdHNkV5R2FZeDRqRWQ3TmdpSDhrSnhEU3doRTJYTG5B?oc=5"
   },
   {
    "title": "Resignation calls hound Mitsotakis as Greek spyware case heats up",
@@ -3443,7 +3480,7 @@
    "summary": "NJ attorney general, multistate coalition win court ruling protecting federal family planning funding WRNJ Radio",
    "domain": "wrnjradio.com",
    "inhoud": 0,
-   "score": 4,
+   "score": 3,
    "gnews": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQckQzRWVEMXJHWjJ1S3RFcy1lX1ptVlJDLXNRZ2FObUUtaFZEZHRiTGNkZ0tXd2VGeElEMC1GWkNjNk9oQkFrSWk0M3phMHZqbzhZdUVJOV8teEZtWFJsbXJuTWJBek1KaWd4Vjc5elZ6eC1ob0plMG1SNWxReU1nLTZtTGlvOFZnNWtJTm5pNVRZbUJFVVZXU09VYTdlR014UDcwbnN3dUJ4cy16cUk5NGpRbWRsa2ZraGRwSFRhS1U?oc=5",
    "also": [
     {
@@ -3462,17 +3499,12 @@
      "url": "https://hudsonvalleypress.com/2026/12/23/ag-letitia-james-protects-title-x-family-planning-services/"
     },
     {
-     "src": "KEZI",
-     "title": "Court blocks federal cuts to Oregon family planning funds",
-     "url": "https://www.kezi.com/news/local/court-blocks-federal-cuts-to-oregon-family-planning-funds/article_46f56b9b-3889-4906-90de-245dba23f0ca.html"
-    },
-    {
      "src": "RiverBender.com",
      "title": "Attorney General Raoul Secures Victory Protecting Title X Family Planning Funding",
      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQT3NvMnhtZjE4NktNQWpWcmxYQ0FRQUYydXVfTEZxX01xRllBTWs2VDFKZ1JCMktuR0FmYUJlb05vN1dIU0N6M0E0RzdNaTFVVU1ZTGQ1aDFYV1l1UFhTYzNmdnJ1QW9nTjVyc0FZdC1faDA1Q2w3S1lYWEhGT0R5VUlmQkhlSVRiUDlQZU5KRzU4OVNPRkZDdmtZR0RUWU1fcEZxdDdhNE4xMUFFajhUZV9rN2gwNkt2a0xWU3FNOXFiU2huQWpNbGVGdGk?oc=5"
     }
    ],
-   "outlets": 6
+   "outlets": 5
   },
   {
    "title": "The big global development news quiz of 2026",
@@ -3551,6 +3583,20 @@
    "score": 4
   },
   {
+   "title": "COD: Inondation - 12-2026 - Les inondations dans la ville de Kinshasa en République Démocratique du Congo (2026-12-22)",
+   "url": "https://reliefweb.int/report/democratic-republic-congo/cod-inondation-12-2026-les-inondations-dans-la-ville-de-kinshasa-en-republique-democratique-du-congo-2026-12-22",
+   "src": "ReliefWeb",
+   "feed": "ReliefWeb Health",
+   "cat": "emerg",
+   "date": "2026-12-22T01:54:19+00:00",
+   "summary": "COD: Inondation - 12-2026 - Les inondations dans la ville de Kinshasa en République Démocratique du Congo (2026-12-22) ReliefWeb",
+   "domain": "reliefweb.int",
+   "fallback": true,
+   "inhoud": 0,
+   "score": 4,
+   "gnews": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNYW9iN2NtaFc3ZmRrSUp6am9PY3pTSkFGTC1FbjNQVW5jZ3NwV2M5SXNxS2lORWhkdERaVnE5MG1WcnhPeVB4c0puMXZNc1hjRXV0dHB1VjVOa0xJT3E4ZW0xbjYtWkEzRDZQSUg0N0pBM0hyRmJUeTNFeUJpaDNxRFpCaks5Z2ltQWxBdGY4LS1pcXRiem5vb1lJSTZIR2l0QTAzcl9kX2w5bDhHOU9HWDh0b05haUxQelM0LUZJRTVfOGVjM3UxWW1Xa3Zlai1fWklfdmhXNWlqcGpCczMwQk9fMnZtVTFwSGxGWk91ZGlucllZYi1hNEdB?oc=5"
+  },
+  {
    "title": "Federal judge blocks Trump's restrictions on funding for family planning and contraceptives",
    "url": "https://voz.us/en/politics/261222/1001511/federal-judge-blocks-trump-s-restrictions-on-funding-for-family-planning-and-contraceptive.html",
    "src": "voz.us",
@@ -3589,7 +3635,7 @@
      "url": "https://www.wokv.com/news/health/federal-judge-blocks/P3JACRHTFAY7NCWNSPDKTHQA2U/"
     },
     {
-     "src": "The Portland Press Herald",
+     "src": "Portland Press Herald - Maine Sunday Telegram",
      "title": "Maine, 22 other states win lawsuit over Title X family planning funding",
      "url": "https://www.pressherald.com/2026/12/21/maine-22-other-states-win-lawsuit-over-title-x-family-planning-funding/"
     },
@@ -3628,11 +3674,11 @@
   {
    "title": "Maine, 22 other states win lawsuit over Title X family planning funding",
    "url": "https://www.pressherald.com/2026/12/21/maine-22-other-states-win-lawsuit-over-title-x-family-planning-funding/",
-   "src": "The Portland Press Herald",
+   "src": "Portland Press Herald - Maine Sunday Telegram",
    "feed": "SRHR news",
    "cat": "srhr",
    "date": "2026-12-22T00:21:00+00:00",
-   "summary": "Maine, 22 other states win lawsuit over Title X family planning funding The Portland Press Herald",
+   "summary": "Maine, 22 other states win lawsuit over Title X family planning funding Portland Press Herald - Maine Sunday Telegram",
    "domain": "pressherald.com",
    "inhoud": 0,
    "score": 2,
@@ -3957,7 +4003,7 @@
    "title": "Flu takes the lives of 10 more US children as viral activity remains high just ahead of holiday gatherings",
    "url": "https://www.cidrap.umn.edu/influenza-general/flu-takes-lives-10-more-us-children-viral-activity-remains-high-just-ahead",
    "src": "CIDRAP",
-   "feed": "CIDRAP Public Health",
+   "feed": "CIDRAP Pandemic Influenza",
    "cat": "promed",
    "date": "2026-12-21T19:09:00+00:00",
    "summary": "Flu takes the lives of 10 more US children as viral activity remains high just ahead of holiday gatherings CIDRAP",
@@ -3968,23 +4014,6 @@
    "gnews": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcHJia2hpTmFudHI5UXExcERzdENRbWctUEZuM1RmaWFBME9LZGV2RUs5MVE2RDVsSkVRSm1aeVpkeW83c3k4ME0tRlhrY1Bib2M5SnZrd0NiUHAwQ2RMWWdBQWFOSlNZOVJLal9ETWt0MTljVnJYU2NjMFZhblpaN25pRl9ZMWlfZjI4a1g2YzRYZDA3cTQ0a01faXlrcTlTeWYzc1B2WDh3SUNGZV9oY3JyUldCV1k5Z2RF?oc=5",
    "topics": [
     "flu"
-   ]
-  },
-  {
-   "title": "New report highlights rapid response to measles exposures in a childcare center",
-   "url": "https://www.cidrap.umn.edu/measles/new-report-highlights-rapid-response-measles-exposures-childcare-center",
-   "src": "CIDRAP",
-   "feed": "CIDRAP Public Health",
-   "cat": "promed",
-   "date": "2026-12-21T19:01:01+00:00",
-   "summary": "New report highlights rapid response to measles exposures in a childcare center CIDRAP",
-   "domain": "cidrap.umn.edu",
-   "fallback": true,
-   "inhoud": 4,
-   "score": 8,
-   "gnews": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOckIzeTVsNVoyQVN1RHd0NGZyaXR0aS16WHgtUGExOTFVUHZkZXZJZUt1dThMQml1UERoa3ZQUElJWmVoSUFiQWxhLWU5bDNmc19zaEs1MThNeXRJc2Vic3JBRmFnbExpdnF3dUNwYVlRc0RuY2RCTzFRYUNCODlJVzJuejEwaUZxQ2JqOExldGxVdnI1VnZOUWNENW10ZVhicHpZVHNjbk1Idw?oc=5",
-   "topics": [
-    "measle"
    ]
   },
   {
@@ -4056,6 +4085,23 @@
    "inhoud": 6,
    "score": 10,
    "gnews": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNGVNaWl1NVpQS2dJbDQ5NFNTeWVnbXp4WEU4WE1jR3ZwY2FUaTBpUjhodmhqWUhqTDhMSmd4MkRzbjM5NkZBQ1R1VzJRaXU5YVdYUFBqLXNmNmxGcUFIYU43WThQSlVVYm56N2NITk85Q19neGt6ZnJfT1lOUkZqQ09uOXNlb1U1bVNxSE9OTGRpQXdOSzZoTGQzT05vcWVZQ1BUZEthRQ?oc=5"
+  },
+  {
+   "title": "New report highlights rapid response to measles exposures in a childcare center",
+   "url": "https://www.cidrap.umn.edu/measles/new-report-highlights-rapid-response-measles-exposures-childcare-center",
+   "src": "CIDRAP",
+   "feed": "CIDRAP Public Health",
+   "cat": "promed",
+   "date": "2026-12-21T17:10:00+00:00",
+   "summary": "New report highlights rapid response to measles exposures in a childcare center CIDRAP",
+   "domain": "cidrap.umn.edu",
+   "fallback": true,
+   "inhoud": 4,
+   "score": 8,
+   "gnews": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOckIzeTVsNVoyQVN1RHd0NGZyaXR0aS16WHgtUGExOTFVUHZkZXZJZUt1dThMQml1UERoa3ZQUElJWmVoSUFiQWxhLWU5bDNmc19zaEs1MThNeXRJc2Vic3JBRmFnbExpdnF3dUNwYVlRc0RuY2RCTzFRYUNCODlJVzJuejEwaUZxQ2JqOExldGxVdnI1VnZOUWNENW10ZVhicHpZVHNjbk1Idw?oc=5",
+   "topics": [
+    "measle"
+   ]
   },
   {
    "title": "Money Matters: Have aid cuts changed who — and what — foundations fund?",
@@ -5180,18 +5226,6 @@
    ]
   },
   {
-   "title": "Global health funding cuts raise concerns over Europe's security, report warns",
-   "url": "https://www.euronews.com/2026/12/19/global-health-funding-cuts-raise-concerns-over-europes-security-report-warns",
-   "src": "Health Emergency",
-   "feed": "Health Emergency",
-   "cat": "emerg",
-   "date": "2026-12-19T16:36:20+00:00",
-   "summary": "“Emergency preparedness in healthcare often depends on investments ... Existing EU health instruments, including the European Health Emergency ...",
-   "domain": "euronews.com",
-   "inhoud": 21,
-   "score": 21
-  },
-  {
    "title": "Why Human Rights and Country Leadership Must Shape the Future of Global Health",
    "url": "https://healthpolicy-watch.news/why-human-rights-and-country-leadership-must-shape-the-future-of-global-health/",
    "src": "Health Policy Watch",
@@ -5882,20 +5916,6 @@
    "score": 5
   },
   {
-   "title": "Northern Mozambique: 10,000s of people flee escalating violence",
-   "url": "https://reliefweb.int/report/mozambique/northern-mozambique-10000s-people-flee-escalating-violence",
-   "src": "ReliefWeb",
-   "feed": "ReliefWeb Health",
-   "cat": "emerg",
-   "date": "2026-12-18T12:33:05+00:00",
-   "summary": "Northern Mozambique: 10,000s of people flee escalating violence ReliefWeb",
-   "domain": "reliefweb.int",
-   "fallback": true,
-   "inhoud": 0,
-   "score": 4,
-   "gnews": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSlBjQmtRSS1BYk1yTmlRdDdwcnpFV1NJMGQ0ajd3YmxDM2NnWEhjMzJnRjJlVEtuczJvNWFVbjNXM3FXTDl3WmtSc0hTbEdEVl9oT2lqbGdNWTNlejQ0Vm14R0hEWG15QW1EY1FlbXBmNjZ1NjlnTzNSOVEtcGdjOWVVTnIwTW9pS3NJQ0tFeGxsS2JCWGpGMUFJZkNjVHM?oc=5"
-  },
-  {
    "title": "Devex Newswire: How AI wealth is reshaping the development talent market",
    "url": "https://www.devex.com/news/devex-newswire-how-ai-wealth-is-reshaping-the-development-talent-market-114146",
    "src": "Devex Global Health",
@@ -6140,16 +6160,16 @@
   },
   {
    "title": "Commission provides additional €3.4 million to World Health Organization to tackle Ebola and strengthen preparedness for future outbreaks",
-   "url": "https://www.eureporter.co/health/ebola/2026/12/21/commission-provides-additional-e3-4-million-to-world-health-organization-to-tackle-ebola-and-strengthen-preparedness-for-future-outbreaks/",
-   "src": "EU Reporter",
+   "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/commission-provides-additional-eur34-million-world-health-organization-tackle-ebola-and-strengthen-2026-12-18_en",
+   "src": "European Civil Protection and Humanitarian Aid Operations",
    "feed": "EU health policy",
    "cat": "eu",
    "date": "2026-12-18T00:00:00+00:00",
-   "summary": "Commission provides additional €3.4 million to World Health Organization to tackle Ebola and strengthen preparedness for future outbreaks EU Reporter",
-   "domain": "eureporter.co",
-   "inhoud": 10,
+   "summary": "Commission provides additional €3.4 million to World Health Organization to tackle Ebola and strengthen preparedness for future outbreaks European Civil Protection and Humanitarian Aid Operations",
+   "domain": "civil-protection-humanitarian-aid.ec.europa.eu",
+   "inhoud": 14,
    "score": 21,
-   "gnews": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNUUJ0MHlQb2tDX3pBZWZjX1diT0VGcWk5QXNEZUNidzFKZFNILTRvWFdLMUFXMHZQODh3OTY4U2M0UEhMNUU5SFVKQ2tWUEM0QXJLTHV0TzFKVTVWTk5pOHB0WmZXSGtiOHNLX1QzV1ZNdExDQWFYaDRWWFk0QmJsbGlhRDI0VFlFaFMwUXN1bzMtN05wOVpodWYzWGJwZUxkOElfNGd1ckpWUFdvVUZENGluOTRtNjBfQWZNdXJOY3VkandvbnR6M25aZGt1d2J0U1FXMWxZUEp0RHcyVDhESHZ1d1BYZFRYYldUWUp0UzNOUk80X0xORGFVZUVOWjNZczctRWtPMWl5UTN0Z2psU1EtYmpNUG8?oc=5",
+   "gnews": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOZXZmVHMxb3BIakJCWWJZdV9oX19BR280MHo3MnZrUG42SlhfWkREanpWdmpwRl9TNlU2ZnRhZTBWd2JKODZwOHlESVF0Q1JPV1NRLVdxc1JUMWliSHIxYnlkM09GRlZHZlEyVk9YcEVkLVlZNnV4aGdGSnlCcGc5SlM3bE9LRGU5SEdRa1ZlMWtXdUlYS2lmWkViMWxnNFpGelcyNm5WU2hsWmt4aWdxTEFuY1hhYTE0Z3NReWx5QklEYWdJMDN1eEktTGNJSEh2R3FBN1J0bmJHa1NjdnphVHY3Y1laeVdMTXY3S3FTb1pPRkt1ZnZWOUlzUmlsb3hJSlF6TGdTNV9VSHkwYkVmZzFxOA?oc=5",
    "topics": [
     "ebola"
    ]
@@ -7601,30 +7621,6 @@
    "topics": [
     "dengue"
    ]
-  },
-  {
-   "title": "Child marriage and menstrual health and hygiene (MHH): Exploring similarities, differences, and lessons for accelerating the global MHH agenda",
-   "url": "https://journals.plos.org/globalpublichealth/article?id=10.1371/journal.pgph.0007709",
-   "src": "PLOS Global Public Health",
-   "feed": "PLOS Global Public Health",
-   "cat": "journal",
-   "date": "2026-12-16T14:00:00+00:00",
-   "summary": "by Bridget G. Kelly, Venkatraman Chandra-Mouli, Caroline W. Kabiru, Marni Sommer, Anju Malhotra, Annabel Erulkar Background The field of menstrual health and hygiene (MHH) has gained increasing global attention over the past two decades, but progress in political commitment, financing, research, and",
-   "domain": "journals.plos.org",
-   "inhoud": 4,
-   "score": 7
-  },
-  {
-   "title": "Mind the gap: Barriers to inclusion in clinical trials and the case for systematic outreach",
-   "url": "https://journals.plos.org/globalpublichealth/article?id=10.1371/journal.pgph.0007701",
-   "src": "PLOS Global Public Health",
-   "feed": "PLOS Global Public Health",
-   "cat": "journal",
-   "date": "2026-12-16T14:00:00+00:00",
-   "summary": "by Karolina Sörman, Joachim Eckerström, Josefin Särnholm, Nitya Jayaram-Lindström, Olof Molander",
-   "domain": "journals.plos.org",
-   "inhoud": 0,
-   "score": 3
   },
   {
    "title": "Family Planning Uptake Remains At 15.3% As Funding Gaps Persist",
@@ -9086,6 +9082,20 @@
    "score": -1
   },
   {
+   "title": "Employment, Social Policy, Health and Consumer Affairs Council (Social policy), 28 June 2027",
+   "url": "https://www.consilium.europa.eu/en/meetings/epsco/2027/06/28/",
+   "src": "Council, European Union",
+   "feed": "Council of the EU (health)",
+   "cat": "eu",
+   "date": "2026-12-07T10:18:49+00:00",
+   "summary": "Employment, Social Policy, Health and Consumer Affairs Council (Social policy), 28 June 2027 Council, European Union",
+   "domain": "consilium.europa.eu",
+   "fallback": true,
+   "inhoud": 0,
+   "score": 5,
+   "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JaU5TMlJMbkktcjhFSGMxcHV5ZzJabXNVcEp4bXcyY1djS2xVdnFTMkxxbXhUbGpJeWpTOURWQkRVNENlcWxxVmNnSkF4akZtZjNuR21mblZ0VnVzdmc4bGd3T1NucDNuY1B2OHV3?oc=5"
+  },
+  {
    "title": "Compounding risks: conflict, forced displacement, and infectious diseases",
    "url": "https://dndi.org/scientific-articles/2026/compounding-risks-conflict-forced-displacement-and-infectious-diseases/",
    "src": "DNDi",
@@ -9494,18 +9504,6 @@
    "inhoud": 4,
    "score": 8,
    "gnews": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOU1U1WTF4bDlGbTNUTzRvbzVCOGJSX3lPSE5zLUpfWnlaZ1BjcThDc1hoLVlnWHZsRGo1UHlERHZuSklvblVGMXQ5SmVrNVZZSWU3a245QW1ycThseWFsNXVpMXFBM0Uzdm9PRFBpMnF4WGpaUUxsM05Gc3hLN19JVnM0M3kxWkk?oc=5"
-  },
-  {
-   "title": "Interim resource guides infection prevention amid chlorhexidine supply shortages",
-   "url": "https://www.news-medical.net/news/20261126/Interim-resource-guides-infection-prevention-amid-chlorhexidine-supply-shortages.aspx",
-   "src": "AMR Industry / news",
-   "feed": "AMR Industry / news",
-   "cat": "amr",
-   "date": "2026-11-26T05:43:25+00:00",
-   "summary": "The Healthcare Infection Prevention Advisory Group (HIPAG), a national expert advisory initiative established by the Association for Professionals in Infection Control and Epidemiology (APIC) and the Society for Healthcare Epidemiology of America (SHEA), has released Interim Considerations for Chlor",
-   "domain": "news-medical.net",
-   "inhoud": 0,
-   "score": -1
   },
   {
    "title": "DNDi welcomes new PAHO recommendation for shorter Chagas treatment regimens, but emphasizes the need for further evidence",
