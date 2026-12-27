@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T15:46:22+00:00",
- "feeds_ok": 62,
+ "generated": "2026-12-27T20:13:31+00:00",
+ "feeds_ok": 61,
  "feeds_tot": 62,
  "status": {
   "WHO News": {
@@ -103,7 +103,7 @@
   },
   "ReliefWeb Health": {
    "ok": true,
-   "msg": "12 items (via kandidaat 2)",
+   "msg": "10 items (via kandidaat 2)",
    "cat": "emerg",
    "via": 2,
    "fallback": true,
@@ -160,15 +160,16 @@
   },
   "Africa CDC": {
    "ok": true,
-   "msg": "10 items",
+   "msg": "11 items (via kandidaat 2)",
    "cat": "global",
-   "via": 1,
-   "fallback": false,
-   "newest": "2026-12-23"
+   "via": 2,
+   "fallback": true,
+   "newest": "2026-12-21",
+   "errors": "[1] URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
   },
   "Think Global Health": {
    "ok": true,
-   "msg": "11 items",
+   "msg": "12 items",
    "cat": "global",
    "via": 1,
    "fallback": true,
@@ -182,7 +183,7 @@
    "via": 1,
    "fallback": false,
    "search": true,
-   "newest": "2026-12-16"
+   "newest": "2026-12-27"
   },
   "UNAIDS": {
    "ok": true,
@@ -253,7 +254,7 @@
   },
   "Council of the EU (health)": {
    "ok": true,
-   "msg": "7 items",
+   "msg": "8 items",
    "cat": "eu",
    "via": 1,
    "fallback": true,
@@ -378,7 +379,7 @@
    "via": 1,
    "fallback": false,
    "search": true,
-   "newest": "2026-12-18"
+   "newest": "2026-12-23"
   },
   "PABS / IGWG": {
    "ok": true,
@@ -475,13 +476,9 @@
    "newest": "2026-12-22"
   },
   "Politico EU Health": {
-   "ok": true,
-   "msg": "12 items (via kandidaat 2)",
-   "cat": "policy",
-   "via": 2,
-   "fallback": true,
-   "newest": "2026-12-27",
-   "errors": "[1] HTTPError: HTTP Error 403: Forbidden"
+   "ok": false,
+   "msg": "RuntimeError: [1] HTTPError: HTTP Error 403: Forbidden | [2] ValueError: 0 entries",
+   "cat": "policy"
   },
   "Rapporteur (ex-Euractiv)": {
    "ok": true,
@@ -527,6 +524,119 @@
  },
  "items": [
   {
+   "title": "Ebola epidemic claims over 7,000 lives from nearly 14,000 cases in DR Congo",
+   "url": "https://www.euronews.com/2026/12/27/ebola-epidemic-claims-over-7000-lives-from-nearly-14000-cases-in-dr-congo",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-27T17:31:51+00:00",
+   "summary": "On Friday, the World Health Organisation (WHO) said that four of the ... World Health Organization · Ebola virus · Epidemics · DR Congo · Democratic ...",
+   "domain": "euronews.com",
+   "inhoud": 8,
+   "score": 8,
+   "topics": [
+    "ebola"
+   ]
+  },
+  {
+   "title": "Global Health Year in Review Highlights Progress Amid Crises",
+   "url": "https://dosyahaber.com/post/global-health-year-in-review-highlights-progress-amid-crises-17537384627368",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2026-12-27T16:59:33+00:00",
+   "summary": "Despite Ebola, measles resurgence, and foreign aid shifts, an NPR year-end quiz points to notable bright spots across global public health .",
+   "domain": "dosyahaber.com",
+   "inhoud": 6,
+   "score": 6
+  },
+  {
+   "title": "Ranked: Where Obesity Rates Are Rising and Falling",
+   "url": "https://www.visualcapitalist.com/obesity-rising-falling-oecd/",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2026-12-27T16:28:40+00:00",
+   "summary": "This graphic ranks OECD countries by the change in adult obesity rates between 2010 and 2024, using data from the WHO Global Health Observatory via ...",
+   "domain": "visualcapitalist.com",
+   "inhoud": 4,
+   "score": 4
+  },
+  {
+   "title": "Escalating violence forces thousands to flee in Sudan - UN News",
+   "url": "https://news.un.org/en/story/2026/12/1169076",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-27T16:22:09+00:00",
+   "summary": "Despite the ongoing war, Sudan's health ministry wrapped up on ... World Health Organization (WHO), the UN Children's Fund (UNICEF) and partners.",
+   "domain": "news.un.org",
+   "inhoud": 6,
+   "score": 13
+  },
+  {
+   "title": "Ebola outbreak: DRC death hits 7021 as Kenya remains free of virus",
+   "url": "https://peopledaily.digital/news/ebola-outbreak-drc-death-hits-7021-as-kenya-remains-free-of-virus",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-27T16:12:14+00:00",
+   "summary": "... World Health Organization guidelines. “The 2026 Bundibugyo virus disease outbreak continues to require close attention, with the Democratic ...",
+   "domain": "peopledaily.digital",
+   "inhoud": 14,
+   "score": 14,
+   "topics": [
+    "ebola"
+   ]
+  },
+  {
+   "title": "Quiz: Can you ace our exam on 2026 global health good news?",
+   "url": "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2026-12-27T16:03:05+00:00",
+   "summary": "It was a tough year for global health : the Ebola outbreak, the measles resurgence, the impact of the foreign aid upheaval. But there was good news ...",
+   "domain": "npr.org",
+   "inhoud": 9,
+   "score": 12,
+   "also": [
+    {
+     "src": "ualrpublicradio.org",
+     "title": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
+     "url": "https://www.ualrpublicradio.org/npr-news/2026-12-27/quiz-its-our-good-news-in-global-health-exam-please-no-peeking-at-your-phone"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "title": "'Emily in Paris' star reveals wellness trend caused mortifying poop emergency mid-performance",
+   "url": "https://nypost.com/2026/12/27/health/emily-in-paris-star-reveals-wellness-trend-caused-poop-emergency-mid-performance/",
+   "src": "Health Emergency",
+   "feed": "Health Emergency",
+   "cat": "emerg",
+   "date": "2026-12-27T15:54:02+00:00",
+   "summary": "... Health Care · Medicine · Men's Health · Women's Health · Mental Health ... 'Emily in Paris' star reveals wellness trend caused mortifying poop emergency ...",
+   "domain": "nypost.com",
+   "inhoud": 5,
+   "score": 5
+  },
+  {
+   "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+   "url": "https://www.kob.com/ap-top-news/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says/",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-27T15:53:19+00:00",
+   "summary": "The World Health Organization said last week that insecurity — particularly in Ituri and North Kivu — was hindering response efforts. More than ...",
+   "domain": "kob.com",
+   "inhoud": 4,
+   "score": 7,
+   "topics": [
+    "ebola"
+   ]
+  },
+  {
    "title": "Holding the line: Uganda Red Cross volunteers protect communities from Ebola's cross-border threat",
    "url": "https://www.ifrc.org/article/holding-line-uganda-red-cross-volunteers-protect-communities-ebolas-cross-border-threat",
    "src": "Health Emergency",
@@ -540,6 +650,18 @@
    "topics": [
     "ebola"
    ]
+  },
+  {
+   "title": "Minister of Health , WHO Discuss Approval of Pandemic Fund Project Activities",
+   "url": "https://www.sabanew.net/story/en/158438",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-27T13:34:00+00:00",
+   "summary": "ADEN - SABA The Minister of Public Health and Population Dr. Qasem Buhaybeh and the representatives of the World Health Organization (WHO) ...",
+   "domain": "sabanew.net",
+   "inhoud": 14,
+   "score": 14
   },
   {
    "title": "A review found multidrug-resistant bacteria in about 44% of urinary infections among older adults—but the rate varied widely by study",
@@ -594,7 +716,8 @@
    "summary": "It was a tough year for global health : the Ebola outbreak, the measles resurgence, the impact of the foreign aid upheaval. But there was good news ...",
    "domain": "ualrpublicradio.org",
    "inhoud": 9,
-   "score": 9
+   "score": 9,
+   "lead": "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news"
   },
   {
    "title": "Burnham urges Europe to release frozen Russian assets for Ukraine",
@@ -1471,8 +1594,7 @@
    "score": 4,
    "topics": [
     "mers"
-   ],
-   "lead": "https://www.reuters.com/business/healthcare-pharmaceuticals/who-says-chinese-authorities-reported-no-epidemiological-links-between-mers-2026-12-24/"
+   ]
   },
   {
    "title": "Federal judge rules in favor of Kentucky, other states in healthcare grant funding lawsuit",
@@ -1509,18 +1631,6 @@
    "summary": "Several EU countries, such as Belgium and France, acted to restrict or ban prediction market platforms",
    "domain": "rapporteur.com",
    "inhoud": 1,
-   "score": 6
-  },
-  {
-   "title": "12 children at risk of dying within hours as Gaza hospital generators lack fuel",
-   "url": "https://www.aa.com.tr/en/middle-east/12-children-at-risk-of-dying-within-hours-as-gaza-hospital-generators-lack-fuel/4170536",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-25T03:47:23+00:00",
-   "summary": "“The hospital administration had contacted the World Health Organization (WHO), UNICEF and other humanitarian organizations to secure fuel and ...",
-   "domain": "aa.com.tr",
-   "inhoud": 6,
    "score": 6
   },
   {
@@ -1589,21 +1699,6 @@
    "score": 4
   },
   {
-   "title": "Canadian doctors release new guidelines for prevention of long COVID",
-   "url": "https://globalnews.ca/news/12206348/long-covid-guidelines-cmaj/",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-24T22:27:05+00:00",
-   "summary": "... health and CEO of Lakelands Public Health in Peterborough, said in a news release. The World Health Organization defines post-COVID-19 condition ...",
-   "domain": "globalnews.ca",
-   "inhoud": 4,
-   "score": 4,
-   "topics": [
-    "covid"
-   ]
-  },
-  {
    "title": "Global Fund cuts: Zim to set priorities",
    "url": "https://www.heraldonline.co.zw/global-fund-cuts-zim-to-set-priorities/",
    "src": "Herald.co.zw",
@@ -1632,65 +1727,6 @@
    ]
   },
   {
-   "title": "The Perception of Air Quality and Community Resilience Towards Air Pollution Issues in the ...",
-   "url": "https://www.vitalstrategies.org/resources/the-perception-of-air-quality-and-community-resilience-towards-air-pollution-issues-in-the-province-of-dki-jakarta/",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-24T19:54:28+00:00",
-   "summary": "5 concentration levels exceeded the World Health Organization's air quality guidelines. The study—which also includes evaluation of current community- ...",
-   "domain": "vitalstrategies.org",
-   "inhoud": 13,
-   "score": 13
-  },
-  {
-   "title": "Why some infections spark outbreaks",
-   "url": "https://www.science.org/doi/10.1126/science.aen7008",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-24T19:12:41+00:00",
-   "summary": "World Health Organization , “Hantavirus outbreak linked to cruise ship travel, Multi-locations” (WHO Disease Outbreak News, 2 July 2026); https ...",
-   "domain": "science.org",
-   "inhoud": 6,
-   "score": 11
-  },
-  {
-   "title": "US senators urge Eisenkot to open medical evacuations for Gaza: Report",
-   "url": "https://www.middleeasteye.net/news/us-senators-urge-eisenkot-open-medical-evacuations-palestinians-gaza-report",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-24T19:12:27+00:00",
-   "summary": "The World Health Organization has said there are 6000 priority cases out of more than 21000 people who all need treatment outside the enclave.",
-   "domain": "middleeasteye.net",
-   "inhoud": 4,
-   "score": 4
-  },
-  {
-   "title": "WHO says Chinese authorities reported no epidemiological links between MERS cases",
-   "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/who-says-chinese-authorities-reported-no-epidemiological-links-between-mers-2026-12-24/",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-24T19:06:56+00:00",
-   "summary": "... , but ​that the source of ⁠infection is still ​under investigation, the World ​ Health Organization said on Thursday.",
-   "domain": "reuters.com",
-   "inhoud": 8,
-   "score": 13,
-   "topics": [
-    "mers"
-   ],
-   "also": [
-    {
-     "src": "arise.tv",
-     "title": "WHO Says No Epidemiological Links Found Between Three MERS Cases In China",
-     "url": "https://www.arise.tv/who-says-no-epidemiological-links-found-between-three-mers-cases-in-china/"
-    }
-   ],
-   "outlets": 2
-  },
-  {
    "title": "STAT+: AI chatbots can give safe medical advice — until they get pushback",
    "url": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/?utm_campaign=rss",
    "src": "STAT News",
@@ -1701,30 +1737,6 @@
    "domain": "statnews.com",
    "inhoud": -14,
    "score": -13
-  },
-  {
-   "title": "Science Talk: Migration as a Global Determinant of Health | United Nations University",
-   "url": "https://unu.edu/inweh/event/science-talk-migration-global-determinant-health",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-24T17:50:30+00:00",
-   "summary": "... Health (UNU-INWEH) and Technical Officer (Public Health and Migration) at the World Health Organization (WHO) in Geneva, will draw on the latest ...",
-   "domain": "unu.edu",
-   "inhoud": 4,
-   "score": 7
-  },
-  {
-   "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen | UN News",
-   "url": "https://news.un.org/en/story/2026/12/1169071",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-24T17:43:23+00:00",
-   "summary": "... Health Organization (WHO), the UN agency announced on Thursday ... Global perspective Human stories. Menu. Home · Global · Africa · Americas · Asia ...",
-   "domain": "news.un.org",
-   "inhoud": 12,
-   "score": 19
   },
   {
    "title": "High-intensity workouts do not raise atrial fibrillation risk in men",
@@ -1957,6 +1969,20 @@
    "domain": "statnews.com",
    "inhoud": -12,
    "score": -11
+  },
+  {
+   "title": "Head of Programs - WoS",
+   "url": "https://reliefweb.int/job/4244361/head-programs-wos",
+   "src": "ReliefWeb",
+   "feed": "ReliefWeb Health",
+   "cat": "emerg",
+   "date": "2026-12-24T07:23:41+00:00",
+   "summary": "Head of Programs - WoS ReliefWeb",
+   "domain": "reliefweb.int",
+   "fallback": true,
+   "inhoud": -20,
+   "score": -16,
+   "gnews": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YV1ZXZnhESENfNUp0UXpfU0R2WVo4SUNqOUlYQ0JKdGZZbktWM3BLbFZmQmxJeHhwdF9uVkVXbGVPSi11bElhYmJxc0lITVpwaHpDS0NxU0diUUxfUUM5bg?oc=5"
   },
   {
    "title": "Systemic Antibiotic Prophylaxis After Open Fractures and Antimicrobial Resistance in Fracture-Related Infection: Current Evidence and Knowledge Gaps",
@@ -2300,13 +2326,13 @@
    "title": "Health: WHO chief urges countries to complete pandemic agree",
    "url": "https://www.newvision.co.ug/category/health/who-chief-urges-countries-to-complete-pandemi-NV_230419_122026",
    "src": "NewVision.co.ug",
-   "feed": "PABS / IGWG",
+   "feed": "Pandemic Agreement",
    "cat": "pandemic",
    "date": "2026-12-23T13:00:05+00:00",
    "summary": "Health: WHO chief urges countries to complete pandemic agree NewVision.co.ug",
    "domain": "newvision.co.ug",
-   "inhoud": 8,
-   "score": 12,
+   "inhoud": 2,
+   "score": 6,
    "gnews": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNGFJQ1FRajUyUk9mYU00TW90N0QzNm5uN3RwMkhBUTRTei1OTGF1Ui1HTV9wUmRBNUhWOVg1V3VNZXlZRlY2MW1qcWFiemQ4QXlJRVc2ck1wV0JnMjM5bmVwMlBuWTR2MkVtOHVpUERvbUY2MmViQVFQajVFdFBDNVVjMGRnSVdJakZVWkwta0xWRjRZRVRzbFNUTUN2bHhsaThVTkZ1ZzJ5QQ?oc=5"
   },
   {
@@ -2340,6 +2366,20 @@
    "gnews": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRk1DVEhLQ0tGY25VNWR4dXFVbjBBeWM4UXBjNlJWcW44TXFlMGJZaGtSS3FTTktfeEZaWEZTelBZTXhKbHVqTUV1b3dDM1FUNDZXZnZUQkZ2anRiQnVuR1NKdXl6aXZ4alVOd0g1bDhyQTJmbUo5NFJMeWV5OUZQV2I0S3NmX2NxaU1ySm5hQWFYQQ?oc=5"
   },
   {
+   "title": "Trainer & Facilitator in Mental Health Community Healing Practices",
+   "url": "https://reliefweb.int/job/4244238/trainer-facilitator-mental-health-community-healing-practices",
+   "src": "ReliefWeb",
+   "feed": "ReliefWeb Health",
+   "cat": "emerg",
+   "date": "2026-12-23T12:01:17+00:00",
+   "summary": "Trainer & Facilitator in Mental Health Community Healing Practices ReliefWeb",
+   "domain": "reliefweb.int",
+   "fallback": true,
+   "inhoud": -20,
+   "score": -16,
+   "gnews": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONll2MTRNZmxnNWxFRnBPVmFpZ3RlLVVTMm9rUjF4ZlZiQzRfTjFfLVh2bm5BcGVUcWgzZjItT1hvS0ZQY0s2dmxOM3ZVWXZZRFNGM19YRE1KT3VpT19uWU0tVGtmNVl2cmo5SW9LdFIxSGhxU1VGcmpQWUk1ZUh3VU9SdlRsVTdRRHlDM1MzaVJnM2g4UEdfVzhIZw?oc=5"
+  },
+  {
    "title": "Logistics coordinator (F/M) - Yemen",
    "url": "https://reliefweb.int/job/4244237/logistics-coordinator-fm-yemen",
    "src": "ReliefWeb",
@@ -2367,6 +2407,18 @@
    "topics": [
     "ebola"
    ]
+  },
+  {
+   "title": "Is AI about to repeat global health’s mistake: principles first, access never?",
+   "url": "http://www.bmj.com/content/395/bmj-2026-101693.short?rss=1",
+   "src": "BMJ",
+   "feed": "BMJ",
+   "cat": "journal",
+   "date": "2026-12-23T11:56:12+00:00",
+   "summary": "In November a mathematician at Anthropic, working with an unreleased AI model, announced a proof of the Riemann hypothesis. The Guardian’s response was not awe but alarm: the most consequential discoveries are now made inside privately owned laboratories, which decide what society may know, which go",
+   "domain": "bmj.com",
+   "inhoud": 12,
+   "score": 15
   },
   {
    "title": "Clinical outcomes, safety profiles and economic considerations of BPaL-based regimens for drug-resistant tuberculosis through a gender lens: a systematic review",
@@ -4275,6 +4327,23 @@
    ]
   },
   {
+   "title": "Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response",
+   "url": "https://africacdc.org/news-item/africa-cdc-and-who-high-level-joint-mission-supports-the-drc-government-in-strengthening-ebola-response-coordination-and-scaling-up-the-village-centered-response/",
+   "src": "Home – Africa CDC",
+   "feed": "Africa CDC",
+   "cat": "global",
+   "date": "2026-12-21T19:01:32+00:00",
+   "summary": "Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response Home – Africa CDC",
+   "domain": "africacdc.org",
+   "fallback": true,
+   "inhoud": 16,
+   "score": 21,
+   "gnews": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOZGw2TFZ3aTBhRTlXNlVUVk5kVGMybXlQVEY3N1ZhcTBNM3Rsc0xDNDdxRlI4TjFEakVHS1Nud19kTWtuYW9HX3NYd2NnTk0wSzJETDZ1dlY5dlhEMzV4QTFDTFBqTmZMNEtuZWhwMHZBeDU0YWlmcEtKc1NqZFhENHk1MmlCa0FSNDIyT0lxVDlNNklESGNBejF1Tk5Wd2Q3dlQzS0IzTkpWYll1c2pjcENvNmFXa1lkSUFUSHMxdGxjRUhYeVpUaTI1MmVXY0RwclZZbVlKTUFSZzJwQVVrSExCZllvTjVLQWhnYVBwWVY3NWFteHVTdDVsTzZLQnh5WlNzakRiWldjQmk5WEdIZTNsWnl1ZU1iUmJaY19uRQ?oc=5",
+   "topics": [
+    "ebola"
+   ]
+  },
+  {
    "title": "African countries strengthen collaboration to advance sexual and reproductive health and rights",
    "url": "https://www.afro.who.int/countries/ghana/news/african-countries-strengthen-collaboration-advance-sexual-and-reproductive-health-and-rights",
    "src": "WHO Africa",
@@ -4737,21 +4806,6 @@
    ]
   },
   {
-   "title": "Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response",
-   "url": "https://africacdc.org/news-item/africa-cdc-and-who-high-level-joint-mission-supports-the-drc-government-in-strengthening-ebola-response-coordination-and-scaling-up-the-village-centered-response/",
-   "src": "Africa CDC",
-   "feed": "Africa CDC",
-   "cat": "global",
-   "date": "2026-12-21T13:42:41+00:00",
-   "summary": "Bunia- Ituri, Democratic Republic of the Congo, 21 December 2026 Under the leadership of the Government of the Democratic Republic of the Congo (DRC), the Africa Centres for Disease Control and Prevention (Africa CDC), the World Health Organization (WHO) and response partners are strengthening their",
-   "domain": "africacdc.org",
-   "inhoud": 19,
-   "score": 22,
-   "topics": [
-    "ebola"
-   ]
-  },
-  {
    "title": "‘Completely macabre’: Greenland reveals it prepared for Trump to kidnap the PM",
    "url": "https://www.politico.eu/article/greenland-jens-frederik-nielsen-donald-trump-kidnap/",
    "src": "POLITICO.eu",
@@ -5125,21 +5179,6 @@
    "gnews": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa0pTcjJhd3Fyd0lwY1ZuWXNWMlRhamVDR0FHcE42bkdqSDlhN1oyRzdLSkFxclhXbFdwYlBxTXRtSEx3VFl5TmQwZFBDQWFPRFR0dEZZUjJCZ0dGY1hBcExMUDhLcTMyLXBFdVlncDhkdDdxcF9CRG9PTmNVVng5U2xfQl9WXzZJTGVIc1ZmZDB4UQ?oc=5"
   },
   {
-   "title": "Disease Outbreak News: Middle East respiratory syndrome (MERS) – China",
-   "url": "https://www.who.int/westernpacific/news/item/20-12-2026-disease-outbreak-news--middle-east-respiratory-syndrome-(mers)---china",
-   "src": "Health Emergency",
-   "feed": "Health Emergency",
-   "cat": "emerg",
-   "date": "2026-12-21T05:27:03+00:00",
-   "summary": "Emergency medical teams · The Global Outbreak Alert and Response Network (GOARN) · Preparedness · Data · Health Data Platform >> · About us · Overview.",
-   "domain": "who.int",
-   "inhoud": 9,
-   "score": 16,
-   "topics": [
-    "mers"
-   ]
-  },
-  {
    "title": "EU health in 2026: A year of Trump turmoil and Swedish drama",
    "url": "https://www.rapporteur.com/news/eu-health-in-2026-a-year-of-trump-turmoil-and-swedish-drama/",
    "src": "Rapporteur (ex-Euractiv)",
@@ -5217,20 +5256,6 @@
    "topics": [
     "zika"
    ]
-  },
-  {
-   "title": "Manager des Ressources Humaines et Administration",
-   "url": "https://reliefweb.int/job/4243291/manager-des-ressources-humaines-et-administration",
-   "src": "ReliefWeb",
-   "feed": "ReliefWeb Health",
-   "cat": "emerg",
-   "date": "2026-12-21T00:00:00+00:00",
-   "summary": "Manager des Ressources Humaines et Administration ReliefWeb",
-   "domain": "reliefweb.int",
-   "fallback": true,
-   "inhoud": -20,
-   "score": -16,
-   "gnews": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVnpXVkttNFVvQmd5Y2szX0ZiXzJ1ZzRjNFc0OS1OM1pjZDZqU3ZSMUxGTFN4cEh4RFJqWmFaYkZObWtKOXJmUFd3UkdzSkxuZEZkYUFuVUVxamd3MnpUd2NCc19wek5OVWxmY3Z6M2dUNWpTcmdjTzF1SElRaFlNaGhsU0FCRmFWajU0?oc=5"
   },
   {
    "title": "WHO chief concludes DR Congo visit with urgent appeal for peace to stop Ebola",
@@ -5395,20 +5420,6 @@
    "topics": [
     "influenza"
    ]
-  },
-  {
-   "title": "Health and Wellbeing Technical Advisor",
-   "url": "https://reliefweb.int/job/4243631/health-and-wellbeing-technical-advisor",
-   "src": "ReliefWeb",
-   "feed": "ReliefWeb Health",
-   "cat": "emerg",
-   "date": "2026-12-19T02:10:46+00:00",
-   "summary": "Health and Wellbeing Technical Advisor ReliefWeb",
-   "domain": "reliefweb.int",
-   "fallback": true,
-   "inhoud": -20,
-   "score": -16,
-   "gnews": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8wQTBuejNVYkZsLUdRYWl5ZWhOUzBjUlpYTXRZTDVpZVpId01nNTJ0RkRTXzE4N3Y3SndXU3lLcEtxYllaTmkydVZvQ0haZ2NBdi00SzRkOUdnY2JGbmRpVTF4bmNQbUFBU1pXZVZGZHIwMWpHN1BndFBBaUY?oc=5"
   },
   {
    "title": "European Commission To Open Public Consultation On Review Of Health Claims Regulation",
@@ -7641,20 +7652,6 @@
    "domain": "ecdc.europa.eu",
    "inhoud": 6,
    "score": 9
-  },
-  {
-   "title": "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’",
-   "url": "https://news.un.org/en/story/2026/12/1169015",
-   "src": "UN News",
-   "feed": "UN News Health",
-   "cat": "who",
-   "date": "2026-12-16T16:57:06+00:00",
-   "summary": "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’ UN News",
-   "domain": "news.un.org",
-   "fallback": true,
-   "inhoud": 0,
-   "score": 5,
-   "gnews": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE80LUtQMGFoSnVaQ3FTWGFNNUhKcE5iV1J5RThoY0ZTNk1ybEY2ZHJSOWhwX2tVUjRRTE93WnpEMnFvTGpRbFhaQzcweHh2V2FJWVBfUU8xSQ?oc=5"
   },
   {
    "title": "Basilea Pharmaceutica and CARB-X sign five-year framework to co-support up to five antibiotic projects",
