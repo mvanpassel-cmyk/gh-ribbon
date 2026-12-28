@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T20:13:31+00:00",
- "feeds_ok": 61,
+ "generated": "2026-12-28T00:10:38+00:00",
+ "feeds_ok": 62,
  "feeds_tot": 62,
  "status": {
   "WHO News": {
@@ -160,16 +160,15 @@
   },
   "Africa CDC": {
    "ok": true,
-   "msg": "11 items (via kandidaat 2)",
+   "msg": "10 items",
    "cat": "global",
-   "via": 2,
-   "fallback": true,
-   "newest": "2026-12-21",
-   "errors": "[1] URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
+   "via": 1,
+   "fallback": false,
+   "newest": "2026-12-23"
   },
   "Think Global Health": {
    "ok": true,
-   "msg": "12 items",
+   "msg": "11 items",
    "cat": "global",
    "via": 1,
    "fallback": true,
@@ -183,7 +182,7 @@
    "via": 1,
    "fallback": false,
    "search": true,
-   "newest": "2026-12-27"
+   "newest": "2026-12-16"
   },
   "UNAIDS": {
    "ok": true,
@@ -258,7 +257,7 @@
    "cat": "eu",
    "via": 1,
    "fallback": true,
-   "newest": "2026-12-24"
+   "newest": "2026-12-26"
   },
   "Rijksoverheid VWS": {
    "ok": true,
@@ -322,7 +321,7 @@
   },
   "ReAct": {
    "ok": true,
-   "msg": "9 items",
+   "msg": "8 items",
    "cat": "amr",
    "via": 1,
    "fallback": true,
@@ -344,7 +343,7 @@
    "via": 1,
    "fallback": false,
    "search": true,
-   "newest": "2026-12-17"
+   "newest": "2026-12-02"
   },
   "WHO NTDs": {
    "ok": true,
@@ -476,9 +475,13 @@
    "newest": "2026-12-22"
   },
   "Politico EU Health": {
-   "ok": false,
-   "msg": "RuntimeError: [1] HTTPError: HTTP Error 403: Forbidden | [2] ValueError: 0 entries",
-   "cat": "policy"
+   "ok": true,
+   "msg": "12 items (via kandidaat 2)",
+   "cat": "policy",
+   "via": 2,
+   "fallback": true,
+   "newest": "2026-12-27",
+   "errors": "[1] HTTPError: HTTP Error 403: Forbidden"
   },
   "Rapporteur (ex-Euractiv)": {
    "ok": true,
@@ -502,7 +505,7 @@
    "cat": "news",
    "via": 1,
    "fallback": false,
-   "newest": "2026-12-23"
+   "newest": "2026-12-27"
   },
   "Bhekisisa": {
    "ok": true,
@@ -523,6 +526,84 @@
   }
  },
  "items": [
+  {
+   "title": "2026 in environment and climate",
+   "url": "https://www.pbs.org/newshour/science/2026-in-environment-and-climate",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2026-12-27T20:51:54+00:00",
+   "summary": "Subscribe to our Science Newsletter to explore the wide worlds of science, health and technology. ... international agreements forged in the UN's 2022 ...",
+   "domain": "pbs.org",
+   "inhoud": 6,
+   "score": 9
+  },
+  {
+   "title": "The number of confirmed Ebola cases in Congo tops 14000, government says",
+   "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2026-12-27T20:40:43+00:00",
+   "summary": "The World Health Organization said last week that insecurity — particularly in Ituri and North Kivu — was hindering response efforts. More than 130 ...",
+   "domain": "npr.org",
+   "inhoud": 7,
+   "score": 10,
+   "topics": [
+    "ebola"
+   ]
+  },
+  {
+   "title": "Scoop: Director of the $1.2 billion Food for Peace program departs USDA",
+   "url": "https://www.devex.com/news/scoop-director-of-the-1-2-billion-food-for-peace-program-departs-usda-1114208",
+   "src": "Devex Global Health",
+   "feed": "Devex Global Health",
+   "cat": "news",
+   "date": "2026-12-27T19:33:58+00:00",
+   "summary": "Mary Parrish has led the Food for Peace program since March of 2026, overseeing a rotating cast of temporary detailees throughout the year.",
+   "domain": "devex.com",
+   "inhoud": 0,
+   "score": 5
+  },
+  {
+   "title": "Ebola cases soar to 14000 in DR Congo | Health News",
+   "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-27T18:12:28+00:00",
+   "summary": "On Friday, the World Health Organization said insecurity, particularly in Ituri and North Kivu, was hindering response efforts. More than 130 attacks ...",
+   "domain": "aljazeera.com",
+   "inhoud": 4,
+   "score": 9,
+   "topics": [
+    "ebola"
+   ]
+  },
+  {
+   "title": "use of clinical simulation in gestational risk assessment Global strategy for women's health",
+   "url": "https://www.scielo.br/j/reben/a/Q5QngqCP5hYdMpYzsKkWWWH/?lang=en&ilang=pt_BR",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2026-12-27T17:54:20+00:00",
+   "summary": "Women's health is a central priority on global public health agendas. Within public policy frameworks, prenatal care is a well-established ...",
+   "domain": "scielo.br",
+   "inhoud": 6,
+   "score": 6
+  },
+  {
+   "title": "Rewiring Global Health : Capital, Collaboration and Access in the Age of AI",
+   "url": "https://onyourmark.bio/event/rewiring-global-health-capital-collaboration-and-access-in-the-age-of-",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2026-12-27T17:52:58+00:00",
+   "summary": "Rewiring Global Health : Capital, Collaboration and Access in the Age of AI in San Francisco on Tuesday, January 12 during JPM Week 2027.",
+   "domain": "onyourmark.bio",
+   "inhoud": 4,
+   "score": 4
+  },
   {
    "title": "Ebola epidemic claims over 7,000 lives from nearly 14,000 cases in DR Congo",
    "url": "https://www.euronews.com/2026/12/27/ebola-epidemic-claims-over-7000-lives-from-nearly-14000-cases-in-dr-congo",
@@ -627,7 +708,7 @@
    "src": "WHO Alert",
    "feed": "WHO Alert",
    "cat": "who",
-   "date": "2026-12-27T15:53:19+00:00",
+   "date": "2026-12-27T15:44:14+00:00",
    "summary": "The World Health Organization said last week that insecurity — particularly in Ituri and North Kivu — was hindering response efforts. More than ...",
    "domain": "kob.com",
    "inhoud": 4,
@@ -880,6 +961,20 @@
    "domain": "passblue.com",
    "inhoud": 8,
    "score": 13
+  },
+  {
+   "title": "Working Party on Plant Health - Roosendaal Group, 25 February 2027",
+   "url": "https://www.consilium.europa.eu/en/meetings/mpo/2027/2/wp-on-plants-and-plant-health-questions-roosendaal-group-(374383)/",
+   "src": "Council, European Union",
+   "feed": "Council of the EU (health)",
+   "cat": "eu",
+   "date": "2026-12-26T21:07:24+00:00",
+   "summary": "Working Party on Plant Health - Roosendaal Group, 25 February 2027 Council, European Union",
+   "domain": "consilium.europa.eu",
+   "fallback": true,
+   "inhoud": 0,
+   "score": 5,
+   "gnews": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM0poNW11a0trOWpEMXdLYjU1RHJDaEdQcHJaRHF0a1VWaEF2U3drWU9oaE94R285eW8xWW1USi10b21yelpQMk4tU0dwMXFBWjZYNmVTWVF2a1RWRGlaMDU4RnRMY2UzMWtsU25sTUJTcUptb0Y0UXNueFFwa2ZTekZtdjlEUE1icnMzSTdWa1dBMFRVN0FCdEk5ZWVYNFpBTi1jS1dyNWVGY3RmckIzZjl0cE1oUVAyOTRBZmtB?oc=5"
   },
   {
    "title": "IRC aims to expand aid in Gaza",
@@ -1307,6 +1402,20 @@
    "score": 4
   },
   {
+   "title": "CHILE: Environmental Emergency – Los Bronces Mine, Chile - Situation Report N°2",
+   "url": "https://reliefweb.int/report/chile/chile-environmental-emergency-los-bronces-mine-chile-situation-report-ndeg2",
+   "src": "ReliefWeb",
+   "feed": "ReliefWeb Health",
+   "cat": "emerg",
+   "date": "2026-12-25T21:27:05+00:00",
+   "summary": "CHILE: Environmental Emergency – Los Bronces Mine, Chile - Situation Report N°2 ReliefWeb",
+   "domain": "reliefweb.int",
+   "fallback": true,
+   "inhoud": 0,
+   "score": 4,
+   "gnews": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZXBubE8wU2pQb195UmduVTVENW1qQkVCQVl0RzhCNXREV2FlNTdkTUczakQtWjItVzQyRlVvSDV5US0tUEN0VFVmd0l3cEp0cU1pY2lBQUZZa3ZwSWpid3d0UVZfMnVUcjRFNnM5V09SYlRxUldISzZ6eXdfQjBfUHNFaWlzbnVXSVpRdjZiMzdIOUVtR3pGUkw4X3lsc3BHaVFEaC1ib1dzUmdlM0dV?oc=5"
+  },
+  {
    "title": "Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria",
    "url": "https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/",
    "src": "WHO Alert",
@@ -1582,21 +1691,6 @@
    "score": 4
   },
   {
-   "title": "WHO Says No Epidemiological Links Found Between Three MERS Cases In China",
-   "url": "https://www.arise.tv/who-says-no-epidemiological-links-found-between-three-mers-cases-in-china/",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-25T06:33:32+00:00",
-   "summary": "The World Health Organization (WHO) has said Chinese authorities ... In a statement on Thursday, the global health agency said it had ...",
-   "domain": "arise.tv",
-   "inhoud": 4,
-   "score": 4,
-   "topics": [
-    "mers"
-   ]
-  },
-  {
    "title": "Federal judge rules in favor of Kentucky, other states in healthcare grant funding lawsuit",
    "url": "https://nkytribune.com/2026/12/federal-judge-rules-in-favor-of-kentucky-other-states-in-healthcare-grant-funding-lawsuit/",
    "src": "Northern Kentucky Tribune",
@@ -1663,42 +1757,6 @@
    ]
   },
   {
-   "title": "We'll soon find out if banning social media boosts children's mental health",
-   "url": "https://www.newscientist.com/article/2602885-well-soon-find-out-if-banning-social-media-boosts-childrens-mental-health/",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-25T02:02:14+00:00",
-   "summary": "An acceleration in the rate of global warming, coupled with a super-sized El Niño, means 2027 is expected to smash temperature records. 4 min read ...",
-   "domain": "newscientist.com",
-   "inhoud": 4,
-   "score": 4
-  },
-  {
-   "title": "$2 billion committed to address eye care interventions",
-   "url": "https://www.healio.com/news/ophthalmology/20261223/2-billion-committed-to-address-eye-care-interventions",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-25T01:54:11+00:00",
-   "summary": "WHO aims to eliminate cataracts as a global health problem by 2045. Delegates from around the world agreed to commit more than $2 billion to ...",
-   "domain": "healio.com",
-   "inhoud": 5,
-   "score": 5
-  },
-  {
-   "title": "The 2027 Claims-Based Maternity Care Measure Framework",
-   "url": "https://policycentermmh.org/maternity-care-measures/",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-25T01:16:06+00:00",
-   "summary": "... global obstetric billing codes (such as 59400 and 59510) will officially ... The Policy Center for Maternal Mental Health and Healthy Moms Health ...",
-   "domain": "policycentermmh.org",
-   "inhoud": 4,
-   "score": 4
-  },
-  {
    "title": "Global Fund cuts: Zim to set priorities",
    "url": "https://www.heraldonline.co.zw/global-fund-cuts-zim-to-set-priorities/",
    "src": "Herald.co.zw",
@@ -1710,21 +1768,6 @@
    "inhoud": 0,
    "score": 3,
    "gnews": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5FVTZTZnRCdkVZYngyRkRoR09udDFKeFVzTVcwN19HYW9ISzBJM3dTUzlRTEdaUng4aE9kNG01d0FRRFFsQjRHRThUNXZSWmtJQTM1OUh3NmJfN1hpQ1MwTEFKdlN4Qjl0N19mbmFyYTltSmZOTnlaVWhn?oc=5"
-  },
-  {
-   "title": "Science Talk: What Do Drought and Flooding Have to Do with HIV Prevention and Care?",
-   "url": "https://unu.edu/inweh/event/science-talk-what-do-drought-and-flooding-have-do-hiv-prevention-and-care",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-24T20:16:33+00:00",
-   "summary": "Carmen Logie, Full Professor and Tier 1 Canada Research Chair in Social and Environmental Justice for Global Health Equity at the Factor-Inwentash ...",
-   "domain": "unu.edu",
-   "inhoud": 9,
-   "score": 12,
-   "topics": [
-    "hiv"
-   ]
   },
   {
    "title": "STAT+: AI chatbots can give safe medical advice — until they get pushback",
@@ -4327,23 +4370,6 @@
    ]
   },
   {
-   "title": "Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response",
-   "url": "https://africacdc.org/news-item/africa-cdc-and-who-high-level-joint-mission-supports-the-drc-government-in-strengthening-ebola-response-coordination-and-scaling-up-the-village-centered-response/",
-   "src": "Home – Africa CDC",
-   "feed": "Africa CDC",
-   "cat": "global",
-   "date": "2026-12-21T19:01:32+00:00",
-   "summary": "Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response Home – Africa CDC",
-   "domain": "africacdc.org",
-   "fallback": true,
-   "inhoud": 16,
-   "score": 21,
-   "gnews": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOZGw2TFZ3aTBhRTlXNlVUVk5kVGMybXlQVEY3N1ZhcTBNM3Rsc0xDNDdxRlI4TjFEakVHS1Nud19kTWtuYW9HX3NYd2NnTk0wSzJETDZ1dlY5dlhEMzV4QTFDTFBqTmZMNEtuZWhwMHZBeDU0YWlmcEtKc1NqZFhENHk1MmlCa0FSNDIyT0lxVDlNNklESGNBejF1Tk5Wd2Q3dlQzS0IzTkpWYll1c2pjcENvNmFXa1lkSUFUSHMxdGxjRUhYeVpUaTI1MmVXY0RwclZZbVlKTUFSZzJwQVVrSExCZllvTjVLQWhnYVBwWVY3NWFteHVTdDVsTzZLQnh5WlNzakRiWldjQmk5WEdIZTNsWnl1ZU1iUmJaY19uRQ?oc=5",
-   "topics": [
-    "ebola"
-   ]
-  },
-  {
    "title": "African countries strengthen collaboration to advance sexual and reproductive health and rights",
    "url": "https://www.afro.who.int/countries/ghana/news/african-countries-strengthen-collaboration-advance-sexual-and-reproductive-health-and-rights",
    "src": "WHO Africa",
@@ -4806,6 +4832,21 @@
    ]
   },
   {
+   "title": "Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response",
+   "url": "https://africacdc.org/news-item/africa-cdc-and-who-high-level-joint-mission-supports-the-drc-government-in-strengthening-ebola-response-coordination-and-scaling-up-the-village-centered-response/",
+   "src": "Africa CDC",
+   "feed": "Africa CDC",
+   "cat": "global",
+   "date": "2026-12-21T13:42:41+00:00",
+   "summary": "Bunia- Ituri, Democratic Republic of the Congo, 21 December 2026 Under the leadership of the Government of the Democratic Republic of the Congo (DRC), the Africa Centres for Disease Control and Prevention (Africa CDC), the World Health Organization (WHO) and response partners are strengthening their",
+   "domain": "africacdc.org",
+   "inhoud": 19,
+   "score": 22,
+   "topics": [
+    "ebola"
+   ]
+  },
+  {
    "title": "‘Completely macabre’: Greenland reveals it prepared for Trump to kidnap the PM",
    "url": "https://www.politico.eu/article/greenland-jens-frederik-nielsen-donald-trump-kidnap/",
    "src": "POLITICO.eu",
@@ -5163,20 +5204,6 @@
    "inhoud": -20,
    "score": -16,
    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQazVCeTJ3bFlpaUdVLU1IV05HdlJ4Nm5CSU0yUVF1a245WjR5VFN6ckd2dm9fUU84Zjczc1pwY1lRWDVUWFZWU3QtTXdiUnJoRzNTcnloVXh4THdVR3hvV3FNN3ZRaHNkUDdYNmVVT3A3T0hUQU43SU0wcmVqREtKVWRoRUw?oc=5"
-  },
-  {
-   "title": "Project Manager, Cairo Culinary Training Programme – DAPP",
-   "url": "https://reliefweb.int/job/4243739/project-manager-cairo-culinary-training-programme-dapp",
-   "src": "ReliefWeb",
-   "feed": "ReliefWeb Health",
-   "cat": "emerg",
-   "date": "2026-12-21T06:52:16+00:00",
-   "summary": "Project Manager, Cairo Culinary Training Programme – DAPP ReliefWeb",
-   "domain": "reliefweb.int",
-   "fallback": true,
-   "inhoud": -20,
-   "score": -16,
-   "gnews": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa0pTcjJhd3Fyd0lwY1ZuWXNWMlRhamVDR0FHcE42bkdqSDlhN1oyRzdLSkFxclhXbFdwYlBxTXRtSEx3VFl5TmQwZFBDQWFPRFR0dEZZUjJCZ0dGY1hBcExMUDhLcTMyLXBFdVlncDhkdDdxcF9CRG9PTmNVVng5U2xfQl9WXzZJTGVIc1ZmZDB4UQ?oc=5"
   },
   {
    "title": "EU health in 2026: A year of Trump turmoil and Swedish drama",
@@ -6332,20 +6359,6 @@
    ]
   },
   {
-   "title": "UN powers propose interim leader as race to succeed Guterres stalls",
-   "url": "https://www.devex.com/news/un-powers-propose-interim-leader-as-race-to-succeed-guterres-stalls-114163",
-   "src": "Devex",
-   "feed": "Devex Global Health",
-   "cat": "news",
-   "date": "2026-12-18T00:00:00+00:00",
-   "summary": "UN powers propose interim leader as race to succeed Guterres stalls Devex",
-   "domain": "devex.com",
-   "fallback": true,
-   "inhoud": 0,
-   "score": 4,
-   "gnews": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTmsxdWdDcGFSRmtYOTFaMTVSUWFsUndGX05ockhuWTBDdDB4bjUtNVg1cldfYmlTMmU4VktkYTBwTXV2NDJBZTUwRTkwdlBqTzVDY3QyUm9mVF8xS2s0YUw4RnNQRkRTcnJvMWhsbUprUThvTnlrTnI4LXhua3ZTYjhwRzdLYTBiTGlNcGstb2h2dmc0dEM0UjRYU0tMMDRqZUJR?oc=5"
-  },
-  {
    "title": "[Comment] Limitations of using large, publicly available databases for studying delirium",
    "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02341-X/fulltext?rss=yes",
    "src": "The Lancet",
@@ -6995,32 +7008,6 @@
    "gnews": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOWI5OFBRVDBma0tPZGVZY0pLOExGQUFCTGM0RlJfNGpDVFBBbldwWEN6QzZoZEh2OXhEWW5mMVdKZ0Y4bmFYUTZjYlQ1ZnlGTG9qNElzVi1JbVVjdDdRemk4RnE3Rk1ENi1XX0ZsdzNZQTV0RUM4dzdPYXpHdVZWMDlWcE9LVTI2SzRpTUxDSG1yYlBxVzZJeVBrREI0R3duS1VVNV9pdmZ6S0M0MmZMcWJn?oc=5"
   },
   {
-   "title": "Commission adopts guidance to help EU countries monitor soil health",
-   "url": "https://environment.ec.europa.eu/news/commission-adopts-guidance-help-monitor-soil-health-2026-12-17_en",
-   "src": "environment.ec.europa.eu",
-   "feed": "EU health policy",
-   "cat": "eu",
-   "date": "2026-12-17T09:33:13+00:00",
-   "summary": "Commission adopts guidance to help EU countries monitor soil health environment.ec.europa.eu",
-   "domain": "environment.ec.europa.eu",
-   "inhoud": 6,
-   "score": 14,
-   "gnews": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTkl0TWplUEI2R05QYXkzVW5uTkh2cm8zWVdXSjlYRndRM293SVNaNEp2a0JublA0cmtJa2EtUGJrb0lub1Zobzc5eVJtNm91VTN6ZTJJMTlDUDA2ZEtBZC1ZLWp0Ymt6N0ltV0VNZ1JyNnR1N0ZZOHRYTjBIRXd5bnJST2xSQUptbEs1dnFvUG1RemlrMzgwdzcyNTd6NFI2QmEtTUNR?oc=5",
-   "also": [
-    {
-     "src": "Agence Europe",
-     "title": "European Commission publishes first guidance on soil health",
-     "url": "https://agenceurope.eu/en/bulletin/article/14006/23/european-commission-publishes-first-guidance-on-soil-health"
-    },
-    {
-     "src": "Legal 500",
-     "title": "The European Commission Publishes Its Proposal On The European Health Data Space (EHDS)",
-     "url": "https://www.legal500.com/intelligence/united-states/food-drugs-healthcare-life-sciences/the-european-commission-publishes-its-proposal-on-the-european-health-data-space-ehds"
-    }
-   ],
-   "outlets": 3
-  },
-  {
    "title": "Polish drugmakers press EU health committee to boost competitiveness first [Partner Content]",
    "url": "https://www.rapporteur.com/news/polish-drugmakers-press-eu-health-committee-to-put-competitiveness-first/",
    "src": "Rapporteur (ex-Euractiv)",
@@ -7102,6 +7089,32 @@
    "inhoud": 0,
    "score": 2,
    "gnews": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMUFIVnFQVk15bzU5Q2dKYV9KZU1EMHY5ejRoQ1ZnX3ZhUnZhLU5zdVByZzh5R0E0d2V6eTByY0hyXzhtdWZjcDdPMUFIYlkwZnFWbWhvOGtFdEp3YzE1RGgzTVB5VWlBa29VcG55Z2NEMmZaQnF3Q0FBWGw1Uy1TbEJGMk9icDJyWDk3b013?oc=5"
+  },
+  {
+   "title": "Commission adopts guidance to help EU countries monitor soil health",
+   "url": "https://environment.ec.europa.eu/news/commission-adopts-guidance-help-monitor-soil-health-2026-12-17_en",
+   "src": "environment.ec.europa.eu",
+   "feed": "EU health policy",
+   "cat": "eu",
+   "date": "2026-12-17T08:00:00+00:00",
+   "summary": "Commission adopts guidance to help EU countries monitor soil health environment.ec.europa.eu",
+   "domain": "environment.ec.europa.eu",
+   "inhoud": 6,
+   "score": 14,
+   "gnews": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTkl0TWplUEI2R05QYXkzVW5uTkh2cm8zWVdXSjlYRndRM293SVNaNEp2a0JublA0cmtJa2EtUGJrb0lub1Zobzc5eVJtNm91VTN6ZTJJMTlDUDA2ZEtBZC1ZLWp0Ymt6N0ltV0VNZ1JyNnR1N0ZZOHRYTjBIRXd5bnJST2xSQUptbEs1dnFvUG1RemlrMzgwdzcyNTd6NFI2QmEtTUNR?oc=5",
+   "also": [
+    {
+     "src": "Agence Europe",
+     "title": "European Commission publishes first guidance on soil health",
+     "url": "https://agenceurope.eu/en/bulletin/article/14006/23/european-commission-publishes-first-guidance-on-soil-health"
+    },
+    {
+     "src": "Legal 500",
+     "title": "The European Commission Publishes Its Proposal On The European Health Data Space (EHDS)",
+     "url": "https://www.legal500.com/intelligence/united-states/food-drugs-healthcare-life-sciences/the-european-commission-publishes-its-proposal-on-the-european-health-data-space-ehds"
+    }
+   ],
+   "outlets": 3
   },
   {
    "title": "Eritrea’s Quiet Victory Over Trachoma: How Sustained Public Health Beat Preventable Blindness",
@@ -9907,18 +9920,6 @@
    "inhoud": 19,
    "score": 27,
    "gnews": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNUGtCQ2UzVFppQnU3OTJORXZJZ2NvYU9sckJ3TmQzWkF6cGNLWnF4WGdXY01aUmtrbHNwQlMwQVVuTVVOd2JXc1p5dXlmbkthRFVRUmpqM09yNGlGX2JrZE5HVDgzOU45bmktTThDdXhmZzE0YUJRRTlNTUZoZnhnYU1oU1BsNC1MNlJCOE1NdzhPenlCZVFIQkJxUHh0cVFuY0tYd0FRdmZxM0RDOTUyakdRWTdVS3FFLVpNT1UwM1R6VWNIdE1GdFZjaXlBWTVRWkVrUHN0a2l5bXlvSWpDRGVTOFFBNDhtdnNLODdzU2dESzFILTFjN3VHRE9NcmQtMVpvN3p2NEtfX1FXQUhMN1lEb0p1b2ZaWGp3X2pmV1VKQQ?oc=5"
-  },
-  {
-   "title": "Planned Parenthood is critical to birth control access in the United States",
-   "url": "https://www.guttmacher.org/video/planned-parenthood-critical-birth-control-access-united-states",
-   "src": "Guttmacher",
-   "feed": "Guttmacher",
-   "cat": "srhr",
-   "date": "2026-11-12T23:26:30+00:00",
-   "summary": "Planned Parenthood is critical to birth control access in the United States sramashwar November 12, 2026 Exclude from search No Video Type YouTube Short",
-   "domain": "guttmacher.org",
-   "inhoud": 0,
-   "score": 2
   },
   {
    "title": "The International Health Regulation (2005) Implementation In Nigeria – September 2025",
