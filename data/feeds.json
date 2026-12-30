@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T11:26:17+00:00",
+ "generated": "2026-12-30T18:41:35+00:00",
  "feeds_ok": 62,
  "feeds_tot": 62,
  "status": {
@@ -61,11 +61,11 @@
   },
   "CIDRAP Public Health": {
    "ok": true,
-   "msg": "9 items (via kandidaat 2)",
+   "msg": "10 items (via kandidaat 2)",
    "cat": "promed",
    "via": 2,
    "fallback": true,
-   "newest": "2026-12-24",
+   "newest": "2026-12-25",
    "errors": "[1] HTTPError: HTTP Error 403: Forbidden"
   },
   "CIDRAP Pandemic Influenza": {
@@ -103,7 +103,7 @@
   },
   "ReliefWeb Health": {
    "ok": true,
-   "msg": "10 items (via kandidaat 2)",
+   "msg": "9 items (via kandidaat 2)",
    "cat": "emerg",
    "via": 2,
    "fallback": true,
@@ -116,7 +116,7 @@
    "cat": "emerg",
    "via": 1,
    "fallback": false,
-   "newest": "2026-12-29"
+   "newest": "2026-12-30"
   },
   "Global Health": {
    "ok": true,
@@ -253,7 +253,7 @@
   },
   "Council of the EU (health)": {
    "ok": true,
-   "msg": "9 items",
+   "msg": "8 items",
    "cat": "eu",
    "via": 1,
    "fallback": true,
@@ -269,13 +269,11 @@
   },
   "RIVM": {
    "ok": true,
-   "msg": "7 items (via kandidaat 2)",
+   "msg": "12 items",
    "cat": "eu",
-   "via": 2,
-   "fallback": true,
-   "newest": "2026-02-10",
-   "stale": true,
-   "errors": "[1] URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "via": 1,
+   "fallback": false,
+   "newest": "2026-12-21"
   },
   "CIDRAP Stewardship": {
    "ok": true,
@@ -389,8 +387,7 @@
    "via": 1,
    "fallback": false,
    "search": true,
-   "newest": "2026-11-13",
-   "stale": true
+   "newest": "2026-12-30"
   },
   "IHR amendments": {
    "ok": true,
@@ -459,7 +456,7 @@
    "cat": "policy",
    "via": 1,
    "fallback": false,
-   "newest": "2026-12-29"
+   "newest": "2026-12-30"
   },
   "KFF Global Health Policy": {
    "ok": true,
@@ -475,7 +472,7 @@
    "cat": "policy",
    "via": 1,
    "fallback": false,
-   "newest": "2026-12-29"
+   "newest": "2026-12-30"
   },
   "Politico EU Health": {
    "ok": true,
@@ -483,7 +480,7 @@
    "cat": "policy",
    "via": 2,
    "fallback": true,
-   "newest": "2026-12-29",
+   "newest": "2026-12-30",
    "errors": "[1] HTTPError: HTTP Error 403: Forbidden"
   },
   "Rapporteur (ex-Euractiv)": {
@@ -530,6 +527,241 @@
  },
  "items": [
   {
+   "title": "Yemen: Airstrikes near Mokha General hospital damage facility",
+   "url": "https://www.msf.org/yemen-airstrikes-near-mokha-general-hospital-damage-facility",
+   "src": "MSF",
+   "feed": "MSF",
+   "cat": "emerg",
+   "date": "2026-12-30T17:18:53+00:00",
+   "summary": "Airstrikes near Mokha General hospital, in southwestern Yemen have damaged the facility, forcing the evacuation of patients and briefly closing the emergency department.",
+   "domain": "msf.org",
+   "inhoud": 0,
+   "score": 2
+  },
+  {
+   "title": "The U.S. Has Eliminated Several Infectious Diseases, but That Doesn't Mean They Can't Return",
+   "url": "https://www.discovermagazine.com/the-u-s-has-eliminated-several-infectious-diseases-but-that-doesn-t-mean-they-can-t-return-50198",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-30T16:20:15+00:00",
+   "summary": "But it was not until 1967 that the World Health Organization began a sustained and eventually successful effort to eliminate the scourge. In 1977 ...",
+   "domain": "discovermagazine.com",
+   "inhoud": 8,
+   "score": 8
+  },
+  {
+   "title": "IDPH Marks Public Health Milestones of 2026 and Looks Ahead to New Year",
+   "url": "https://dph.illinois.gov/content/soi/idph/en/resource-center/news/2026/december/30-release.html",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-30T16:06:16+00:00",
+   "summary": "After the United States completed its withdrawal from the World Health Organization , the State of Illinois joined the WHO's Global Outbreak Alert and ...",
+   "domain": "dph.illinois.gov",
+   "inhoud": 4,
+   "score": 7
+  },
+  {
+   "title": "Healthcare AI adoption must balance speed and safety",
+   "url": "https://www.healthcareitnews.com/news/healthcare-ai-adoption-must-balance-speed-and-safety",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2026-12-30T16:03:33+00:00",
+   "summary": "Subscribe today! Add Healthcare IT News to your network. Facebook · Linkedin. April 5-8, 2027 | Chicago, IL. HIMSS Global Health Conference & ...",
+   "domain": "healthcareitnews.com",
+   "inhoud": 4,
+   "score": 1
+  },
+  {
+   "title": "WHO urges countries to strengthen pandemic preparedness, warns next outbreak could ...",
+   "url": "https://www.chinimandi.com/who-urges-countries-to-strengthen-pandemic-preparedness-warns-next-outbreak-could-emerge-anytime/",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-30T15:54:34+00:00",
+   "summary": "The World Health Organization (WHO) has urged governments to step up preparations for future health emergencies, warning that another pandemic ...",
+   "domain": "chinimandi.com",
+   "inhoud": 18,
+   "score": 18,
+   "also": [
+    {
+     "src": "risingkashmir.com",
+     "title": "WHO chief warns next pandemic could strike anytime, urges global preparedness",
+     "url": "https://risingkashmir.com/world/who-chief-warns-next-pandemic-could-strike-anytime-urges-global-preparedness-12961695"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "title": "Greek PM bans ministers from testifying in spyware case",
+   "url": "https://www.politico.eu/article/greek-pm-kyriakos-mitsotakis-bans-his-ministers-from-testifying-in-spyware-trial/",
+   "src": "POLITICO.eu",
+   "feed": "Politico EU Health",
+   "cat": "policy",
+   "date": "2026-12-30T15:44:00+00:00",
+   "summary": "Greek PM bans ministers from testifying in spyware case POLITICO.eu",
+   "domain": "politico.eu",
+   "fallback": true,
+   "inhoud": 0,
+   "score": 4,
+   "gnews": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSlBVSXhYUmJMZ0t6NnFxTHFidlNXLUc1eVhrc2Z2RjY3WDlCclh5RmNKMm92bEVDX3FaNHlLbC1wZV9PS0s2WFF2X0hSdWtZZ3hDd2xhLWgzMkMydnhOaEtSRlpoOUs2ZXNvcXFpaWJoYWNHS2hYblVQSTh4b2JzR25qV1pmOUNKZVlGb2YwRnZMdXVoT19VQlFfbHY0czcyb1RzZ2FVeU5ObkxicVVxT3JmUQ?oc=5"
+  },
+  {
+   "title": "OSU researcher lands $2.5M to map global leishmaniasis hotspots",
+   "url": "https://www.cleveland.com/healthfit/2026/12/osu-researcher-lands-25m-to-map-global-leishmaniasis-hotspots.html",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-30T15:20:19+00:00",
+   "summary": "Satoskar has focused his career on raising awareness of the disease that the World Health Organization lists as one of the most neglected in the world ...",
+   "domain": "cleveland.com",
+   "inhoud": 6,
+   "score": 6,
+   "topics": [
+    "leishmaniasi"
+   ]
+  },
+  {
+   "title": "Re-engineering a Frontline Health Workforce",
+   "url": "https://www.jsi.org/insights/ethiopia-frontline-health-workforce/",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2026-12-30T15:18:53+00:00",
+   "summary": "... global health expertise and a network of trusted relationships. ... A group of health care workers sit together at a meeting, a male health care.",
+   "domain": "jsi.org",
+   "inhoud": 4,
+   "score": 4
+  },
+  {
+   "title": "Global Health EDCTP3 - malaria",
+   "url": "https://www.linkedin.com/posts/global-health-edctp3_malaria-activity-7544054877987950592-8Jxs",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2026-12-30T15:14:22+00:00",
+   "summary": "2026 brought a breakthrough for the tiniest patients. The World Health Organization approved the first #malaria treatment designed specifically ...",
+   "domain": "linkedin.com",
+   "inhoud": 9,
+   "score": 4,
+   "topics": [
+    "malaria"
+   ]
+  },
+  {
+   "title": "Ebola outbreak surpasses 14000 cases and 7000 deaths in DR Congo - UN News",
+   "url": "https://news.un.org/en/story/2026/12/1169090",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-30T15:04:16+00:00",
+   "summary": "The latest epidemiological data confirm trends observed during the previous week. According to the World Health Organization (WHO), South Kivu, Nord- ...",
+   "domain": "news.un.org",
+   "inhoud": 12,
+   "score": 19,
+   "topics": [
+    "ebola"
+   ]
+  },
+  {
+   "title": "The WHO sees reasons for optimism in global progress against diseases - Demócrata",
+   "url": "https://www.democrata.es/en/health/the-who-sees-reasons-for-optimism-in-global-progress-against-diseases/",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2026-12-30T14:58:15+00:00",
+   "summary": "The WHO reviews the advances of 2026 in vaccination, disease elimination, and pandemic preparedness, but warns of the slowdown in health coverage.",
+   "domain": "democrata.es",
+   "inhoud": 15,
+   "score": 15,
+   "also": [
+    {
+     "src": "qazinform.com",
+     "title": "12 reasons for optimism about global health in 2026, according to WHO",
+     "url": "https://qazinform.com/news/12-reasons-for-optimism-about-global-health-in-2026-according-to-who-8299d6"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "title": "RNA therapy approach could treat drug-resistant epilepsy",
+   "url": "https://www.drugdiscoverynews.com/rna-therapy-approach-could-treat-drug-resistant-epilepsy-17751",
+   "src": "Drug Discovery News",
+   "feed": "AMR policy & research",
+   "cat": "amr",
+   "date": "2026-12-30T14:48:02+00:00",
+   "summary": "RNA therapy approach could treat drug-resistant epilepsy Drug Discovery News",
+   "domain": "drugdiscoverynews.com",
+   "inhoud": 0,
+   "score": 2,
+   "gnews": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSFdoekVnVmdRX1Y1R2gwYmZpZFh6MWNHbVk1NEVNU0kzUzU5aXJtVUw5ZVlPZmJvQW9KMzY1TlJ2dFFMeUJzOGoyUWVYOEVBMkYweDlYaDZjdW0xLXJyS2g5V0c5bmRNNXJqZVJ5WDRZdU1zMFAyZnE2VFBHb1lod0ItMEt6cnJLQWtsRnFLRThMQUlNdEdBSFRfVmY?oc=5"
+  },
+  {
+   "title": "North Kivu Response Used Data to Structure Communication",
+   "url": "https://bioengineer.org/north-kivu-response-used-data-to-structure-communication/",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-30T14:20:22+00:00",
+   "summary": "... World Health Organization declared a public health emergency of international concern two days later. By 23 September, reports listed 7,890 ...",
+   "domain": "bioengineer.org",
+   "inhoud": 4,
+   "score": -2
+  },
+  {
+   "title": "World must be ready to respond to next pandemic: WHO chief",
+   "url": "https://ilkha.com/english/world/world-must-be-ready-to-respond-to-next-pandemic-who-chief-585595",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-30T13:27:09+00:00",
+   "summary": "World Health Organization (WHO) Director-General Tedros Adhanom Ghebreyesus has warned that the next pandemic could strike at any time, ...",
+   "domain": "ilkha.com",
+   "inhoud": 10,
+   "score": 10
+  },
+  {
+   "title": "Sudan: MSF concludes activities at Bashair teaching hospital in Khartoum",
+   "url": "https://www.msf.org/sudan-msf-concludes-activities-bashair-teaching-hospital-khartoum",
+   "src": "MSF",
+   "feed": "MSF",
+   "cat": "emerg",
+   "date": "2026-12-30T13:03:04+00:00",
+   "summary": "From treating war injuries to supporting maternal and neonatal care, MSF’s work at Bashair teaching hospital in Sudan is drawing to a close after more than three years.",
+   "domain": "msf.org",
+   "inhoud": 6,
+   "score": 8
+  },
+  {
+   "title": "When HIV Budgets Shrink, Prioritising Pleasure Is Smart Economics for Southern Africa",
+   "url": "https://healthpolicy-watch.news/when-hiv-budgets-shrink-prioritising-pleasure-is-smart-economics-for-southern-africa/",
+   "src": "Health Policy Watch",
+   "feed": "Health Policy Watch",
+   "cat": "policy",
+   "date": "2026-12-30T12:00:00+00:00",
+   "summary": "Think back to the first time an adult talked to you about sex education. For most people, in Europe, in Latin America as much as in southern Africa, it was a list of dangers: disease, pregnancy, everything that could go wrong. Whenever we ask this question, it is rare that anyone’s sex education inc",
+   "domain": "healthpolicy-watch.news",
+   "inhoud": 4,
+   "score": 8,
+   "topics": [
+    "hiv"
+   ]
+  },
+  {
+   "title": "GHF Q4 2026 Wrap: October-November-December",
+   "url": "https://newsletter.genevahealthfiles.com/ghf-q4-2026-wrap-october-november-december/",
+   "src": "Geneva Health Files",
+   "feed": "Geneva Health Files",
+   "cat": "policy",
+   "date": "2026-12-30T11:52:04+00:00",
+   "summary": "Newsletter Edition #410 [The Curated Primer] Subscribe Now! Readers, In this edition we bring together the last three months of our reporting on all things Global Health in Geneva. You will find below links to more than three dozen long-form editions published since October through December 2026. Th",
+   "domain": "newsletter.genevahealthfiles.com",
+   "inhoud": 4,
+   "score": 8
+  },
+  {
    "title": "The rise of killer superbugs and the fight to stop them",
    "url": "https://news.sky.com/story/the-rise-of-killer-superbugs-and-the-fight-to-stop-them-13628070",
    "src": "Sky News",
@@ -545,16 +777,16 @@
   },
   {
    "title": "Presumed Cutaneous Leishmaniasis With Negative Smear, Culture, Antigen Testing, and Tissue Polymerase Chain Reaction: Response to Intralesional Sodium Stibogluconate",
-   "url": "https://www.cureus.com/articles/558784-presumed-cutaneous-leishmaniasis-with-negative-smear-culture-antigen-testing-and-tissue-polymerase-chain-reaction-response-to-intralesional-sodium-stibogluconate?score_article=true",
+   "url": "https://www.cureus.com/articles/558784-presumed-cutaneous-leishmaniasis-with-negative-smear-culture-antigen-testing-and-tissue-polymerase-chain-reaction-response-to-intralesional-sodium-stibogluconate",
    "src": "Cureus",
    "feed": "NTD news",
    "cat": "ntd",
-   "date": "2026-12-30T10:14:10+00:00",
+   "date": "2026-12-30T10:14:06+00:00",
    "summary": "Presumed Cutaneous Leishmaniasis With Negative Smear, Culture, Antigen Testing, and Tissue Polymerase Chain Reaction: Response to Intralesional Sodium Stibogluconate Cureus",
    "domain": "cureus.com",
    "inhoud": 0,
    "score": -4,
-   "gnews": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQRGg0dzNXRlF5Q3pIVWJSOVF1ZEFDX0M1dEtRTmdZTlQxVnotWHN4bEtHdkIwbUlQRVA5STRoZHhmSTJWUGs5MDBIdTJVck5EUmE2WEJZbUNJclVNVm1xMnRNS2FLUlQtaFQ4VEI5UHN5c0JRVm04cnZVb2NNNVM1UjhrQlZmTUhmaE9TbEw3Y0g1Z2J2MkVTRUdaRDNIb1R0Nm9NVEZIbXM0emZCb3d0V3cyajRVTHhQZHhQalRqczlSaTRrakQ0a2l0dXhCT0lGQ1B3aEF0VlV2SnV2Rk5LWEJ0Ull3NXU1NWVBOG9PaG8wMzZBR29mNVBoTVZJZVBKRlNzUkNZUzZldUJHV1VMRzRBOWJmOGV2V0JBbE1JdmNIclB4Mkl0TXVMQWxUSkdJaWxPOWEyZGFNY0NQT1pLaw?oc=5",
+   "gnews": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNYmdtemJyaW5uM1hmbXhGN3ljQTJIdmsyNzFjelM3VFFrNkRZZlFqMTZid3BKMkt2RHBKSW91OVhlWTJaNzQ0T3lNS01QeVk0UjRqT1g4S1FTRzEwUU5pd0dxRmJsdjI4QjNTRl82VEdFSmdieExlNnU2WFU4VFFJVDc0UjFlRy1QcTVpRjlFOFdLZVM3U084NXgyejFwNTM5UkpvcWJjaEVGVEZDR09vZWRDVUlycnJpM0ZTYjR2ZE1UMkxsdFlQUl9uSDE3aHgwQm9rRTlNWEVWdFptWkZlRnFYd3h4emdpbDVqcTdPZDNWUFJZWEU1R1Bfc1NHTm9lMGtnVTNfeDI1VERiS0xmclR5bjVaRDBYUDhJLTNPYlJ2eHFfSHdN?oc=5",
    "topics": [
     "leishmaniasi"
    ]
@@ -633,6 +865,19 @@
    "gnews": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRjV3QlE5Z09idGZoWDdsMEo2a0NSb0JWcVNMaThxU3ZTcDhKV0w4SjRSZWJEMTNfcDdDZ25qa0ZsVTV0aTE0QnUzTzNjcGpqVng0c0lCZE1NNnYtWnpEUlpwU0lpdTh4SFgzeDBlYUtGWjFVN1dlNmxJOUVuTDA1UjdnZUJMU0Y4amh0SjhPMGtTT1k?oc=5"
   },
   {
+   "title": "The political cost of rising prices",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVF94SXBuTk05c254TncwTkszcy1tRm5uSFQzdEItZWVxUVFhVktXOC15ckg0TGE3b0dreVZ4ajJZOUFmNmduenJrbnZlaXQ2dUJOZy1MSFVEX0VHcF9mdE51ckJ4SVlPMnVOLWFZb20yeGZEV0R3RnRLZDlPUDEwbndaRnNUWk1zTXUxZE8zY1dNTTA?oc=5",
+   "src": "POLITICO.eu",
+   "feed": "Politico EU Health",
+   "cat": "policy",
+   "date": "2026-12-30T05:30:00+00:00",
+   "summary": "The political cost of rising prices POLITICO.eu",
+   "domain": "politico.eu",
+   "fallback": true,
+   "inhoud": 0,
+   "score": 4
+  },
+  {
    "title": "12 reasons for optimism about global health in 2026, according to WHO",
    "url": "https://qazinform.com/news/12-reasons-for-optimism-about-global-health-in-2026-according-to-who-8299d6",
    "src": "WHO Alert",
@@ -642,7 +887,8 @@
    "summary": "The World Health Organization (WHO) has outlined 12 reasons for optimism about global health in 2026, despite conflicts, crises and funding ...",
    "domain": "qazinform.com",
    "inhoud": 12,
-   "score": 12
+   "score": 12,
+   "lead": "https://www.democrata.es/en/health/the-who-sees-reasons-for-optimism-in-global-progress-against-diseases/"
   },
   {
    "title": "The man behind the red megaphone",
@@ -910,7 +1156,8 @@
    "summary": "Geneva, Dec 29: World Health Organization (WHO) Director-General has warned that the next pandemic could strike at any time, urging countries to ...",
    "domain": "risingkashmir.com",
    "inhoud": 10,
-   "score": 10
+   "score": 10,
+   "lead": "https://www.chinimandi.com/who-urges-countries-to-strengthen-pandemic-preparedness-warns-next-outbreak-could-emerge-anytime/"
   },
   {
    "title": "Court ruling protects Delaware’s $1 million family planning funding from new federal conditions",
@@ -1595,18 +1842,6 @@
    "gnews": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQm9NNUZMaVhmdVMyaWNqWXd4a3FHei1fY2dNN1hmRVlTZlBSVWY0dDc4TTVnaUZLdWk2TVFyQ2lJcE12RUdxUEp2ZDV5VGFzQ2pRX3BTa2c4LVdHaDRta0RxbG15Vy0tVGE3M2JZLTFGWTRRN2NqRXJWOFRwMFVNaVFGMFFMazFVZlJ5RXV6aE1hN0ViTkpia0pwdnVsTVpSb1Q0cGxGSVA0V3BJLTRONHVKc1N4YlJGTnNwcGhDSUNiTDJfdHRMbk1iS1VfWTdYX21Tbll3?oc=5"
   },
   {
-   "title": "The Mental Health Care Gap Persists Across the Arab World",
-   "url": "https://www.medscape.com/viewarticle/mental-health-care-gap-persists-across-arab-world-2026a1001e5b",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-28T19:11:17+00:00",
-   "summary": "According to the World Health Organization (WHO), 1 in 5 people exposed to war or conflict lives with depression, anxiety, posttraumatic stress ...",
-   "domain": "medscape.com",
-   "inhoud": 6,
-   "score": 6
-  },
-  {
    "title": "Putin admits missile in Finnish airspace was Russian",
    "url": "https://www.politico.eu/article/russia-vladimir-putin-admits-missile-finland-airspace-helsinki/",
    "src": "POLITICO.eu",
@@ -1648,18 +1883,6 @@
    "inhoud": 0,
    "score": 4,
    "gnews": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVUV4Y2ZpTmRuUGFXR0VYMUVJNk9lbm1NWFVQWFhycGZWTGJndnRTYnJqdi1XZjd6WDRPeTk5VE1JVVJmQU9WRE5KbFRUVmh6QWJxakdrT2NPXzZOTFFfQno0eW9qMWlhY2VpXzZrNldKTVdISVE2UlA2eE9CMW9wT3F1WGJSeG8?oc=5"
-  },
-  {
-   "title": "Health Equity Report",
-   "url": "https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Inside-MDHHS/Budget-and-Finance/MCL-Reports/2026/MCL_333-2227-o_PA_368_of_1978.pdf?rev=e3ba5e3bb2594eb782d1310761ffe65c&hash=D1E10B1FA83DDA7FF89932310F3C4855",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-28T16:49:06+00:00",
-   "summary": "( World Health Organization (WHO), 2002). Below is a guide to how disability is defined by the most common federal government disability support and ...",
-   "domain": "michigan.gov",
-   "inhoud": 6,
-   "score": 9
   },
   {
    "title": "Environmental and Health Bulletin on Air Quality in Togo (2026)",
@@ -1707,7 +1930,7 @@
    "src": "ReliefWeb",
    "feed": "ReliefWeb Health",
    "cat": "emerg",
-   "date": "2026-12-28T15:10:35+00:00",
+   "date": "2026-12-28T15:08:24+00:00",
    "summary": "Syria - Food Security & Livelihoods Head of Department (M/F) - Damascus ReliefWeb",
    "domain": "reliefweb.int",
    "fallback": true,
@@ -1715,21 +1938,6 @@
    "score": -16,
    "gnews": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVlQzcEotYURIQVdCbTVxeVJwcnMwSlVwSm9FYW1GSHdWcktwMnlkbi1QV3dhWnBoc3Vacm9iUFpTc3pma3o0VmJaSnN6RDR0dUR4RmZzZjRzWE5Fb3dMZmlIWXhxOGxRbWh3MXJSLVlfTy1tbXE4aERZdnFObGkyTGtwWHZVYnJ5bGZwM2NWYWp6dVdNcVh1MQ?oc=5",
    "lead": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zU014cEgtdXY2LXExaFdKbXI0NERteS1Jb3RmTFV6b0FscTZFWkozRW1PbkVHbGM3STNqeU9xblVrbHRKR09BTFlyMFVodFJTbEQ3Qmc5MVRUME9xdnZRdlNkSnJCdUs4dmVoNXc1UUQ?oc=5"
-  },
-  {
-   "title": "Mpox cases continue to rise in Alaska",
-   "url": "https://alaskabeacon.com/2026/12/28/mpox-cases-continue-to-rise-in-alaska/",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-28T14:35:08+00:00",
-   "summary": "... World Health Organization . The WHO in May 2022 declared mpox to be a health emergency. In the U.S., there were hundreds of weekly cases reported ...",
-   "domain": "alaskabeacon.com",
-   "inhoud": 9,
-   "score": 9,
-   "topics": [
-    "mpox"
-   ]
   },
   {
    "title": "New Proposal Puts Health at the Heart of India’s National Clean Air Programme",
@@ -1757,18 +1965,6 @@
    "topics": [
     "tuberculosi"
    ]
-  },
-  {
-   "title": "Union Health Minister Shri J P Nadda holds Bilateral Meeting with PMNCH Board Chair Ms ...",
-   "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2263212",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-28T14:11:44+00:00",
-   "summary": "Helen Clark on the Sidelines of the 79th World Health Assembly in Geneva. Reaffirms India's strong commitment towards advancing the global agenda for ...",
-   "domain": "pib.gov.in",
-   "inhoud": 8,
-   "score": 11
   },
   {
    "title": "Country Head of Programmes Syria",
@@ -1937,18 +2133,6 @@
    "score": 1
   },
   {
-   "title": "The Global Initiative for Cancer Registry Development: a capacity-building programme to save lives",
-   "url": "https://www.sciencedirect.com/science/article/abs/pii/S1470204526003803",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-28T13:52:59+00:00",
-   "summary": "World health statistics 2019: monitoring health for the SDGs, sustainable development goals ... © 2026 World Health Organization ; licensee Elsevier Ltd.",
-   "domain": "sciencedirect.com",
-   "inhoud": 4,
-   "score": 7
-  },
-  {
    "title": "Haiti: UN releases $7.5 million for people fleeing and remaining in Carrefour and host communities in southern Haiti",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPU2ZiY1dpdFBOVnkyWlpRYmdBWU14aTVqYm9zOVNHZkxPTHZiYUlULWE4R2tHRUhEaFpDT3ZpeWs0eVVqX2RzbS1XTExLVHB4Tl9lTFFJRnZQUEw3SzZ4RWY5MG5haXEzRm03TVpDaDFUcjhKd1FnUmtXR2hmMkZIVmt6UGwxRnJ2dHNXSjNCekFxNTBmY0txLUJPcllZd1l5cDZFRFpmYWlIQXN5V2tpcm1hS25GalpsWU5IN3d0aUtiNm44c0NVUm1XTVRfMG5XRHZ5Ng?oc=5",
    "src": "ReliefWeb",
@@ -2014,21 +2198,6 @@
    "score": 4
   },
   {
-   "title": "Ebola resurfaces on DR Congo island as 30 deaths reported in a month",
-   "url": "https://www.africanews.com/2026/12/28/ebola-resurfaces-on-dr-congo-island-as-30-deaths-reported-in-a-month/",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-28T12:09:02+00:00",
-   "summary": "Freddy Mutoka, an Ebola response officer with the World Health Organization in Kisangani, said many islanders were struggling to accept that the ...",
-   "domain": "africanews.com",
-   "inhoud": 4,
-   "score": 4,
-   "topics": [
-    "ebola"
-   ]
-  },
-  {
    "title": "French-made paracetamol to hit pharmacies in July 2027",
    "url": "https://www.rapporteur.com/news/french-made-paracetamol-to-hit-pharmacies-in-july-2027/",
    "src": "Rapporteur (ex-Euractiv)",
@@ -2087,18 +2256,6 @@
    "inhoud": -20,
    "score": -16,
    "gnews": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdmhIbTBzN0s5dGdJczE0MGhzeFVyb1RZaTVqblVTaGs1NlF5TzJyTWZBbENmdUgxdFZwQ2dkbzFNcWQ0R0FfTnNCUWRHaEJBZWJSTWhmTUx4QXVnME9kWnNPQkRRT285c19VWE9mRkJIcDdUSG5zMjF2eVJkM3hJZHhhZw?oc=5"
-  },
-  {
-   "title": "A Treaty With Prescription-Like Effects",
-   "url": "https://www.medscape.com/viewarticle/treaty-prescription-effects-2026a1001e49",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-28T11:33:07+00:00",
-   "summary": "The World Health Organization Framework Convention on Tobacco Control (WHO FCTC) was adopted by the World Health Assembly on May 21, 2003, and ...",
-   "domain": "medscape.com",
-   "inhoud": 7,
-   "score": 7
   },
   {
    "title": "Head of delegation (F/H/X) - PALESTINE",
@@ -2222,6 +2379,20 @@
    "inhoud": 0,
    "score": 3,
    "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMkpJa1ZGYUhuTUYtUEtWcFprbnVnQ1d1b0ozS29EejNEYm5hcnRYdlNoX3Nka3k4Nk1vb1VsRHdCcTZWMlc3ZmwzQ0s4SlRaN0VTQmZvcXo4YVJnRl94WUdPc0xqTjQ5TmtPQTdpYXpUYVl5Z21uOHZxZ2x5cExVS0x4a25ycmd4VHdDaG1ITQ?oc=5",
+   "lead": "https://news.un.org/feed/view/en/story/2026/12/1169075"
+  },
+  {
+   "title": "12 reasons to be optimistic about global health in 2026",
+   "url": "https://europeansting.com/2026/12/28/12-reasons-to-be-optimistic-about-global-health-in-2026/",
+   "src": "The European Sting",
+   "feed": "EU health policy",
+   "cat": "eu",
+   "date": "2026-12-28T07:54:40+00:00",
+   "summary": "12 reasons to be optimistic about global health in 2026 The European Sting",
+   "domain": "europeansting.com",
+   "inhoud": 0,
+   "score": 3,
+   "gnews": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN2hmMDJUeXNBQXY4Ti1DcnlwdEt0aWlTeGRSblktN19pUWJ5VGFBcEh3LXByVU5hU205U0MwWDdOZDNrR242U2xpWVBwQ3NLQTdoUEVqUHc4MzUxVFcwRU1fcVBjVThIMHNuMzNnc3V6cE1fVEtQbTRvbE1reGhwLXltdmI3SUlqRnVIbHlmaUprbzlod1BJVA?oc=5",
    "lead": "https://news.un.org/feed/view/en/story/2026/12/1169075"
   },
   {
@@ -2724,18 +2895,6 @@
    "lead": "https://www.caribbeannationalweekly.com/posts/orlando-health-cyberattack-disrupts-patient-services-as-hospital-system-battles-ai-enabled-threat"
   },
   {
-   "title": "Aid cuts deepen Papua New Guinea's vaccination crisis: 'A time bomb waiting to go off'",
-   "url": "https://www.the-independent.com/news/health/vaccines-papua-new-guinea-foreign-aid-cuts-b3103022.html",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-26T17:21:26+00:00",
-   "summary": "This outbreak came despite the fact that the country was officially declared polio-free by the World Health Organisation (WHO) nearly three decades ...",
-   "domain": "the-independent.com",
-   "inhoud": 22,
-   "score": 22
-  },
-  {
    "title": "Judge blocks Trump administration rules that could have changed how Title X clinics provide birth control counseling",
    "url": "https://www.medicaldaily.com/judge-blocks-title-x-family-planning-grant-conditions-482835",
    "src": "Medical Daily",
@@ -2769,49 +2928,13 @@
    "src": "MLive.com",
    "feed": "SRHR news",
    "cat": "srhr",
-   "date": "2026-12-26T15:39:00+00:00",
+   "date": "2026-12-26T15:47:00+00:00",
    "summary": "Federal judge blocks Trump conditions threatening $7M in Michigan family planning funds MLive.com",
    "domain": "mlive.com",
    "inhoud": 0,
    "score": 2,
    "gnews": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWjhYbHppbzZVcUktTFlYWGlqb3ZHVEpTUUFnYUlfMDhoQ0F1UENjVjdhbnIxTE5QMUJHU05IekRRa0szSWJQc19BYV9fejlRbjc2Z05laXUzSkNwd2xqQ214T05hQzYxMWx6YWZkVk5MMHJzSl8wUnBKNkRqVzlJNDFJdlhibWZDUHdyRmlDSktOaFFyQ0g0U1FQMzJoSWJ6S1RsYkpFNklTRUd6b0dF?oc=5",
    "lead": "https://voz.us/en/politics/261222/1001511/federal-judge-blocks-trump-s-restrictions-on-funding-for-family-planning-and-contraceptive.html"
-  },
-  {
-   "title": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
-   "url": "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-26T13:32:25+00:00",
-   "summary": "According to the World Health Organization, 92 percent of maternal deaths occur in low- and middle-income countries, and women in sub-Saharan Africa ...",
-   "domain": "wired.com",
-   "inhoud": 23,
-   "score": 23
-  },
-  {
-   "title": "Can Diet Weaken, or Strengthen, Mental Health ? - The New York Times",
-   "url": "https://www.nytimes.com/2026/12/26/science/can-diet-weaken-or-strengthen-mental-health.html",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-26T13:08:44+00:00",
-   "summary": "The Global Profile · Leer en Español. NEWSLETTERS. The World . A guide to ... This is part of “Therapeutic Window,” a series exploring the science and ...",
-   "domain": "nytimes.com",
-   "inhoud": 4,
-   "score": 9
-  },
-  {
-   "title": "From AI crash to El Niño: five threats to the global economy in 2027",
-   "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-26T11:16:02+00:00",
-   "summary": "... Health & fitness · Family · Travel · Money. Search input. google-search. Search ... The global economy weathered a tumultuous 2026 better than feared ...",
-   "domain": "theguardian.com",
-   "inhoud": 4,
-   "score": 9
   },
   {
    "title": "Russia targets Kyiv after Christmas truce ends",
@@ -2893,6 +3016,20 @@
    "gnews": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaDdKZjlEX203QnlIdm00b3VCcUxHRFh6TW5BbHh6ZjZLM0l6RGZBZnVGR1Ewb01Kb191T1F5QUt3YVNENXozY2xJRFdUQkYwX2pwbEtCcDdkYUVTdml6YjBtY2hXajJGTHZGUm5BQlpuZ09QT25YOENWckhPb1hxdm9CR0hxbUJTM1ZLNll6bGwwaUdjeWc5ZlRZYkRKX1Z1amJmV1lXeHhFMUZsWFpwYmxLUF84U0J60gHLAUFVX3lxTE5qeC1vTXYxMnN2bVpySjlWbDVweURSYkJQQVhjNGJjaDF2VkRaOWNaa1ZCdzdYSjJ3QUlCS0Nma0VrRXRDU25Qa1hZSXRjekhJZ3lMR3lQUTY4dVJ6WVlWdHlxY01vS2ltUDE5b0R6NFFuV293aXBfQ2dyekFpcV9WTElkZFU4R3VCeWhoZ3ZFLVpacERuWWdLNkxKSjREMy1lNW1uLXcwWTZSUnNDSUljZVVOOUxXcVpJRHZWNEhuU0pVVWFBOFJvYnVv?oc=5"
   },
   {
+   "title": "FINAL REPORT HPV Vaccine Evidence Review",
+   "url": "https://www.cidrap.umn.edu/sites/default/files/2026-12/FINAL%20REPORT%20HPV%20Vaccine%20Evidence%20Review.pdf",
+   "src": "CIDRAP",
+   "feed": "CIDRAP Public Health",
+   "cat": "promed",
+   "date": "2026-12-25T08:55:49+00:00",
+   "summary": "FINAL REPORT HPV Vaccine Evidence Review CIDRAP",
+   "domain": "cidrap.umn.edu",
+   "fallback": true,
+   "inhoud": 4,
+   "score": 8,
+   "gnews": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUlhKbGJWNnZYa0ZSMWloS0h5S1pybGRpR180bUZVdDFDSFhGX0ZqSDAzX1Z6Sm5WQmxhbWdXLTJRXzIzRElpNVh6dEU5Q3pXWVdnOGFHRWpWb0ZvV2VfQ2JsYTlaOEpDbzQwYldjYTJONnQwVVlBNE9FcnZMbWpTRWF1Zk5iWFZTeC1ndmYxSjMzaXBlQWpEblFNLVdhTERSLUd1UHVIZi1CY0FQY3c?oc=5"
+  },
+  {
    "title": "Federal judge rules in favor of Kentucky, other states in healthcare grant funding lawsuit",
    "url": "https://nkytribune.com/2026/12/federal-judge-rules-in-favor-of-kentucky-other-states-in-healthcare-grant-funding-lawsuit/",
    "src": "Northern Kentucky Tribune",
@@ -2950,6 +3087,20 @@
    "inhoud": 0,
    "score": 4,
    "gnews": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQazllUEMydVV5UFo4VXItWnJFbVRmYkRfeTg5dlJmNVh5Ym9GZEdNejh0UkRSQ01rOE9UcTVCenBhcGUwbDFGVlV0NlNkX3NBbXNGLUFLcGtrZW9pRjRSNlVDQlNldy1kX2wxRXBaOHNBQW1Ea2Qxd080OGZkR29rQTZYdVJaeVdhVUlYXw?oc=5"
+  },
+  {
+   "title": "Minnesota identifies CWD in Washington County deer for first time",
+   "url": "https://www.cidrap.umn.edu/chronic-wasting-disease/minnesota-identifies-cwd-washington-county-deer-first-time",
+   "src": "CIDRAP",
+   "feed": "CIDRAP Public Health",
+   "cat": "promed",
+   "date": "2026-12-25T01:48:19+00:00",
+   "summary": "Minnesota identifies CWD in Washington County deer for first time CIDRAP",
+   "domain": "cidrap.umn.edu",
+   "fallback": true,
+   "inhoud": 0,
+   "score": 4,
+   "gnews": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUHd5WF9vWE9tU2t1YUlaNlpzMHkxZzBSUkhVOXZrMTcyM1U5Z2dDS2Q3X2EwWUExUnhxMVUyS19rTlZpaGlPSkVrMGwwZ251SFdZOHVGa0phZjUza3NjWkFOWjdFYXo5Nm55cWxvMUZ5SnhYeDl2U0R6bUFjcE5IUUlMNEdncUdCdjRIUGdZSTkzbEt2TFNETGJqd0xFVGlyd3M2bU9mZ1lNMHZJTWc?oc=5"
   },
   {
    "title": "Global Fund cuts: Zim to set priorities",
@@ -3123,6 +3274,19 @@
    "inhoud": 0,
    "score": 4,
    "gnews": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQblFoZkpXMXlqamI1UUQtN2MxNmlkcm1DLUIyeGNhUXBEcXNqVS00YmZZS01ramYtblFyYjNtcFlqTE1kSWptVmRqY1h5bWlJalpCNG9HRVlwQUx5bjVndXpETkd5LUpac1B6TUdDWFpNSWQxdnBwN0ktemNidTBaRXp6a0hFbC1HLUtCa3VwUnRrLTFHY1JmZEt2WGVVaWgyUnRSMng4UE9XRjBHQXA3WU5rWWNhOUlZM1BmbA?oc=5"
+  },
+  {
+   "title": "While rare, the tick-borne Bourbon virus may be more common in US than thought",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbC1sLWg0azBZQTJVUnI5UExaQXhsQTdBMEhiRGNuY2pqUjJpTnBHU0JtT0s2TTYtZXd3ZUNlNGtVSVpDaGJuTUhvU2R6NXFCSUJzcGZ1eVZFaGRacll1Q2xjTkxDN0E3Y2RLbm1XNngySlVwUXliaDlHRTJQOEx5WXY1N2ZZcEU5Ny1zR2h5NlBqMVFhd2RpLUpuTERFYWF5OWJLY3BETF8wM01UNFhBMw?oc=5",
+   "src": "CIDRAP",
+   "feed": "CIDRAP Public Health",
+   "cat": "promed",
+   "date": "2026-12-24T13:31:56+00:00",
+   "summary": "While rare, the tick-borne Bourbon virus may be more common in US than thought CIDRAP",
+   "domain": "cidrap.umn.edu",
+   "fallback": true,
+   "inhoud": 0,
+   "score": 4
   },
   {
    "title": "European leaders call for full Ukraine ceasefire over holiday period",
@@ -3382,6 +3546,23 @@
    "domain": "statnews.com",
    "inhoud": -4,
    "score": -3
+  },
+  {
+   "title": "DR Congo suffers deadliest week in its Ebola outbreak",
+   "url": "https://www.cidrap.umn.edu/ebola/dr-congo-suffers-deadliest-week-its-ebola-outbreak",
+   "src": "CIDRAP",
+   "feed": "CIDRAP Public Health",
+   "cat": "promed",
+   "date": "2026-12-23T18:49:58+00:00",
+   "summary": "DR Congo suffers deadliest week in its Ebola outbreak CIDRAP",
+   "domain": "cidrap.umn.edu",
+   "fallback": true,
+   "inhoud": 10,
+   "score": 14,
+   "gnews": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWTM0bi1XaUxmYWM1UVpDVnQzdnhmczV5eUV4UGVxQ3lCeWJwMjRNeVhiZElPYWxmS3loUl9HN21fQmRnVnl6SnptSUVEdzhiT2tDMWxuQ1hVRlNkQUxlVDl3V2pXTHBwQWZRQ1BrRHllNFBRVlI5MTFwMmdhVU1oUl9xX1hoSE9ZM2pz?oc=5",
+   "topics": [
+    "ebola"
+   ]
   },
   {
    "title": "Judge hands Kentucky a win over Trump administration in family planning funding debate",
@@ -4032,19 +4213,6 @@
    "domain": "hivpreventioncoalition.unaids.org",
    "fallback": true,
    "inhoud": 9,
-   "score": 14
-  },
-  {
-   "title": "WHO Weekly Situation Update on Ongoing Health Emergency Events in South Sudan - Week #51, Date: 14 to 20 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQ1dhR25HelFvY3EzR2JzNzB5VmFFbEs3TTZTVmVJMkw4cGFvZUJxQ2ttTG9LMDl6NUdIMEMzby1FdDhIT2RmSmM3OGZveWoxM3ExMFVxYVFFTFFCMUNnQlBfMGJaSEZQQjkza05lTXh3eFcwWGpSOTVSTlJGd2xYZ0xRalUxSTU1eDdVXzRUMkpZSWpyekR2bXBHcGlTWWU4UUlZVWJGazdabVJPenh2b1lINjVXc1hOTFZRNmlMQ1Bhc0UybWF0R1l6U1VKc2hpWVcya2dOcw?oc=5",
-   "src": "ReliefWeb",
-   "feed": "ReliefWeb Health",
-   "cat": "emerg",
-   "date": "2026-12-23T08:25:50+00:00",
-   "summary": "WHO Weekly Situation Update on Ongoing Health Emergency Events in South Sudan - Week #51, Date: 14 to 20 Dec 2026 ReliefWeb",
-   "domain": "reliefweb.int",
-   "fallback": true,
-   "inhoud": 10,
    "score": 14
   },
   {
@@ -5893,20 +6061,6 @@
    ]
   },
   {
-   "title": "‘Completely macabre’: Greenland reveals it prepared for Trump to kidnap the PM",
-   "url": "https://www.politico.eu/article/greenland-jens-frederik-nielsen-donald-trump-kidnap/",
-   "src": "POLITICO.eu",
-   "feed": "Politico EU Health",
-   "cat": "policy",
-   "date": "2026-12-21T13:23:00+00:00",
-   "summary": "‘Completely macabre’: Greenland reveals it prepared for Trump to kidnap the PM POLITICO.eu",
-   "domain": "politico.eu",
-   "fallback": true,
-   "inhoud": 0,
-   "score": 4,
-   "gnews": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQc2tZVFZvT1c3UHBLbzNfWVFEX29SSVAxMkhHT281MXJscU96ZzlIcHhZSm5uYnZfQ056S3hkbjg1YTJrcjdDUEUzWUhsVlNyeGo5eklQcXNmOFBqTGFqUU1SWl9qZVpFQzg5V2l0andhZU9jQnktbkxkRHhkeTlKNXZ5REJVdGNGTzAtWQ?oc=5"
-  },
-  {
    "title": "MERS: China confirms three cases, including one death",
    "url": "http://www.bmj.com/content/395/bmj-2026-101794.short?rss=1",
    "src": "BMJ",
@@ -5958,6 +6112,18 @@
    "inhoud": 0,
    "score": 2,
    "gnews": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOU1QQUJ0clhmZnJKQTV4eER5UUlwQU5jX2pvWTdQRDNBYUZpRElEQUJQSVBEajIyQlBlVktmc05iVlFGMFRrQTNwelV1TFJ5SjV5TWc0ZXVKM2RsMmVYWW13eVJDV3pocUs1cVpFVC1UamhhaDhRVnk4dkQ5bmI0NVpFTVhuV1Bqb2hDei1ZWFBDemRGNHhrY2FwSDR5bFFkaFlwdERn?oc=5"
+  },
+  {
+   "title": "Luchtkwaliteit tijdens jaarwisseling mogelijk korte tijd slecht",
+   "url": "https://www.rivm.nl/nieuws/luchtkwaliteit-tijdens-jaarwisseling-mogelijk-korte-tijd-slecht",
+   "src": "RIVM",
+   "feed": "RIVM",
+   "cat": "eu",
+   "date": "2026-12-21T12:32:41+00:00",
+   "summary": "Als er dit jaar veel vuurwerk wordt afgestoken verwacht het RIVM dat de luchtkwaliteit plaatselijk slecht kan zijn. Door hoge concentraties van fijnstof door vuurwerk kunnen gezondheidsklachten optreden. Het KNMI (Koninklijk Nederlands Meteorologisch Instituut) verwacht rond de jaarwisseling een mat",
+   "domain": "rivm.nl",
+   "inhoud": 0,
+   "score": 2
   },
   {
    "title": "Ireland’s pharma chief wants to turn its EU presidency into lasting leadership [Partner Content]",
@@ -6102,20 +6268,6 @@
    "domain": "dndi.org",
    "inhoud": 0,
    "score": 3
-  },
-  {
-   "title": "US tells Europe: Make a security deal with Putin or we won’t protect Ukraine",
-   "url": "https://www.politico.eu/article/europe-eu-donald-trump-russia-vladimir-putin-rewrite-security-order/",
-   "src": "POLITICO.eu",
-   "feed": "Politico EU Health",
-   "cat": "policy",
-   "date": "2026-12-21T08:00:00+00:00",
-   "summary": "US tells Europe: Make a security deal with Putin or we won’t protect Ukraine POLITICO.eu",
-   "domain": "politico.eu",
-   "fallback": true,
-   "inhoud": 0,
-   "score": 4,
-   "gnews": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPalBHV2FaRWxiZjVReHJ1Ml9lODhwRmJSZHhRUmRVNlpCSkFnelNXMHZHZ09RbzFQY1FXN2lVaVRhZjNaY25pc3hfLUdsN1ZTalNSN3U4RWNRMWVIRVppdEthWm5KVlprMHBzTW53akM5RjJCZWNwZkhGdXJ0MC1RMzVsTEc0bndOTW1YbUk2eFNVM3VpUVNWRk5EQUw0RERSbVE?oc=5"
   },
   {
    "title": "Flu takes the lives of 10 more US children as viral activity remains high just ahead of holiday gatherings",
@@ -6656,23 +6808,6 @@
    "gnews": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOWhJY1ljLVRwdFFHU0JSV21WU2NfVlBrTEt6TkVTdVpTdGxiWVk0OGpxTXBtNmtBLWFTcmJoYnh1SHBjMFZ1dmNPRlo4RFV4VW5aQU5XR1lCUmRtb1hpNjVINUNPQVVlMmZ0cThPb3NmZm0tSE9VeGpsZm5SNDFhMmY0NHZHSFVKaFZ5QkpZbGhUa3BveDRFUkJTMVRWRVRmaWJEajdFVUJFMmlxSmk2eW0yQi1tcVYzVk83Zw?oc=5",
    "topics": [
     "ebola"
-   ]
-  },
-  {
-   "title": "Rabies in a pet rabbit shows the need for quick response: new Public Health Alerts report",
-   "url": "https://www.cidrap.umn.edu/rabies/rabies-pet-rabbit-shows-need-quick-response-new-public-health-alerts-report",
-   "src": "CIDRAP",
-   "feed": "CIDRAP Public Health",
-   "cat": "promed",
-   "date": "2026-12-18T18:12:00+00:00",
-   "summary": "Rabies in a pet rabbit shows the need for quick response: new Public Health Alerts report CIDRAP",
-   "domain": "cidrap.umn.edu",
-   "fallback": true,
-   "inhoud": 0,
-   "score": 4,
-   "gnews": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPblJhODRRcHd5YlJzSjlINzVrYko5UUlKNElMN2FrSy04MkZ6SkxyMFhmb3hCbnlPcUU2ZFdBY19EaDY1ejgyRXRsV0tnM0p4dE5SUVBKQnlUTThGclVyR0NERmRycGhNVWJBbWl4TlJVbEhxTXZMZGVTVTJzNlZCUTQtalBuWHBRSThhSWplRU5KUDNLckdFeHFlTEZITDFpd21pLTFHamRVbnhxZ2c?oc=5",
-   "topics": [
-    "rabie"
    ]
   },
   {
@@ -7348,20 +7483,6 @@
    "score": 3
   },
   {
-   "title": "For people with dementia or Parkinson’s, respiratory infections can kill, study shows",
-   "url": "https://www.cidrap.umn.edu/pneumonia/people-dementia-or-parkinson-s-respiratory-infections-can-kill-study-shows",
-   "src": "CIDRAP",
-   "feed": "CIDRAP Public Health",
-   "cat": "promed",
-   "date": "2026-12-17T21:33:00+00:00",
-   "summary": "For people with dementia or Parkinson’s, respiratory infections can kill, study shows CIDRAP",
-   "domain": "cidrap.umn.edu",
-   "fallback": true,
-   "inhoud": 0,
-   "score": 4,
-   "gnews": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQzU2Rm1VUEh0QWVENnBBaE9rd0VzdmdlYVM0dktGaTBYc2swV2ZXZnV0LUxPWElNQUNMWlRSSFAxb0gyWVpCS2FxUVZabENlUHJweTlYT3BRT09jYi1waVlyNTQ0el93OU9XMXNFNU04NTBBbjNMZVJRdzd6eVZIRlBCYXRmczlfYVVSSjhCaS1LUWpPNlBZczhjM2w4a01SS3Y4XzVRcmR5ZHBSYWRfNg?oc=5"
-  },
-  {
    "title": "2026: Diez acontecimientos que marcaron la salud en las Américas",
    "url": "https://www.paho.org/es/noticias/17-12-2026-2026-diez-acontecimientos-que-marcaron-salud-americas",
    "src": "PAHO",
@@ -7484,20 +7605,6 @@
    "score": 9
   },
   {
-   "title": "CWD digest: Wyoming moose tests positive; expanded impact on deer in New York, Minnesota",
-   "url": "https://www.cidrap.umn.edu/chronic-wasting-disease/cwd-digest-wyoming-moose-tests-positive-expanded-impact-deer-new-york",
-   "src": "CIDRAP",
-   "feed": "CIDRAP Public Health",
-   "cat": "promed",
-   "date": "2026-12-17T17:46:00+00:00",
-   "summary": "CWD digest: Wyoming moose tests positive; expanded impact on deer in New York, Minnesota CIDRAP",
-   "domain": "cidrap.umn.edu",
-   "fallback": true,
-   "inhoud": 0,
-   "score": 4,
-   "gnews": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQalZtRTNBTmdVeVBjLVRzUFdXblFydmxtazh0UHRFa0RFN1ZlNzhDR3l3LWZvMkF3b2RpZXhxdk8yVmFGUWhYbVhUcXJOYlhwcEczV3lOVWR6SFpiTUJaN1JJRTJ1WEF2TmZfXzhmU3V6ZUVDcjh4LXNPYm80eHFBM1N6WUVsa2UtTkFoWVpETHR5R2NKMHlSYnJfM21iRDZoOHhncnhKb2pMSTlTZlNoOHNmWkhKSHJiWmJVMA?oc=5"
-  },
-  {
    "title": "The people behind the animals",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE83VVZwY0pDeWZpUG0zN0NONjRyUzhVdDVqc3JMWi1GZzlDeDlNUnpPZC1IcTRFdUg1LTdtOU1MY19CbE9HYllURHpXeDhKcWZEV3dZaHlkazRKLTNYekFNdnBmZDc?oc=5",
    "src": "WOAH - World Organisation for Animal Health",
@@ -7586,46 +7693,6 @@
    "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONU10dEVWUkRTOGJ2LXBEazNrTFJhOU96dUZvbWFsMm9lU1ZwOVhDWVpCT1NheF9pVG5xVW54WktuX1dVUWR4X0hqYVhlZHBXSWpBYy1XanJOSjFlVUhqdG1XeWIxRVNVd0hTMkRTN1NxeXY5d0VrSkFDME11VU04YQ?oc=5"
   },
   {
-   "title": "MSF transitions activities to support sustainable care in Baalbek-Hermel",
-   "url": "https://www.msf.org/msf-transitions-activities-support-sustainable-care-baalbek-hermel",
-   "src": "MSF",
-   "feed": "MSF",
-   "cat": "emerg",
-   "date": "2026-12-17T15:24:30+00:00",
-   "summary": "In Baalbek-Hermel governorate, Lebanon, MSF has closed two long-running clinics. We are now working to open a new paediatric ward at Baalbek Governmental hospital.",
-   "domain": "msf.org",
-   "inhoud": 0,
-   "score": 2
-  },
-  {
-   "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
-   "url": "https://news.un.org/en/story/2026/12/1169019",
-   "src": "UN News",
-   "feed": "UN News Health",
-   "cat": "who",
-   "date": "2026-12-17T14:45:00+00:00",
-   "summary": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge UN News",
-   "domain": "news.un.org",
-   "fallback": true,
-   "inhoud": 0,
-   "score": 5,
-   "gnews": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4zdW9IeERFcnJIQkdObGh2NkcxcGkxUUVhMHVpRThxTEtwcTdYdWUyM3M0NnFFUDJBTjRYczhmaWhSY3hGTm5UYnc4aHlFOU5XeXdBdE1nMA?oc=5"
-  },
-  {
-   "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
-   "url": "https://news.un.org/en/story/2026/12/1169020",
-   "src": "UN News",
-   "feed": "UN News Health",
-   "cat": "who",
-   "date": "2026-12-17T14:25:52+00:00",
-   "summary": "UN rights chief warns of humanitarian catastrophe in besieged Taiz UN News",
-   "domain": "news.un.org",
-   "fallback": true,
-   "inhoud": 0,
-   "score": 5,
-   "gnews": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zT3BZMFRaX2o0YlRsZmtjaVphTTJJbVo3R3BLaXppaXROMDFEZzhsZTZVcm9wcmhFSVhZNmFXM1hkaGdrYkpPWG9EMWJvODVSMkQ1ZXY5WQ?oc=5"
-  },
-  {
    "title": "Global meeting charts the next phase of leishmaniasis control and elimination",
    "url": "https://dndi.org/news/2026/global-meeting-charts-the-next-phase-of-leishmaniasis-control-and-elimination/",
    "src": "DNDi",
@@ -7639,18 +7706,6 @@
    "topics": [
     "leishmaniasi"
    ]
-  },
-  {
-   "title": "Ireland’s life sciences sector lands €220m of fresh investment in a week [Partner Content]",
-   "url": "https://www.rapporteur.com/news/irelands-life-sciences-sector-lands-e220m-of-fresh-investment-in-a-week/",
-   "src": "Rapporteur (ex-Euractiv)",
-   "feed": "Rapporteur (ex-Euractiv)",
-   "cat": "policy",
-   "date": "2026-12-17T14:18:02+00:00",
-   "summary": "A Dublin-headquartered biotech’s $90m raise and two medtech manufacturing expansions bring 700 new jobs, with investment flowing to Ireland's Midlands and North-West",
-   "domain": "rapporteur.com",
-   "inhoud": -3,
-   "score": 2
   },
   {
    "title": "Burden of snakebite envenoming in northern Benin: A retrospective cross-sectional study in the Tchaourou district",
@@ -7704,36 +7759,6 @@
    "score": 4,
    "topics": [
     "leprosy"
-   ]
-  },
-  {
-   "title": "European Report Calls for Farm-to-Fork Approach to Combat Antimicrobial Resistance",
-   "url": "https://www.qualityassurancemag.com/news/european-report-calls-for-farm-to-fork-approach-to-combat-antimicrobial-resistance/",
-   "src": "Quality Assurance & Food Safety",
-   "feed": "AMR policy & research",
-   "cat": "amr",
-   "date": "2026-12-17T14:00:00+00:00",
-   "summary": "European Report Calls for Farm-to-Fork Approach to Combat Antimicrobial Resistance Quality Assurance & Food Safety",
-   "domain": "qualityassurancemag.com",
-   "inhoud": 0,
-   "score": 2,
-   "gnews": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa3k1QWVON21ZUHdMVWdnTE5LeDkzd2NSbkpDU09XV1JVaUNRb1Z5Vy0zeG1YeGVIWUNOMERWbnY3OXhzWGtOMWpaZHVOUTRhMkVtQUY4TE5tbGZIWHFKVFNUWHVXYmVzTmowekhabFU1Q1A4SGpUWUt6aW5zQmVSNWRGNHhPX1FWYjQ3TExSZ0ZwY1JRZ1hrQ1ZfNmNtZzY4MzhfTDZWajBXLXcwc1VXaG1McXZZMy03TXJKcURZRElVQQ?oc=5"
-  },
-  {
-   "title": "COVID vaccine mandates affected 10% of Americans’ careers, survey shows",
-   "url": "https://www.cidrap.umn.edu/covid-19/covid-vaccine-mandates-affected-10-americans-careers-survey-shows",
-   "src": "CIDRAP",
-   "feed": "CIDRAP Public Health",
-   "cat": "promed",
-   "date": "2026-12-17T14:00:00+00:00",
-   "summary": "COVID vaccine mandates affected 10% of Americans’ careers, survey shows CIDRAP",
-   "domain": "cidrap.umn.edu",
-   "fallback": true,
-   "inhoud": 4,
-   "score": 8,
-   "gnews": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUnZjUTVBNjRkc0pWVU5fTWt5Z2dXNWNfMFJBTDB0ZVhmSUlBeDZkR2VBaUtjZnhVUDJPS0tVTDNzcWhJcHVtV01YMjFFdzltRHNucmpsVFB5ZGR1YmNGM2J1S3FMdWRhTkRQSnlFME9SS3hLbGhGVC1LcEpSSk1MLWViOVBEalNVTnZrRVZpZnVZYmJOY2c4SVF5ajJJY1RNQlh3?oc=5",
-   "topics": [
-    "covid"
    ]
   },
   {
@@ -8723,8 +8748,7 @@
    "domain": "med-techinsights.com",
    "inhoud": 0,
    "score": 3,
-   "gnews": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdmJfMm5vYzdpbGhJclQtTDZnbHRTLUN4ZGhQcTh1LW15Z1FSZFdIX3pON3hlZDl2UC13WEx5SElQdHkzLXR2S3F4TERCVlF1a3I0cEpXR1JVNl84aHh0czlvb3o4amxzN252YVhWeGRsRzFJdVVrZGYzVWJFeXJLa1NVSW4zQm55M2tzNTR6ZlhvNEpuVVdxb1NSUngyQUd3VDZFVUtheUR0NWUtb1hz?oc=5",
-   "lead": "https://agenceurope.eu/en/bulletin/article/14000/31/european-commission-launches-call-for-evidence-on-implementation-of-health-technology-assessment-legislation"
+   "gnews": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdmJfMm5vYzdpbGhJclQtTDZnbHRTLUN4ZGhQcTh1LW15Z1FSZFdIX3pON3hlZDl2UC13WEx5SElQdHkzLXR2S3F4TERCVlF1a3I0cEpXR1JVNl84aHh0czlvb3o4amxzN252YVhWeGRsRzFJdVVrZGYzVWJFeXJLa1NVSW4zQm55M2tzNTR6ZlhvNEpuVVdxb1NSUngyQUd3VDZFVUtheUR0NWUtb1hz?oc=5"
   },
   {
    "title": "The Syrian child brides who found new hope in UNFPA safe spaces now under threat of being closed down",
@@ -8974,27 +8998,6 @@
    "inhoud": 0,
    "score": 3,
    "gnews": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYzlhM0pHWVdhOWFqOXR3S01NMHVsWmhfQ2dPNHJPMlZUYjhXcDd4TWUyT2dPbEwzM3B0RkFBUG1ZZVJ4dnlyNlFad2gwX1BNZElzSXotX0xOUGthSlhqXzItTTFLRW9fc0Z0T2pkZ0VncnlfbDR2Ymc2ZXg5VGpGZU9mNklDb2FsekpuNWY5eDd6U3hwcC02bjBNb3pwSXdldUEzRFY3YzBZazZiYTN3X2J2U3hjbXpXOUU3OGh2ZEM?oc=5"
-  },
-  {
-   "title": "European Commission launches call for evidence on implementation of health technology assessment legislation",
-   "url": "https://agenceurope.eu/en/bulletin/article/14000/31/european-commission-launches-call-for-evidence-on-implementation-of-health-technology-assessment-legislation",
-   "src": "Agence Europe",
-   "feed": "EU health policy",
-   "cat": "eu",
-   "date": "2026-12-08T23:00:00+00:00",
-   "summary": "European Commission launches call for evidence on implementation of health technology assessment legislation Agence Europe",
-   "domain": "agenceurope.eu",
-   "inhoud": 0,
-   "score": 3,
-   "gnews": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNEVHeG1obEpOQm5hUWgyR0V4RFJtTFI0QmdMX2RmQmU5WnJpSVBHdmpkc0l5Y0VvNnF1WldMSzhqTWVSbnN2NzdKcWJDRHF1REgwU242akhIY0ZzSFJROTdTR2I2ZlBRZDl0elFhOGwzYVEyeERxQzJLYVdYVzhXYXJzZ243RnFPalR0a0lEQVBqNzI0ZEdfX3A5S2p6UjZldzRsY1d3ZXZSd1hGLVVVTS00WlZjbXhXeUwyZ3M5SVF4Y0lWUXNWSUktV1dQWTNnX0RpSTVtendtOG4tVWR0bzdwMjNDZEt2WVJqUkVXNHBBdw?oc=5",
-   "also": [
-    {
-     "src": "Med-Tech Insights",
-     "title": "European Commission Launches Review of EU Health Technology Assessment Framework",
-     "url": "https://med-techinsights.com/european-commission-launches-review-of-eu-health-technology-assessment-framework/"
-    }
-   ],
-   "outlets": 2
   },
   {
    "title": "Neglected Tropical Diseases Diagnosis Market Size & Growth, 2027-2036",
