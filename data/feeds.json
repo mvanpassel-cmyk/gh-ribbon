@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T03:31:44+00:00",
+ "generated": "2026-12-30T11:26:17+00:00",
  "feeds_ok": 62,
  "feeds_tot": 62,
  "status": {
@@ -25,7 +25,7 @@
    "cat": "who",
    "via": 1,
    "fallback": false,
-   "newest": "2026-12-29"
+   "newest": "2026-12-30"
   },
   "UN News Health": {
    "ok": true,
@@ -103,7 +103,7 @@
   },
   "ReliefWeb Health": {
    "ok": true,
-   "msg": "9 items (via kandidaat 2)",
+   "msg": "10 items (via kandidaat 2)",
    "cat": "emerg",
    "via": 2,
    "fallback": true,
@@ -182,7 +182,7 @@
    "via": 1,
    "fallback": false,
    "search": true,
-   "newest": "2026-12-11"
+   "newest": "2026-12-16"
   },
   "UNAIDS": {
    "ok": true,
@@ -207,7 +207,7 @@
    "via": 1,
    "fallback": false,
    "search": true,
-   "newest": "2026-12-23"
+   "newest": "2026-11-27"
   },
   "Local manufacturing": {
    "ok": true,
@@ -253,7 +253,7 @@
   },
   "Council of the EU (health)": {
    "ok": true,
-   "msg": "8 items",
+   "msg": "9 items",
    "cat": "eu",
    "via": 1,
    "fallback": true,
@@ -269,11 +269,13 @@
   },
   "RIVM": {
    "ok": true,
-   "msg": "12 items",
+   "msg": "7 items (via kandidaat 2)",
    "cat": "eu",
-   "via": 1,
-   "fallback": false,
-   "newest": "2026-12-14"
+   "via": 2,
+   "fallback": true,
+   "newest": "2026-02-10",
+   "stale": true,
+   "errors": "[1] URLError: <urlopen error [Errno 101] Network is unreachable>"
   },
   "CIDRAP Stewardship": {
    "ok": true,
@@ -299,7 +301,7 @@
    "via": 1,
    "fallback": false,
    "search": true,
-   "newest": "2026-12-29"
+   "newest": "2026-12-30"
   },
   "AMR global governance": {
    "ok": true,
@@ -308,7 +310,7 @@
    "via": 1,
    "fallback": false,
    "search": true,
-   "newest": "2026-12-16"
+   "newest": "2026-12-17"
   },
   "Antibiotic R&D (GARDP, CARB-X)": {
    "ok": true,
@@ -317,11 +319,11 @@
    "via": 1,
    "fallback": false,
    "search": true,
-   "newest": "2026-12-17"
+   "newest": "2026-12-16"
   },
   "ReAct": {
    "ok": true,
-   "msg": "9 items",
+   "msg": "10 items",
    "cat": "amr",
    "via": 1,
    "fallback": true,
@@ -498,7 +500,7 @@
    "cat": "news",
    "via": 1,
    "fallback": false,
-   "newest": "2026-12-29"
+   "newest": "2026-12-30"
   },
   "Devex Global Health": {
    "ok": true,
@@ -518,17 +520,154 @@
   },
   "Grand Challenges": {
    "ok": true,
-   "msg": "12 items (via kandidaat 2)",
+   "msg": "7 items",
    "cat": "news",
-   "via": 2,
-   "fallback": false,
-   "search": true,
-   "newest": "2026-11-14",
-   "stale": true,
-   "errors": "[1] ValueError: 0 entries"
+   "via": 1,
+   "fallback": true,
+   "newest": "2026-08-18",
+   "stale": true
   }
  },
  "items": [
+  {
+   "title": "The rise of killer superbugs and the fight to stop them",
+   "url": "https://news.sky.com/story/the-rise-of-killer-superbugs-and-the-fight-to-stop-them-13628070",
+   "src": "Sky News",
+   "feed": "AMR policy & research",
+   "cat": "amr",
+   "date": "2026-12-30T11:03:54+00:00",
+   "summary": "The rise of killer superbugs and the fight to stop them Sky News",
+   "domain": "news.sky.com",
+   "inhoud": 4,
+   "score": 6,
+   "gnews": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTWM4ZGJCd2VzYld1MWs2X01OSlRrWVl6WVlfalQ5YUFlVllQa2lWRzZkbzU5RGl0ZElwNDZya1F2M0w1Y1FUSkZGUTJmd2FRUjdvbm9LS292WTBFSnNESXM2LVlGMEtFdDljTm53RzRGZ3dETER0TTF1SEI1dHdmRVNsdzlaRUxfVTlYYjFFc1ZqT3VNdXc?oc=5",
+   "lead": "https://www.express.co.uk/life-style/health/2277758/world-hidden-pandemic-killer-superbugs"
+  },
+  {
+   "title": "Presumed Cutaneous Leishmaniasis With Negative Smear, Culture, Antigen Testing, and Tissue Polymerase Chain Reaction: Response to Intralesional Sodium Stibogluconate",
+   "url": "https://www.cureus.com/articles/558784-presumed-cutaneous-leishmaniasis-with-negative-smear-culture-antigen-testing-and-tissue-polymerase-chain-reaction-response-to-intralesional-sodium-stibogluconate?score_article=true",
+   "src": "Cureus",
+   "feed": "NTD news",
+   "cat": "ntd",
+   "date": "2026-12-30T10:14:10+00:00",
+   "summary": "Presumed Cutaneous Leishmaniasis With Negative Smear, Culture, Antigen Testing, and Tissue Polymerase Chain Reaction: Response to Intralesional Sodium Stibogluconate Cureus",
+   "domain": "cureus.com",
+   "inhoud": 0,
+   "score": -4,
+   "gnews": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQRGg0dzNXRlF5Q3pIVWJSOVF1ZEFDX0M1dEtRTmdZTlQxVnotWHN4bEtHdkIwbUlQRVA5STRoZHhmSTJWUGs5MDBIdTJVck5EUmE2WEJZbUNJclVNVm1xMnRNS2FLUlQtaFQ4VEI5UHN5c0JRVm04cnZVb2NNNVM1UjhrQlZmTUhmaE9TbEw3Y0g1Z2J2MkVTRUdaRDNIb1R0Nm9NVEZIbXM0emZCb3d0V3cyajRVTHhQZHhQalRqczlSaTRrakQ0a2l0dXhCT0lGQ1B3aEF0VlV2SnV2Rk5LWEJ0Ull3NXU1NWVBOG9PaG8wMzZBR29mNVBoTVZJZVBKRlNzUkNZUzZldUJHV1VMRzRBOWJmOGV2V0JBbE1JdmNIclB4Mkl0TXVMQWxUSkdJaWxPOWEyZGFNY0NQT1pLaw?oc=5",
+   "topics": [
+    "leishmaniasi"
+   ]
+  },
+  {
+   "title": "STAT+: 3 key issues to watch at the FDA in 2027",
+   "url": "https://www.statnews.com/2026/12/30/fda-outlook-2027-sara-brenner-issues-pdufa-ai-regulation/?utm_campaign=rss",
+   "src": "STAT News",
+   "feed": "STAT News",
+   "cat": "news",
+   "date": "2026-12-30T09:30:00+00:00",
+   "summary": "Bernie Sanders is in charge of a crucial funding bill. And the rise of AI presents major challenges.",
+   "domain": "statnews.com",
+   "inhoud": -2,
+   "score": -1
+  },
+  {
+   "title": "Opinion: STAT readers’ hottest takes on medicine in 2026",
+   "url": "https://www.statnews.com/2026/12/30/health-care-medicine-2026-ai-hot-takes/?utm_campaign=rss",
+   "src": "STAT News",
+   "feed": "STAT News",
+   "cat": "news",
+   "date": "2026-12-30T09:30:00+00:00",
+   "summary": "Perhaps turmoil in health care and scientific funding might be “the proverbial chest pain that lands the people in the ER,” writes a STAT reader.",
+   "domain": "statnews.com",
+   "inhoud": 2,
+   "score": 3
+  },
+  {
+   "title": "Opinion: How the U.S. medical school association thinks about AI",
+   "url": "https://www.statnews.com/2026/12/30/ai-medical-education-aamc-framework-competencies/?utm_campaign=rss",
+   "src": "STAT News",
+   "feed": "STAT News",
+   "cat": "news",
+   "date": "2026-12-30T09:30:00+00:00",
+   "summary": "“Educators in medicine and other health professions must adopt new methods to determine what works, for whom, and in what setting,” write AAMC leaders.",
+   "domain": "statnews.com",
+   "inhoud": 4,
+   "score": 5
+  },
+  {
+   "title": "8 charts that show just how broken the U.S. health insurance system really is",
+   "url": "https://www.statnews.com/2026/12/30/broken-us-healthcare-explained-8-charts-stat-series-out-of-pocket-out-of-reach/?utm_campaign=rss",
+   "src": "STAT News",
+   "feed": "STAT News",
+   "cat": "news",
+   "date": "2026-12-30T09:30:00+00:00",
+   "summary": "STAT's “Out of Pocket, Out of Reach\" series is investigating why America's employer-based health insurance is so costly.",
+   "domain": "statnews.com",
+   "inhoud": 0,
+   "score": 1
+  },
+  {
+   "title": "Critical warning from the World Health Organization : Be prepared for a new pandemic",
+   "url": "https://en.haberler.com/critical-warning-from-the-world-health-2368732/",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-30T08:06:10+00:00",
+   "summary": "World Health Organization Director-General Tedros Adhanom Ghebreyesus warned that the next pandemic could begin at any moment and called on ...",
+   "domain": "en.haberler.com",
+   "inhoud": 10,
+   "score": 10
+  },
+  {
+   "title": "Cystic Fibrosis: Boston Lab Weakens a Drug-Resistant Germ in Immune Cells Instead of Trying to Kill It",
+   "url": "https://www.medicaldaily.com/boston-researchers-weaken-drug-resistant-burkholderia-482969",
+   "src": "Medical Daily",
+   "feed": "AMR policy & research",
+   "cat": "amr",
+   "date": "2026-12-30T05:53:31+00:00",
+   "summary": "Cystic Fibrosis: Boston Lab Weakens a Drug-Resistant Germ in Immune Cells Instead of Trying to Kill It Medical Daily",
+   "domain": "medicaldaily.com",
+   "inhoud": 0,
+   "score": 2,
+   "gnews": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRjV3QlE5Z09idGZoWDdsMEo2a0NSb0JWcVNMaThxU3ZTcDhKV0w4SjRSZWJEMTNfcDdDZ25qa0ZsVTV0aTE0QnUzTzNjcGpqVng0c0lCZE1NNnYtWnpEUlpwU0lpdTh4SFgzeDBlYUtGWjFVN1dlNmxJOUVuTDA1UjdnZUJMU0Y4amh0SjhPMGtTT1k?oc=5"
+  },
+  {
+   "title": "12 reasons for optimism about global health in 2026, according to WHO",
+   "url": "https://qazinform.com/news/12-reasons-for-optimism-about-global-health-in-2026-according-to-who-8299d6",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-30T03:02:23+00:00",
+   "summary": "The World Health Organization (WHO) has outlined 12 reasons for optimism about global health in 2026, despite conflicts, crises and funding ...",
+   "domain": "qazinform.com",
+   "inhoud": 12,
+   "score": 12
+  },
+  {
+   "title": "The man behind the red megaphone",
+   "url": "https://www.unicef.org/png/stories/man-behind-red-megaphone",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-30T02:22:00+00:00",
+   "summary": "UNICEF, the World Health Organization , and partners provide technical guidance and operational support. Gavi, the Vaccine Alliance, and the ...",
+   "domain": "unicef.org",
+   "inhoud": 7,
+   "score": 14
+  },
+  {
+   "title": "UCL GBSH research draws on WHO–ITU initiative to identify key drivers for scaling digital health",
+   "url": "https://www.ucl.ac.uk/population-health-sciences/news/2027/jan/ucl-gbsh-research-draws-who-itu-initiative-identify-key-drivers-scaling-digital-health",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-30T01:50:18+00:00",
+   "summary": "... World Health Organization (WHO) and International Telecommunication Union (ITU)'s joint Be Healthy, Be Mobile programme. The initiative uses low ...",
+   "domain": "ucl.ac.uk",
+   "inhoud": 5,
+   "score": 8
+  },
   {
    "title": "Secondary Spontaneous Pneumothorax Associated With Pulmonary Schistosomiasis: A Case Report",
    "url": "https://www.cureus.com/articles/559125-secondary-spontaneous-pneumothorax-associated-with-pulmonary-schistosomiasis-a-case-report",
@@ -558,12 +697,27 @@
    "score": 9
   },
   {
+   "title": "US CDC reports 23rd measles-related death in 2026",
+   "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/us-cdc-reports-23-measles-related-deaths-2026-2026-12-29/",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-29T22:10:44+00:00",
+   "summary": "... World Health Organization's regional office for the Americas, revoked last month. ... world's media organizations, industry events and directly ...",
+   "domain": "reuters.com",
+   "inhoud": 7,
+   "score": 12,
+   "topics": [
+    "measle"
+   ]
+  },
+  {
    "title": "Bacterial Profiles, Antimicrobial Resistance Patterns, and the Association of Bacterial Culture Positivity With Clinical Outcomes Among Critically Ill Patients With COVID-19 at a R",
    "url": "https://www.cureus.com/articles/560513-bacterial-profiles-antimicrobial-resistance-patterns-and-the-association-of-bacterial-culture-positivity-with-clinical-outcomes-among-critically-ill-patients-with-covid-19-at-a-referral-hospital-in-brazil",
    "src": "Cureus",
    "feed": "AMR policy & research",
    "cat": "amr",
-   "date": "2026-12-29T21:49:29+00:00",
+   "date": "2026-12-29T21:59:06+00:00",
    "summary": "Bacterial Profiles, Antimicrobial Resistance Patterns, and the Association of Bacterial Culture Positivity With Clinical Outcomes Among Critically Ill Patients With COVID-19 at a Referral Hospital in Brazil Cureus",
    "domain": "cureus.com",
    "inhoud": 0,
@@ -637,21 +791,6 @@
    "domain": "jpost.com",
    "inhoud": 4,
    "score": 4
-  },
-  {
-   "title": "US CDC reports 23rd measles-related death in 2026",
-   "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/us-cdc-reports-23-measles-related-deaths-2026-2026-12-29/",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-29T19:45:01+00:00",
-   "summary": "... World Health Organization's regional office for the Americas, revoked last month. ... world's media organizations, industry events and directly ...",
-   "domain": "reuters.com",
-   "inhoud": 7,
-   "score": 12,
-   "topics": [
-    "measle"
-   ]
   },
   {
    "title": "Health -related quality of life and associated factors among patients with comorbid type 2 ...",
@@ -832,7 +971,7 @@
     {
      "src": "Sky News",
      "title": "The rise of killer superbugs and the fight to stop them",
-     "url": "https://news.sky.com/video/the-rise-of-killer-superbugs-and-the-fight-to-stop-them-13628070"
+     "url": "https://news.sky.com/story/the-rise-of-killer-superbugs-and-the-fight-to-stop-them-13628070"
     }
    ],
    "outlets": 3
@@ -861,6 +1000,20 @@
    "domain": "healthcareitnews.com",
    "inhoud": 6,
    "score": 3
+  },
+  {
+   "title": "Référent technique SDSN régional (Afrique du nord et de l’ouest) TOGO - (H/F/X)",
+   "url": "https://reliefweb.int/job/4244701/referent-technique-sdsn-regional-afrique-du-nord-et-de-louest-togo-hfx",
+   "src": "ReliefWeb",
+   "feed": "ReliefWeb Health",
+   "cat": "emerg",
+   "date": "2026-12-29T15:55:57+00:00",
+   "summary": "Référent technique SDSN régional (Afrique du nord et de l’ouest) TOGO - (H/F/X) ReliefWeb",
+   "domain": "reliefweb.int",
+   "fallback": true,
+   "inhoud": -20,
+   "score": -16,
+   "gnews": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeTJmQVV4Y2FUOXF4SXlDQ1VVMTNhbDhTTExmdDQ1QW1qd25pLW1kTlNSeEVpTGRHZk9vblZLOUtiMWFWbDlWZmZrSkk0cExpODZoM0xlOEdTNU5fSXpoWV9IUF82SkxzV2hGYjZhNEVaUnkyQ2g5UXBfcmF2SDVycmNmX1hzUk11aWlDelZPN2NxLVlUOUY3U0R5R293ZHNCNklqX05oVQ?oc=5"
   },
   {
    "title": "Calls for Portugal blood donation plan amid donor decline",
@@ -1311,6 +1464,19 @@
    "score": 20
   },
   {
+   "title": "Survey: Antimicrobial stewardship programs in US, Canada may be understaffed",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOLVhJSXNiMmRsMnhQRW5kNURnUG1hRkFQSTJQMUhiWG1FWjV3aDJYZjBwcU94aDh5V3g5TG41YlA4c21hdHBzNHNfcFQ5SWZxNVlTTWZkQktsX1lSb3djVVJGLUFzWnF3WkRzQVdsbEJ3cVZwalhtbnM1SXhHQjAwWnNidVAwSzRwSlpxVy12T0daZmpKU0ZsMlVEZkd6V29qcTZocjN1OWdsRjNvX2VuQTVMYmhoaGtYVU1UYlg2cloyZw?oc=5",
+   "src": "CIDRAP",
+   "feed": "CIDRAP Stewardship",
+   "cat": "amr",
+   "date": "2026-12-28T23:11:30+00:00",
+   "summary": "Survey: Antimicrobial stewardship programs in US, Canada may be understaffed CIDRAP",
+   "domain": "cidrap.umn.edu",
+   "fallback": true,
+   "inhoud": 4,
+   "score": 8
+  },
+  {
    "title": "EU health card offers urgent care abroad, but limits catch many unprepared",
    "url": "https://www.brusselstimes.com/eu-affairs/2466012/eu-health-card-offers-urgent-care-abroad-but-limits-catch-many-unprepared",
    "src": "The Brussels Times",
@@ -1346,19 +1512,6 @@
    "domain": "www2.fundsforngos.org",
    "inhoud": 22,
    "score": 22
-  },
-  {
-   "title": "Survey: Antimicrobial stewardship programs in US, Canada may be understaffed",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOLVhJSXNiMmRsMnhQRW5kNURnUG1hRkFQSTJQMUhiWG1FWjV3aDJYZjBwcU94aDh5V3g5TG41YlA4c21hdHBzNHNfcFQ5SWZxNVlTTWZkQktsX1lSb3djVVJGLUFzWnF3WkRzQVdsbEJ3cVZwalhtbnM1SXhHQjAwWnNidVAwSzRwSlpxVy12T0daZmpKU0ZsMlVEZkd6V29qcTZocjN1OWdsRjNvX2VuQTVMYmhoaGtYVU1UYlg2cloyZw?oc=5",
-   "src": "CIDRAP",
-   "feed": "CIDRAP Stewardship",
-   "cat": "amr",
-   "date": "2026-12-28T21:16:57+00:00",
-   "summary": "Survey: Antimicrobial stewardship programs in US, Canada may be understaffed CIDRAP",
-   "domain": "cidrap.umn.edu",
-   "fallback": true,
-   "inhoud": 4,
-   "score": 8
   },
   {
    "title": "Pennsylvania measles cases rise to 2,040 this year, state health department says",
@@ -1809,6 +1962,20 @@
    "score": 4
   },
   {
+   "title": "Specialist, Programs – Budget Monitoring, Compliance & Deliverables",
+   "url": "https://reliefweb.int/job/4244592/specialist-programs-budget-monitoring-compliance-deliverables",
+   "src": "ReliefWeb",
+   "feed": "ReliefWeb Health",
+   "cat": "emerg",
+   "date": "2026-12-28T13:33:10+00:00",
+   "summary": "Specialist, Programs – Budget Monitoring, Compliance & Deliverables ReliefWeb",
+   "domain": "reliefweb.int",
+   "fallback": true,
+   "inhoud": -20,
+   "score": -16,
+   "gnews": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcmVWcndIRVZhOXFrRGYwUE5QMXZ0YWNTN1lpWldTWjUxSVRVVnhOTUlCbmREd1hiQkZQYmdvZ2xYUWM4ZkpSMlBrYWctancxR29HeUdDbzVmZDg1QXVWcnh5NXZobFBNbUZLSVAzSDdGMFpkSEJVMzBMTmZfWC13YWhiUGNZdGNhMFJteFgwS1M4cThrOV8wUkkxVQ?oc=5"
+  },
+  {
    "title": "The rise of killer superbugs and the fight to stop them",
    "url": "https://news.sky.com/video/the-rise-of-killer-superbugs-and-the-fight-to-stop-them-13628070",
    "src": "Sky News",
@@ -1898,7 +2065,14 @@
    "domain": "news.un.org",
    "inhoud": 10,
    "score": 17,
-   "lead": "https://news.un.org/en/story/2026/12/1169075"
+   "also": [
+    {
+     "src": "The European Sting",
+     "title": "Critical News & Insights on European Politics, Economy, Foreign Affairs, Business & Technology - europeansting.com 12 reasons to be optimistic about global health in 2026",
+     "url": "https://europeansting.com/tag/12-reasons-to-be-optimistic-about-global-health-in-2026/"
+    }
+   ],
+   "outlets": 2
   },
   {
    "title": "Programs Area Coordinator (Syria - Deir ez-Zor)",
@@ -2048,27 +2222,7 @@
    "inhoud": 0,
    "score": 3,
    "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMkpJa1ZGYUhuTUYtUEtWcFprbnVnQ1d1b0ozS29EejNEYm5hcnRYdlNoX3Nka3k4Nk1vb1VsRHdCcTZWMlc3ZmwzQ0s4SlRaN0VTQmZvcXo4YVJnRl94WUdPc0xqTjQ5TmtPQTdpYXpUYVl5Z21uOHZxZ2x5cExVS0x4a25ycmd4VHdDaG1ITQ?oc=5",
-   "lead": "https://news.un.org/en/story/2026/12/1169075"
-  },
-  {
-   "title": "12 reasons to be optimistic about global health in 2026 - UN News",
-   "url": "https://news.un.org/en/story/2026/12/1169075",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-28T05:18:04+00:00",
-   "summary": "... health systems, the UN World Health Organization (WHO) said. Here are 12 reasons for optimism about the future of global health: 1. Vaccines save ...",
-   "domain": "news.un.org",
-   "inhoud": 12,
-   "score": 19,
-   "also": [
-    {
-     "src": "The European Sting",
-     "title": "Critical News & Insights on European Politics, Economy, Foreign Affairs, Business & Technology - europeansting.com 12 reasons to be optimistic about global health in 2026",
-     "url": "https://europeansting.com/tag/12-reasons-to-be-optimistic-about-global-health-in-2026/"
-    }
-   ],
-   "outlets": 2
+   "lead": "https://news.un.org/feed/view/en/story/2026/12/1169075"
   },
   {
    "title": "Antimicrobial Resistance Control and Surveillance Capacity in the Eastern Mediterranean Region",
@@ -2093,21 +2247,6 @@
    "domain": "rapporteur.com",
    "inhoud": 0,
    "score": 5
-  },
-  {
-   "title": "Ebola cases surpass 14,000 in the DRC as death toll tops 7,000",
-   "url": "https://www.upi.com/Top_News/World-News/2026/12/27/drc-ebola-cases-surpass-14000/2291798425007/",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-28T04:13:49+00:00",
-   "summary": "Last week, Director-General Tedros Adhanom Ghebreyesus of the World Health Organization , the United Nations' leading health body, called for an ...",
-   "domain": "upi.com",
-   "inhoud": 11,
-   "score": 11,
-   "topics": [
-    "ebola"
-   ]
   },
   {
    "title": "Superbugs Are Winning Because Nobody Gets Paid to Stop Them",
@@ -2135,22 +2274,6 @@
    "inhoud": 10,
    "score": 13,
    "gnews": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYUphdmhLWGhROW1oTXlvdVVZeGVuNm1mWkltWmtuaG1icWJxWjBXZUdlSlhIMDJjUHZoc0JWeGZJeTZXUnFhQUNlakhUQmRnX1FNUTVLaVZ5cTkwQVNQVWRLN0ZoaUZZRjJuVklGSG1ycUNEeUs0MEJXajA2Q0lHN3hCOVpraVd0eElYTWtxTzB3MWlzUzJob2VIc2hpOG1WLXoxUEt2R0FoajkxYUxxNkZkR2paOTA?oc=5"
-  },
-  {
-   "title": "World Health Organization issues alert as global influenza and COVID-19 cases surge ...",
-   "url": "https://erithazhal.com/news/58894?lang=en",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-28T00:47:04+00:00",
-   "summary": "The World Health Organization has issued an alert regarding increasing influenza and COVID-19 activity as winter respiratory infections spread ...",
-   "domain": "erithazhal.com",
-   "inhoud": 6,
-   "score": 6,
-   "topics": [
-    "covid",
-    "influenza"
-   ]
   },
   {
    "title": "Trachoma: Namibia’s search for patients hidden from view",
@@ -2191,21 +2314,6 @@
    "domain": "devex.com",
    "inhoud": 0,
    "score": 5
-  },
-  {
-   "title": "Ebola cases soar to 14000 in DR Congo | Health News",
-   "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-27T18:12:28+00:00",
-   "summary": "On Friday, the World Health Organization said insecurity, particularly in Ituri and North Kivu, was hindering response efforts. More than 130 attacks ...",
-   "domain": "aljazeera.com",
-   "inhoud": 4,
-   "score": 9,
-   "topics": [
-    "ebola"
-   ]
   },
   {
    "title": "use of clinical simulation in gestational risk assessment Global strategy for women's health",
@@ -4349,18 +4457,6 @@
    "score": 5
   },
   {
-   "title": "Supervised drug consumption site in Rhode Island is sued by Justice Department",
-   "url": "https://www.statnews.com/2026/12/22/doj-sues-rhode-island-supervised-consumption-site/?utm_campaign=rss",
-   "src": "STAT News",
-   "feed": "STAT News",
-   "cat": "news",
-   "date": "2026-12-22T15:52:19+00:00",
-   "summary": "The Trump administration moves against another harm reduction effort, this time one of two supervised drug consumption sites in the U.S.",
-   "domain": "statnews.com",
-   "inhoud": 0,
-   "score": 1
-  },
-  {
    "title": "Carr-Hill formula and GP funding: review recommends major overhaul",
    "url": "http://www.bmj.com/content/395/bmj-2026-101804.short?rss=1",
    "src": "BMJ",
@@ -4371,18 +4467,6 @@
    "domain": "bmj.com",
    "inhoud": 4,
    "score": 7
-  },
-  {
-   "title": "STAT+: AbbVie licenses obesity drug from Chinese company",
-   "url": "https://www.statnews.com/2026/12/22/biotech-news-abbvie-licenses-obesity-drug-from-chinese-company/?utm_campaign=rss",
-   "src": "STAT News",
-   "feed": "STAT News",
-   "cat": "news",
-   "date": "2026-12-22T15:46:59+00:00",
-   "summary": "AbbVie has licensed a GLP-1/GIP-targeting drug from Guangdong Raynovent Biotech Co., the latest pharma company to look for obesity candidates in China.",
-   "domain": "statnews.com",
-   "inhoud": -15,
-   "score": -14
   },
   {
    "title": "Losing Max: A family shares how measles took their son's life, years after his infection",
@@ -4400,18 +4484,6 @@
    "topics": [
     "measle"
    ]
-  },
-  {
-   "title": "Deaths caused by infectious diseases are falling, study reports",
-   "url": "https://www.statnews.com/2026/12/22/health-news-deaths-caused-by-infectious-diseases-are-falling-study-reports/?utm_campaign=rss",
-   "src": "STAT News",
-   "feed": "STAT News",
-   "cat": "news",
-   "date": "2026-12-22T15:41:42+00:00",
-   "summary": "Over the last three decades, deaths caused by infectious diseases have fallen from 20.5 million in 1990 to 18.3 million in 2023.",
-   "domain": "statnews.com",
-   "inhoud": 0,
-   "score": 1
   },
   {
    "title": "Almost half of UTIs in elderly are caused by superbugs, study suggests",
@@ -4482,18 +4554,6 @@
    "inhoud": 4,
    "score": 6,
    "gnews": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPelNIVEtOZlhJOENYZGg2eWJHc28xM1BJaVlVOGJpb1V3U1JSYktLQnp1Z1FEOHpiMDM4TFp4R3Y0cnFJV2JuX3RGTGUtS09URk5xNlFEaXllc1BXemFtRnVSQTJkaFAzNUtYVEZoSE5GLUdpRktpRFlRSXJNMlpkdUttbFJrWXlsRU9ZeDhMaGMyRWt4a2t3VVdRRnRoTjliMFJFakhBOWtWeGhhbkU0R9IBrwFBVV95cUxPUFktUTQyMm9aVG9Jb2NEeFdlOV9iRmlHTDdlTjItYW80OGhtLXEwX1JkSmdYN3JEcjMzVHJXSmlQZWRvcHZud014S0pyVHozbkdxa0tQeDctMkxFcVhYOUk2WFlQNGVyM21qODhTdzY5R292dldKLW1hNHRBNFVmTVJqSXp0YUEtOGhqSUhwNE1mOVh2ckkxZzZQRkludjBOM2wyZjhVbzlNTFREYnJv?oc=5"
-  },
-  {
-   "title": "STAT+: HHS watchdog probes Epic over information blocking",
-   "url": "https://www.statnews.com/2026/12/22/hhs-watchdog-probes-epic-over-information-blocking-health-tech/?utm_campaign=rss",
-   "src": "STAT News",
-   "feed": "STAT News",
-   "cat": "news",
-   "date": "2026-12-22T14:32:11+00:00",
-   "summary": "In this edition of STAT Health Tech: HHS watchdog looking into Epic's alleged information blocking, paying for AI tools in medicine, and more.",
-   "domain": "statnews.com",
-   "inhoud": -4,
-   "score": -3
   },
   {
    "title": "Who foots the bill for localization after USAID’s exit?",
@@ -5256,20 +5316,6 @@
    "score": 3
   },
   {
-   "title": "Regional HGBF Finance Manager- Colombia or Guatemala",
-   "url": "https://reliefweb.int/job/4243899/regional-hgbf-finance-manager-colombia-or-guatemala",
-   "src": "ReliefWeb",
-   "feed": "ReliefWeb Health",
-   "cat": "emerg",
-   "date": "2026-12-21T22:36:26+00:00",
-   "summary": "Regional HGBF Finance Manager- Colombia or Guatemala ReliefWeb",
-   "domain": "reliefweb.int",
-   "fallback": true,
-   "inhoud": -20,
-   "score": -16,
-   "gnews": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSEJiMW5aOGsyUUl1X3B4TlpLSGtITHllRUwyX0piVnVLOFhYM2p5akwxZHJjeS1maU9yeXUyaFAxSlhsUFFpX2pMeGRtSGx1S3ZwaDhfT3Uwa1BLcnRNSGhyRklhZ2VSbGNMMFQxamlveGt1cUFJb1dzaldPc2V2Tm1lSER2SG1GQW02S0xn?oc=5"
-  },
-  {
    "title": "Burden of childhood obesity misclassification in eight African countries",
    "url": "http://gh.bmj.com/cgi/content/short/11/12/e024228?rss=1",
    "src": "BMJ Global Health",
@@ -5604,20 +5650,6 @@
    "inhoud": 4,
    "score": 3,
    "gnews": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUGlvZ0JqU0licS1OOU90c3JuSlBWMUR3emlWNmQ4RS1wMkJYYlNIMFcwUWFnQ3R4TjJ1b2N4NDk3V0hNYnU0QmFFa2RScVlQbEt0YkJyUG92dWlpSDNhNFNsbTVLVlJiWnNhSUJvZWttdEhZZ3dPaWVRZTAzdVppYlQ1bGF2VlpuczdMSkJB?oc=5"
-  },
-  {
-   "title": "TRAUMA-INFORMED CARE FOR SURVIVORS OF SEXUAL VIOLENCE",
-   "url": "https://reliefweb.int/job/4243862/trauma-informed-care-survivors-sexual-violence",
-   "src": "ReliefWeb",
-   "feed": "ReliefWeb Health",
-   "cat": "emerg",
-   "date": "2026-12-21T16:34:21+00:00",
-   "summary": "TRAUMA-INFORMED CARE FOR SURVIVORS OF SEXUAL VIOLENCE ReliefWeb",
-   "domain": "reliefweb.int",
-   "fallback": true,
-   "inhoud": -20,
-   "score": -16,
-   "gnews": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWEtUYXc1RUd0REVJOWRXOWdhRkY2LThHWTVfYU13a2swZnIzRUFibU5LMzZzY2JfcTQ2aXhnRGU2U1o3YnVwYjllOUpXaVd5ZWRnVXFmTW1mNXB2MG1jbEpScllwMFMzdFcyUGhBMC1MWU1nVk5oeVozWGlrel9sdDNUOWFCYm8?oc=5"
   },
   {
    "title": "Czech government fires cyber chief following interior ministry hack",
@@ -7733,22 +7765,6 @@
    ]
   },
   {
-   "title": "Salmonella ‘superbug’ detected in Moy Park supply chain",
-   "url": "https://www.foodmanufacture.co.uk/Article/2026/12/17/salmonella-superbug-uncovered-in-moy-park-supply-chain/",
-   "src": "Food Manufacture",
-   "feed": "AMR policy & research",
-   "cat": "amr",
-   "date": "2026-12-17T10:44:44+00:00",
-   "summary": "Salmonella ‘superbug’ detected in Moy Park supply chain Food Manufacture",
-   "domain": "foodmanufacture.co.uk",
-   "inhoud": 4,
-   "score": 6,
-   "gnews": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYlJhcDMwN1hwdzIxbmtBNjNQSVdUYmhDM29LWnViNHZ6MEowQUU3aUNKRHp2VkJiY3MteHZMTkM3cFZ1MFFsdHh6cDhfS0lMeDI4OHo3NnREVmF4UkdSWnBGY3l6Q3h0dVpySjN5U2FMdXpiZ2dxQXNQUXhUdE1nVXZjSmRRbHR2UktieEtTTWNRWW9tUXdsbUE2UTR0S2VwV1ZQZmV6b05BTHNn?oc=5",
-   "topics": [
-    "salmonella"
-   ]
-  },
-  {
    "title": "Basilea licenses broad-spectrum antibiotic program in first project under CARB-X pact",
    "url": "https://allsci.com/news/licensing-and-partnerships/basilea-pharmaceutica-licenses-preclinical/",
    "src": "AllSci",
@@ -7833,19 +7849,6 @@
     }
    ],
    "outlets": 2
-  },
-  {
-   "title": "Antimicrobial resistance in the EU: How it can be combatted",
-   "url": "https://www.foodnavigator.com/Article/2026/12/17/antimicrobial-resistance-down-in-eu/",
-   "src": "FoodNavigator.com",
-   "feed": "AMR policy & research",
-   "cat": "amr",
-   "date": "2026-12-17T08:24:11+00:00",
-   "summary": "Antimicrobial resistance in the EU: How it can be combatted FoodNavigator.com",
-   "domain": "foodnavigator.com",
-   "inhoud": 0,
-   "score": 2,
-   "gnews": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMUFIVnFQVk15bzU5Q2dKYV9KZU1EMHY5ejRoQ1ZnX3ZhUnZhLU5zdVByZzh5R0E0d2V6eTByY0hyXzhtdWZjcDdPMUFIYlkwZnFWbWhvOGtFdEp3YzE1RGgzTVB5VWlBa29VcG55Z2NEMmZaQnF3Q0FBWGw1Uy1TbEJGMk9icDJyWDk3b013?oc=5"
   },
   {
    "title": "Commission adopts guidance to help EU countries monitor soil health",
@@ -7978,19 +7981,6 @@
    "gnews": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaW1ISHVVVzBTc003Rl9OcXRxSVlLckFCeDd4dEZreGNJRDV0cWczSmJoZE9CenlkZ3llUjZQenpva3pQQWJMWXhnamd2UDlCSjl4WHF1cWYwUU90OGJkQTctd2F5OEJ6VFgyZDBPa0VTVWdSbENjRGNESjRrREE1SnpZbHBadGlnZXNBeFBVNVFLcktaRmRETlVTdy1ia3BUUjNjZVVOLXFVQQ?oc=5"
   },
   {
-   "title": "One Health Quadripartite Launches Panel to Advance Science-based AMR Action",
-   "url": "https://sdg.iisd.org/news/one-health-quadripartite-launches-panel-to-advance-science-based-amr-action/",
-   "src": "SDG Knowledge Hub",
-   "feed": "AMR global governance",
-   "cat": "amr",
-   "date": "2026-12-16T23:28:29+00:00",
-   "summary": "One Health Quadripartite Launches Panel to Advance Science-based AMR Action SDG Knowledge Hub",
-   "domain": "sdg.iisd.org",
-   "inhoud": 12,
-   "score": 15,
-   "gnews": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLVI2blA3cjM4Uk41cU16ZXl0YjVEbnhWdFVINFp3Zk5nNFJRY2hwNFZPQWpxRDk5UkREdWtQZkRSMjhMOG5FUVFITW4tVlNtY0R5QkNUWnUzNWEwVDlnYWh3cDh5b2MyYzIxVnBPb0gwcHcycVQzek1nS3d4aVBWSGMtRU5xUGd0Sm13cmJQeWw3ZWoweGhpeEkzZ1lNLTV6UVpsUQ?oc=5"
-  },
-  {
    "title": "European Commission publishes first guidance on soil health",
    "url": "https://agenceurope.eu/en/bulletin/article/14006/23/european-commission-publishes-first-guidance-on-soil-health",
    "src": "Agence Europe",
@@ -8121,7 +8111,7 @@
    "src": "Nasdaq",
    "feed": "Antibiotic R&D (GARDP, CARB-X)",
    "cat": "amr",
-   "date": "2026-12-16T12:26:00+00:00",
+   "date": "2026-12-16T08:00:00+00:00",
    "summary": "BioVersys (BIOV.SW) Secures $1.06 Mln CARB-X Award To Expand BV100-B Antibiotic Research Nasdaq",
    "domain": "nasdaq.com",
    "inhoud": 0,
@@ -8153,6 +8143,19 @@
    "domain": "unfpa.org",
    "inhoud": 2,
    "score": 5
+  },
+  {
+   "title": "One Health Quadripartite Launches Panel to Advance Science-based AMR Action",
+   "url": "https://sdg.iisd.org/news/one-health-quadripartite-launches-panel-to-advance-science-based-amr-action/",
+   "src": "SDG Knowledge Hub",
+   "feed": "AMR global governance",
+   "cat": "amr",
+   "date": "2026-12-16T00:00:00+00:00",
+   "summary": "One Health Quadripartite Launches Panel to Advance Science-based AMR Action SDG Knowledge Hub",
+   "domain": "sdg.iisd.org",
+   "inhoud": 12,
+   "score": 15,
+   "gnews": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLVI2blA3cjM4Uk41cU16ZXl0YjVEbnhWdFVINFp3Zk5nNFJRY2hwNFZPQWpxRDk5UkREdWtQZkRSMjhMOG5FUVFITW4tVlNtY0R5QkNUWnUzNWEwVDlnYWh3cDh5b2MyYzIxVnBPb0gwcHcycVQzek1nS3d4aVBWSGMtRU5xUGd0Sm13cmJQeWw3ZWoweGhpeEkzZ1lNLTV6UVpsUQ?oc=5"
   },
   {
    "title": "Working Party on Public Health, 2 February 2027",
@@ -8269,6 +8272,20 @@
    "lead": "https://www.contractpharma.com/breaking-news/carb-x-awards-bioversys-1m-to-evaluate-antibiotic-combination-against-new-targets/"
   },
   {
+   "title": "Basilea and CARB-X enter strategic collaboration framework to strengthen antibiotic innovation",
+   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421292/0/en/basilea-and-carb-x-enter-strategic-collaboration-framework-to-strengthen-antibiotic-innovation.html",
+   "src": "GlobeNewswire",
+   "feed": "Antibiotic R&D (GARDP, CARB-X)",
+   "cat": "amr",
+   "date": "2026-12-15T08:00:00+00:00",
+   "summary": "Basilea and CARB-X enter strategic collaboration framework to strengthen antibiotic innovation GlobeNewswire",
+   "domain": "globenewswire.com",
+   "inhoud": 0,
+   "score": -4,
+   "gnews": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNcndxZ2doRHVrYVF3RmpvOVltRG0xcEVhUVViVGd0R3ljcHRmd1pjYkN2R2k0NzhVU0d0b0QwOTViTWdYOGc5R2o3VzEtYXJFMnVtcThfUUN3cnRHbDFUSGVUUFNNcEpLS1oxSGUzbVlGOFZPZFlNcTJXYUlXRFV3ekdYYUNGa2lKbFVlX0J0SS1yeUppbDZ2Y0prbWRKZFA4UG5od2QzVm5ubWZSYzYzNlRtUV9nU19vZkZ1S2lTckwzOHNUV3Y2bnBLSngyTGZvSDJpR1o4QWNCWTZHZEhqN2k3emd4X29QRS0yYW05UmdMLUpUN0Y0N1dR?oc=5",
+   "lead": "https://www.manilatimes.net/2026/12/17/tmt-newswire/globenewswire/basilea-announces-in-licensing-of-a-preclinical-program-for-a-novel-broad-spectrum-antibiotic-from-oxford-drug-design-with-related-funding-by-carb-x/2493223"
+  },
+  {
    "title": "Europe's 'rare disease nation' is still waiting",
    "url": "https://www.theparliamentmagazine.eu/partner/article/europes-rare-disease-nation-is-still-waiting",
    "src": "The Parliament Magazine",
@@ -8280,20 +8297,6 @@
    "inhoud": 0,
    "score": 3,
    "gnews": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX3BGTXdNNEV5UnhZY0l1TWw0SGRYZ00wb3Z2OHNGZW1JT282ZEhNWHVlLUdOVVUxaTZmV0VycDM2eFBJV0FyRUxKNEhULU5ENElRdTJuQzdPRjRDQWhHQ3d3ZXZyb0ZmRHhwSU0zcDlNZ0FaWkh3YjQ0TTdQZWdKOVRnMFRnYkdZQzA2RXUwWTlFUHIzNXdYdVJQY1RBUQ?oc=5"
-  },
-  {
-   "title": "Basilea and CARB-X enter strategic collaboration framework to strengthen antibiotic innovation",
-   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421292/0/en/basilea-and-carb-x-enter-strategic-collaboration-framework-to-strengthen-antibiotic-innovation.html",
-   "src": "GlobeNewswire",
-   "feed": "Antibiotic R&D (GARDP, CARB-X)",
-   "cat": "amr",
-   "date": "2026-12-15T06:00:00+00:00",
-   "summary": "Basilea and CARB-X enter strategic collaboration framework to strengthen antibiotic innovation GlobeNewswire",
-   "domain": "globenewswire.com",
-   "inhoud": 0,
-   "score": -1,
-   "gnews": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNcndxZ2doRHVrYVF3RmpvOVltRG0xcEVhUVViVGd0R3ljcHRmd1pjYkN2R2k0NzhVU0d0b0QwOTViTWdYOGc5R2o3VzEtYXJFMnVtcThfUUN3cnRHbDFUSGVUUFNNcEpLS1oxSGUzbVlGOFZPZFlNcTJXYUlXRFV3ekdYYUNGa2lKbFVlX0J0SS1yeUppbDZ2Y0prbWRKZFA4UG5od2QzVm5ubWZSYzYzNlRtUV9nU19vZkZ1S2lTckwzOHNUV3Y2bnBLSngyTGZvSDJpR1o4QWNCWTZHZEhqN2k3emd4X29QRS0yYW05UmdMLUpUN0Y0N1dR?oc=5",
-   "lead": "https://www.manilatimes.net/2026/12/17/tmt-newswire/globenewswire/basilea-announces-in-licensing-of-a-preclinical-program-for-a-novel-broad-spectrum-antibiotic-from-oxford-drug-design-with-related-funding-by-carb-x/2493223"
   },
   {
    "title": "90% donor funding reliance raises risk of contraceptive shortages",
@@ -9041,19 +9044,6 @@
    "outlets": 2
   },
   {
-   "title": "WHO Pandemic Agreement risks remaining symbolic without binding reforms, commentary argues",
-   "url": "https://bioengineer.org/who-pandemic-agreement-risks-remaining-symbolic-without-binding-reforms-commentary-argues/",
-   "src": "Bioengineer.org",
-   "feed": "Pandemic Agreement",
-   "cat": "pandemic",
-   "date": "2026-12-08T17:12:46+00:00",
-   "summary": "WHO Pandemic Agreement risks remaining symbolic without binding reforms, commentary argues Bioengineer.org",
-   "domain": "bioengineer.org",
-   "inhoud": 0,
-   "score": -2,
-   "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMlhoY3JQdjNSZHltT3M4Z1VMVE43Yno5Y2R3OHNzTzdDRXNIT3dYOUd4RUdEMmhGWklXVktNY1F2eEx0MXVtOTFvaW1LWVB6WVhjNjFra3Y0S3FBcVFraTE2RUduZDJnRi1Uc054TFB5YURnODhXbHRtMnNUT3pHMjZZWk5OVnI3VXgwMFhmM0gtS0hwRXRvSmVaVjlQMUc5Njc4SGM2dVdpQ1ZHOTNlTmxJaGQ?oc=5"
-  },
-  {
    "title": "UNFPA appeals for humanitarian funding as aid cuts imperil lives of millions of women and girls in 2027",
    "url": "https://www.unfpa.org/news/unfpa-appeals-humanitarian-funding-aid-cuts-imperil-lives-millions-women-and-girls-2027",
    "src": "UNFPA",
@@ -9120,6 +9110,19 @@
    "topics": [
     "schistosomiasi"
    ]
+  },
+  {
+   "title": "WHO Pandemic Agreement risks remaining symbolic without binding reforms, commentary argues",
+   "url": "https://bioengineer.org/who-pandemic-agreement-risks-remaining-symbolic-without-binding-reforms-commentary-argues/",
+   "src": "Bioengineer.org",
+   "feed": "Pandemic Agreement",
+   "cat": "pandemic",
+   "date": "2026-12-08T08:00:00+00:00",
+   "summary": "WHO Pandemic Agreement risks remaining symbolic without binding reforms, commentary argues Bioengineer.org",
+   "domain": "bioengineer.org",
+   "inhoud": 0,
+   "score": -2,
+   "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMlhoY3JQdjNSZHltT3M4Z1VMVE43Yno5Y2R3OHNzTzdDRXNIT3dYOUd4RUdEMmhGWklXVktNY1F2eEx0MXVtOTFvaW1LWVB6WVhjNjFra3Y0S3FBcVFraTE2RUduZDJnRi1Uc054TFB5YURnODhXbHRtMnNUT3pHMjZZWk5OVnI3VXgwMFhmM0gtS0hwRXRvSmVaVjlQMUc5Njc4SGM2dVdpQ1ZHOTNlTmxJaGQ?oc=5"
   },
   {
    "title": "Council recommends regular health checks to prevent deaths from heart disease",
@@ -9303,22 +9306,6 @@
    "inhoud": -8,
    "score": -12,
    "gnews": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOV2ZBMTV4WnlJWmt4T1FOOUtNNWJuVzROZG8yZV80SFpxMGZ5SjJCQjIyb25GTlhzdnJyV0xkblB1eURpRlpGYTNsOEVuWl8wT1NoRGUxb3lLRHZ6Y0xjenBudmRPZUJ4QjlOVnIyZnA5dkRXZ1A0UGZvUGFtdFNka0FhOVpTU2RjTzRvRzlKNktfV1o0LTd1MWVITlpyY0tYYmJLOXhLWW0yOVN5cXlrd3hyVm1zZHI3N1hVLVVrSXJUM1FCUUhtQU91ai1SM2pRZndTQ0xWeVZ2WFVs?oc=5",
-   "topics": [
-    "schistosomiasi"
-   ]
-  },
-  {
-   "title": "Scoping review documents persistent urban and peri-urban schistosomiasis in Nigeria",
-   "url": "https://bioengineer.org/scoping-review-documents-persistent-urban-and-peri-urban-schistosomiasis-in-nigeria/",
-   "src": "Bioengineer.org",
-   "feed": "NTD news",
-   "cat": "ntd",
-   "date": "2026-12-06T04:39:37+00:00",
-   "summary": "Scoping review documents persistent urban and peri-urban schistosomiasis in Nigeria Bioengineer.org",
-   "domain": "bioengineer.org",
-   "inhoud": -8,
-   "score": -12,
-   "gnews": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ2NKSk1sd3NYdzQ4U2poTlBwQ21FRm1INTlibG5Wb2V3NWVMeXk0R0hkVWI2dEFUVGNOUm5JaHdQbUR3bGtWOHZidjJ0MUJzVFlOM2NlU0RieVhzSkxJU1VtTVEwZ3kyYkk3UnpTV3F4cVRRSVU2WUpnZTJsNTFXZlBlQmpDYlhndTRlcmxtLW1BTlZhdnZncTJQUDB6VmZ6S0c4VE5uZW9BdXc5?oc=5",
    "topics": [
     "schistosomiasi"
    ]
@@ -9643,8 +9630,8 @@
    "gnews": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMjZpS3g3OHZkaXctdlNhYlo1UXdpWW1pcWRrYjA1NGZ2RVRHajA0ZHgyamZqNGVIVlphTEpUM3FoTDlYQXcwQVczMGxEZVVscFAtd0Q2MlB5SWIwVWJnWEQ4UmNLRU9zUHhXOEg4Q01ET2dBOTFyckxnbnlQQzRDSGNYcFJiLU5lZWI3RVFn?oc=5"
   },
   {
-   "title": "Painting our futures: Murals with a message",
-   "url": "https://www.unfpa.org/stories/painting-our-futures-murals-message",
+   "title": "“My arms are the only place where I feel she is safe”",
+   "url": "https://www.unfpa.org/stories/%E2%80%9Cmy-arms-are-only-place-where-i-feel-she-safe%E2%80%9D",
    "src": "UNFPA",
    "feed": "UNFPA",
    "cat": "srhr",
@@ -9655,8 +9642,8 @@
    "score": 3
   },
   {
-   "title": "“My arms are the only place where I feel she is safe”",
-   "url": "https://www.unfpa.org/stories/%E2%80%9Cmy-arms-are-only-place-where-i-feel-she-safe%E2%80%9D",
+   "title": "Painting our futures: Murals with a message",
+   "url": "https://www.unfpa.org/stories/painting-our-futures-murals-message",
    "src": "UNFPA",
    "feed": "UNFPA",
    "cat": "srhr",
