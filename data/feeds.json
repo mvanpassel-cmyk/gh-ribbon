@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T22:55:00+00:00",
+ "generated": "2026-12-30T03:31:44+00:00",
  "feeds_ok": 62,
  "feeds_tot": 62,
  "status": {
@@ -99,11 +99,11 @@
    "cat": "emerg",
    "via": 1,
    "fallback": false,
-   "newest": "2026-12-29"
+   "newest": "2026-12-30"
   },
   "ReliefWeb Health": {
    "ok": true,
-   "msg": "10 items (via kandidaat 2)",
+   "msg": "9 items (via kandidaat 2)",
    "cat": "emerg",
    "via": 2,
    "fallback": true,
@@ -124,7 +124,7 @@
    "cat": "global",
    "via": 1,
    "fallback": false,
-   "newest": "2026-12-29"
+   "newest": "2026-12-30"
   },
   "ECDC": {
    "ok": true,
@@ -240,7 +240,7 @@
    "via": 1,
    "fallback": false,
    "search": true,
-   "newest": "2026-12-29"
+   "newest": "2026-12-30"
   },
   "EU health policy": {
    "ok": true,
@@ -253,7 +253,7 @@
   },
   "Council of the EU (health)": {
    "ok": true,
-   "msg": "9 items",
+   "msg": "8 items",
    "cat": "eu",
    "via": 1,
    "fallback": true,
@@ -343,7 +343,7 @@
    "via": 1,
    "fallback": false,
    "search": true,
-   "newest": "2026-12-29"
+   "newest": "2026-12-30"
   },
   "WHO NTDs": {
    "ok": true,
@@ -518,18 +518,48 @@
   },
   "Grand Challenges": {
    "ok": true,
-   "msg": "8 items",
+   "msg": "12 items (via kandidaat 2)",
    "cat": "news",
-   "via": 1,
-   "fallback": true,
-   "newest": "2026-08-18",
-   "stale": true
+   "via": 2,
+   "fallback": false,
+   "search": true,
+   "newest": "2026-11-14",
+   "stale": true,
+   "errors": "[1] ValueError: 0 entries"
   }
  },
  "items": [
   {
+   "title": "Secondary Spontaneous Pneumothorax Associated With Pulmonary Schistosomiasis: A Case Report",
+   "url": "https://www.cureus.com/articles/559125-secondary-spontaneous-pneumothorax-associated-with-pulmonary-schistosomiasis-a-case-report",
+   "src": "Cureus",
+   "feed": "NTD news",
+   "cat": "ntd",
+   "date": "2026-12-30T00:04:06+00:00",
+   "summary": "Secondary Spontaneous Pneumothorax Associated With Pulmonary Schistosomiasis: A Case Report Cureus",
+   "domain": "cureus.com",
+   "inhoud": -8,
+   "score": -12,
+   "gnews": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWThoc0pxU0FaQkJLdHdDLXhMUHhicHBOWVVmbUlXYTRaRXZMcjZ4bWJGNTVrc0VNMWFWLXZTZTVyYUdRVEI0Rk9qOVhFZzV6cVExSDgwdW1kb2M5NDZQSFlGOEJnOHFlTmNhLW45YU5NY2pQSHE1ajgzdHBqRF8yam1jSFlUbDZIWWQzeHV0WHl2WmhTWjlIRkJKa2s5eGlKWnJTTV9mMHRodHk4S3Uxc05sNFVONlg4R0FxOTN0UFF6VjNhVnhEbQ?oc=5",
+   "topics": [
+    "schistosomiasi"
+   ]
+  },
+  {
+   "title": "Global Health : Power, Policy and Practice - King's College London",
+   "url": "https://www.kcl.ac.uk/summer/assets/global-health-power-policy-and-practice.pdf",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2026-12-29T23:12:02+00:00",
+   "summary": "Students will learn about major topics in global health including infectious disease and pandemic response; noncommunicable diseases; mental health; ...",
+   "domain": "kcl.ac.uk",
+   "inhoud": 6,
+   "score": 9
+  },
+  {
    "title": "Bacterial Profiles, Antimicrobial Resistance Patterns, and the Association of Bacterial Culture Positivity With Clinical Outcomes Among Critically Ill Patients With COVID-19 at a R",
-   "url": "https://www.cureus.com/articles/560513-bacterial-profiles-antimicrobial-resistance-patterns-and-the-association-of-bacterial-culture-positivity-with-clinical-outcomes-among-critically-ill-patients-with-covid-19-at-a-referral-hospital-in-brazil?score_article=true",
+   "url": "https://www.cureus.com/articles/560513-bacterial-profiles-antimicrobial-resistance-patterns-and-the-association-of-bacterial-culture-positivity-with-clinical-outcomes-among-critically-ill-patients-with-covid-19-at-a-referral-hospital-in-brazil",
    "src": "Cureus",
    "feed": "AMR policy & research",
    "cat": "amr",
@@ -538,7 +568,7 @@
    "domain": "cureus.com",
    "inhoud": 0,
    "score": -4,
-   "gnews": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxOQlQwNDBTbEFISHRJU0owX1FJNjJKbXhOU1I2TG1UYnl1RENsSkFuaVNtMnpwWDVsUXpRRWdMYW9LbHFIYjFEYXdEc2s5Z1hVbHRCV0NjVnZwb1ViTVJldEV4WmZINUt6MnlNVXhtQzNER2d2b3pCUXZRZHJEclMxUm1FSk1kT0JUVkhkeVpFb3NyUEFYeUR3SHBuWUtWVHdObUtYZkVMM1dDenJfNXlpOF9RU2poRTR1d19PZVF2VkM2dU95dzFPakIyeHA3SWo2dEZicW96a0dfb2NmVTcwZHZVeDRFbjdqMDZVTmd1Z2NIOVNQSG1GOUVwRkgyZU1TOGJpczFYUHNVMzBnRUxFTlBMM2hnTWNGZ0dvMTQta2RYQ1hlaGF3S0NaVFktbjE1a0JEUHRlMGo2MUtmSlpsU29EVXdOT2VNMFNtS2gyazR2czkyOGVhVE13a1B0MW1RT2JWY2I3NHRPNUxWMjRRZzJmT2xzVWtjalE?oc=5",
+   "gnews": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNOEtyeS1UejZaTWRsaUJqTnBmVkp0Z0MteUNPdkMzbWhNOWQ5bmNVYWQzOHBuWUNUMHhxdWR0T2FHLWJnSEpEQ2ZwRDg2alZPS19KcU9kbktwYWJzazh0aFVNYzUxNTRGOXliU0F5TW04LTRqWEV5YkY4cWpoUnhxNFNyLTBfTkdKNlE0RXJHc3VDN0R4RkhCbDdTZmxJMWJFN3JBU250UzZOamVvN0lleEhxNTRnS05ESjA5Mlc2RVJBVXpwbVhpaXdGV21hb1N2VWZwRmNyWEJ1TGNBWENTX00yeXo3V2R3RXRuM0Z3SVpTOUl5ODNYbjl1eU5NUnJJeDdmcXNFTm5XSWRXOFk2b3N2ZHAzT3g4M0oyZk45RGV5Y3JwZ25YejB6aEZIWmxFVWhOenJVeFJvNUFvQ3FocnFDNFlhaWdBRE5SLWJoSW5zdThldXhwSld5YnpZUUky?oc=5",
    "topics": [
     "covid"
    ]
@@ -609,16 +639,16 @@
    "score": 4
   },
   {
-   "title": "US CDC Reports 23rd Measles-Related Death in 2026",
-   "url": "https://www.usnews.com/news/top-news/articles/2026-12-29/us-cdc-reports-23rd-measles-related-death-in-2026",
+   "title": "US CDC reports 23rd measles-related death in 2026",
+   "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/us-cdc-reports-23-measles-related-deaths-2026-2026-12-29/",
    "src": "WHO Alert",
    "feed": "WHO Alert",
    "cat": "who",
-   "date": "2026-12-29T19:45:40+00:00",
-   "summary": "... health responses and building community trust. The Pan American Health ​ Organization , the World Health ⁠ Organization's regional office for the ...",
-   "domain": "usnews.com",
+   "date": "2026-12-29T19:45:01+00:00",
+   "summary": "... World Health Organization's regional office for the Americas, revoked last month. ... world's media organizations, industry events and directly ...",
+   "domain": "reuters.com",
    "inhoud": 7,
-   "score": 10,
+   "score": 12,
    "topics": [
     "measle"
    ]
@@ -632,6 +662,18 @@
    "date": "2026-12-29T19:39:55+00:00",
    "summary": "... World Health Organization ;WHOQOL-BREF, World Health Organization Quality of Life-BREF. Introduction. Non-communicable diseases (NCDs) constitute a ...",
    "domain": "journals.plos.org",
+   "inhoud": 4,
+   "score": 7
+  },
+  {
+   "title": "United Nations Water Conference: strengthening international cooperation to preserve a ...",
+   "url": "https://ca.diplomatie.gouv.fr/en/united-nations-water-conference-strengthening-international-cooperation-preserve-common-good",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-29T19:38:44+00:00",
+   "summary": "According to the World Health Organization (WHO), the lack of drinking water, hygiene and sanitation is a driving factor of mortality in the world.",
+   "domain": "ca.diplomatie.gouv.fr",
    "inhoud": 4,
    "score": 7
   },
@@ -661,6 +703,18 @@
    "topics": [
     "measle"
    ]
+  },
+  {
+   "title": "Saudi Health Sector Caps 2026 with String of International Achievements",
+   "url": "https://www.spa.gov.sa/en/N2767774",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-29T19:07:05+00:00",
+   "summary": "... Health Ministers. The Kingdom also participated in the 73rd session of the World Health Organization (WHO) Regional Committee for the Eastern ...",
+   "domain": "spa.gov.sa",
+   "inhoud": 7,
+   "score": 10
   },
   {
    "title": "Secondary Spontaneous Pneumothorax Associated With Pulmonary Schistosomiasis: A Case Report",
@@ -731,21 +785,6 @@
    "inhoud": 0,
    "score": 2,
    "gnews": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNS1aaGRSSnpUN29DcEhUVjhBOERPT295RkJ0bzNpX0hrTGJLd21GOW16TmFtWENpdUpEaU9kQW1sajlic0tBY2FXSGJNZmZnaVhSajhxdXlLVEh6NG1XTlZ5a2gtNzl5cERaOHF3eUdURmotbXFuc1RpZzY4R29yM0xWRER3bjlCbHBTVk5YUWQ5eExnSldHZUJ4NFh2SHczRDNRdmsydnY4ZFY4RFpwUG94MU83UnRpZmhV?oc=5"
-  },
-  {
-   "title": "From cholera response to stronger health care across Nigeria",
-   "url": "https://www.afro.who.int/countries/nigeria/news/cholera-response-stronger-health-care-across-nigeria",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-29T16:51:17+00:00",
-   "summary": "To reinforce frontline care, the Borno State Government, with support from World Health Organization (WHO), trained 120 health workers in cholera ...",
-   "domain": "afro.who.int",
-   "inhoud": 4,
-   "score": 11,
-   "topics": [
-    "cholera"
-   ]
   },
   {
    "title": "A FRA1-linked shift may leave drug-resistant breast cancers vulnerable to ERK inhibitors",
@@ -1014,6 +1053,21 @@
    "domain": "thinkglobalhealth.org",
    "inhoud": 4,
    "score": 10
+  },
+  {
+   "title": "From cholera response to stronger health care across Nigeria",
+   "url": "https://www.afro.who.int/countries/nigeria/news/cholera-response-stronger-health-care-across-nigeria",
+   "src": "WHO Africa",
+   "feed": "WHO Africa",
+   "cat": "who",
+   "date": "2026-12-29T10:49:15+00:00",
+   "summary": "From cholera response to stronger health care across Nigeria ochembac@who.int Tue, 29/12/2026 - 11:49 29 December 2026",
+   "domain": "afro.who.int",
+   "inhoud": 4,
+   "score": 7,
+   "topics": [
+    "cholera"
+   ]
   },
   {
    "title": "Burnham says UK can’t support Trump’s strikes on Cuba",
@@ -1506,7 +1560,8 @@
    "fallback": true,
    "inhoud": -20,
    "score": -16,
-   "gnews": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVlQzcEotYURIQVdCbTVxeVJwcnMwSlVwSm9FYW1GSHdWcktwMnlkbi1QV3dhWnBoc3Vacm9iUFpTc3pma3o0VmJaSnN6RDR0dUR4RmZzZjRzWE5Fb3dMZmlIWXhxOGxRbWh3MXJSLVlfTy1tbXE4aERZdnFObGkyTGtwWHZVYnJ5bGZwM2NWYWp6dVdNcVh1MQ?oc=5"
+   "gnews": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVlQzcEotYURIQVdCbTVxeVJwcnMwSlVwSm9FYW1GSHdWcktwMnlkbi1QV3dhWnBoc3Vacm9iUFpTc3pma3o0VmJaSnN6RDR0dUR4RmZzZjRzWE5Fb3dMZmlIWXhxOGxRbWh3MXJSLVlfTy1tbXE4aERZdnFObGkyTGtwWHZVYnJ5bGZwM2NWYWp6dVdNcVh1MQ?oc=5",
+   "lead": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zU014cEgtdXY2LXExaFdKbXI0NERteS1Jb3RmTFV6b0FscTZFWkozRW1PbkVHbGM3STNqeU9xblVrbHRKR09BTFlyMFVodFJTbEQ3Qmc5MVRUME9xdnZRdlNkSnJCdUs4dmVoNXc1UUQ?oc=5"
   },
   {
    "title": "Mpox cases continue to rise in Alaska",
@@ -1561,6 +1616,27 @@
    "domain": "pib.gov.in",
    "inhoud": 8,
    "score": 11
+  },
+  {
+   "title": "Country Head of Programmes Syria",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zU014cEgtdXY2LXExaFdKbXI0NERteS1Jb3RmTFV6b0FscTZFWkozRW1PbkVHbGM3STNqeU9xblVrbHRKR09BTFlyMFVodFJTbEQ3Qmc5MVRUME9xdnZRdlNkSnJCdUs4dmVoNXc1UUQ?oc=5",
+   "src": "ReliefWeb",
+   "feed": "ReliefWeb Health",
+   "cat": "emerg",
+   "date": "2026-12-28T14:02:21+00:00",
+   "summary": "Country Head of Programmes Syria ReliefWeb",
+   "domain": "reliefweb.int",
+   "fallback": true,
+   "inhoud": 0,
+   "score": 4,
+   "also": [
+    {
+     "src": "ReliefWeb",
+     "title": "Syria - Food Security & Livelihoods Head of Department (M/F) - Damascus",
+     "url": "https://reliefweb.int/job/4244606/syria-food-security-livelihoods-head-department-mf-damascus"
+    }
+   ],
+   "outlets": 2
   },
   {
    "title": "Chikungunya and dengue virus infections among patients with acute febrile illness in Buhigwe district, Western Tanzania",
@@ -1718,6 +1794,19 @@
    "domain": "sciencedirect.com",
    "inhoud": 4,
    "score": 7
+  },
+  {
+   "title": "Haiti: UN releases $7.5 million for people fleeing and remaining in Carrefour and host communities in southern Haiti",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPU2ZiY1dpdFBOVnkyWlpRYmdBWU14aTVqYm9zOVNHZkxPTHZiYUlULWE4R2tHRUhEaFpDT3ZpeWs0eVVqX2RzbS1XTExLVHB4Tl9lTFFJRnZQUEw3SzZ4RWY5MG5haXEzRm03TVpDaDFUcjhKd1FnUmtXR2hmMkZIVmt6UGwxRnJ2dHNXSjNCekFxNTBmY0txLUJPcllZd1l5cDZFRFpmYWlIQXN5V2tpcm1hS25GalpsWU5IN3d0aUtiNm44c0NVUm1XTVRfMG5XRHZ5Ng?oc=5",
+   "src": "ReliefWeb",
+   "feed": "ReliefWeb Health",
+   "cat": "emerg",
+   "date": "2026-12-28T13:37:34+00:00",
+   "summary": "Haiti: UN releases $7.5 million for people fleeing and remaining in Carrefour and host communities in southern Haiti ReliefWeb",
+   "domain": "reliefweb.int",
+   "fallback": true,
+   "inhoud": 0,
+   "score": 4
   },
   {
    "title": "The rise of killer superbugs and the fight to stop them",
@@ -2141,21 +2230,6 @@
    "domain": "onyourmark.bio",
    "inhoud": 4,
    "score": 4
-  },
-  {
-   "title": "Ebola epidemic claims over 7,000 lives from nearly 14,000 cases in DR Congo",
-   "url": "https://www.euronews.com/2026/12/27/ebola-epidemic-claims-over-7000-lives-from-nearly-14000-cases-in-dr-congo",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-27T17:31:51+00:00",
-   "summary": "On Friday, the World Health Organisation (WHO) said that four of the ... World Health Organization · Ebola virus · Epidemics · DR Congo · Democratic ...",
-   "domain": "euronews.com",
-   "inhoud": 8,
-   "score": 8,
-   "topics": [
-    "ebola"
-   ]
   },
   {
    "title": "Global Health Year in Review Highlights Progress Amid Crises",
@@ -2656,18 +2730,6 @@
    "domain": "newsbreak.com",
    "inhoud": 4,
    "score": 1
-  },
-  {
-   "title": "Global health consequences of the 2025 US foreign aid freeze",
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13405021/",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-26T00:16:52+00:00",
-   "summary": "This study documents impacts of the funding freeze during its early months (February–March 2025) on global health programmes. Methods. This rapid ...",
-   "domain": "pmc.ncbi.nlm.nih.gov",
-   "inhoud": 8,
-   "score": 13
   },
   {
    "title": "AI in patient safety: Seeing harm was never the problem",
@@ -5232,6 +5294,20 @@
    "score": 9
   },
   {
+   "title": "US judge blocks Trump efforts to restrict family planning funding",
+   "url": "https://www.reuters.com/legal/government/us-judge-blocks-trump-efforts-restrict-family-planning-funding-2026-12-21/",
+   "src": "Reuters",
+   "feed": "SRHR news",
+   "cat": "srhr",
+   "date": "2026-12-21T22:22:27+00:00",
+   "summary": "US judge blocks Trump efforts to restrict family planning funding Reuters",
+   "domain": "reuters.com",
+   "inhoud": 0,
+   "score": 4,
+   "gnews": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUTA1RFpqYjhQTG93STlGZ3pFUm10V0xhOW95ODJkUVFiTXJuVm12Wl9wTk84QkgxZS14dGZpc09TNjhadUtXZ1Vqc1B0dlRhOEZ5V3FJaXNfY0N0bkpxcW9kaVF1V2pvNTgwMjIydF9uY3hIeUNaeHoxdDZkdUJCaER4YnZsM0IwT1NhaWVOOUFpQlltZmdub0ZBb0JXekJaWGFjRDgwd0FLQjVjVFUtXzlQTjc2Zw?oc=5",
+   "lead": "https://voz.us/en/politics/261222/1001511/federal-judge-blocks-trump-s-restrictions-on-funding-for-family-planning-and-contraceptive.html"
+  },
+  {
    "title": "WHO director warns huge Ebola outbreak won’t stop until a targeted vaccine is available",
    "url": "https://www.cidrap.umn.edu/ebola/who-director-warns-huge-ebola-outbreak-won-t-stop-until-targeted-vaccine-available",
    "src": "CIDRAP",
@@ -5570,20 +5646,6 @@
    "score": 5
   },
   {
-   "title": "Consultancy to research and evidence",
-   "url": "https://reliefweb.int/job/4243853/consultancy-research-and-evidence",
-   "src": "ReliefWeb",
-   "feed": "ReliefWeb Health",
-   "cat": "emerg",
-   "date": "2026-12-21T15:42:35+00:00",
-   "summary": "Consultancy to research and evidence ReliefWeb",
-   "domain": "reliefweb.int",
-   "fallback": true,
-   "inhoud": -20,
-   "score": -16,
-   "gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9NSTV2RDNfWmU4RzVOdXRXNko2c01DNTBsbjA1RERtbFRSaUMzVHVIUmlFNlhleXBlZlB5VG5rc0NobG9PTVQxTDZpQW9TUVpnRXV6aEdDXzNucndrQndTbmVjNV9OXzJqUUxuSjJVUHBucl9VT1E?oc=5"
-  },
-  {
    "title": "Ehlers-Danlos syndromes: Journal pulls controversial reclassification papers after backlash",
    "url": "http://www.bmj.com/content/395/bmj-2026-101795.short?rss=1",
    "src": "BMJ",
@@ -5662,20 +5724,6 @@
    "domain": "newsletter.genevahealthfiles.com",
    "inhoud": -16,
    "score": -12
-  },
-  {
-   "title": "Programme Coordinator - Chișinău, MOLDOVA (H/F/X)",
-   "url": "https://reliefweb.int/job/4243831/programme-coordinator-chisinau-moldova-hfx",
-   "src": "ReliefWeb",
-   "feed": "ReliefWeb Health",
-   "cat": "emerg",
-   "date": "2026-12-21T14:13:19+00:00",
-   "summary": "Programme Coordinator - Chișinău, MOLDOVA (H/F/X) ReliefWeb",
-   "domain": "reliefweb.int",
-   "fallback": true,
-   "inhoud": -20,
-   "score": -16,
-   "gnews": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQalZ1Z2pvZExoN0NneWVfdXZCd1dDRllDOWhpZUVkaVJPTUtEc3FFcHp6VkdNeTFnQktycjB3X19tSGNlR1Awdi1WVkFxempkeWVBbVVYTjl4WFdzZUl6N3NBbHplTXhURTRyeXdKSi1zbjNQQXVGQ1Q5Um4ybVl0c2J3?oc=5"
   },
   {
    "title": "Epidemiological, clinical, and geographical characteristics of patients with Leptospira IgM positivity at a Tertiary Referral Centre in Northern India: A retrospective observationa",
@@ -6125,20 +6173,6 @@
    "domain": "rapporteur.com",
    "inhoud": 0,
    "score": 5
-  },
-  {
-   "title": "US judge blocks Trump efforts to restrict family planning funding",
-   "url": "https://www.reuters.com/legal/government/us-judge-blocks-trump-efforts-restrict-family-planning-funding-2026-12-21/",
-   "src": "Reuters",
-   "feed": "SRHR news",
-   "cat": "srhr",
-   "date": "2026-12-21T00:00:00+00:00",
-   "summary": "US judge blocks Trump efforts to restrict family planning funding Reuters",
-   "domain": "reuters.com",
-   "inhoud": 0,
-   "score": 4,
-   "gnews": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUTA1RFpqYjhQTG93STlGZ3pFUm10V0xhOW95ODJkUVFiTXJuVm12Wl9wTk84QkgxZS14dGZpc09TNjhadUtXZ1Vqc1B0dlRhOEZ5V3FJaXNfY0N0bkpxcW9kaVF1V2pvNTgwMjIydF9uY3hIeUNaeHoxdDZkdUJCaER4YnZsM0IwT1NhaWVOOUFpQlltZmdub0ZBb0JXekJaWGFjRDgwd0FLQjVjVFUtXzlQTjc2Zw?oc=5",
-   "lead": "https://voz.us/en/politics/261222/1001511/federal-judge-blocks-trump-s-restrictions-on-funding-for-family-planning-and-contraceptive.html"
   },
   {
    "title": "Attorney General Ellison secures victory protecting Title X family planning services",
@@ -7683,18 +7717,6 @@
    "score": 16
   },
   {
-   "title": "The pope versus Cyclopes: a year of blurring humanness",
-   "url": "http://www.bmj.com/content/395/bmj-2026-101756.short?rss=1",
-   "src": "BMJ",
-   "feed": "BMJ",
-   "cat": "journal",
-   "date": "2026-12-17T13:16:12+00:00",
-   "summary": "What is health is a hard question to answer. It means more than the absence of disease. For a start, it’s about happiness, fulfilment, and being free of worries. But perhaps we must attempt another question first: what is it to be human? This question once mostly preoccupied philosophers; today it c",
-   "domain": "bmj.com",
-   "inhoud": 0,
-   "score": 3
-  },
-  {
    "title": "Hepatosplenic Schistosomiasis Presenting Approximately 50 Years After Probable Exposure",
    "url": "https://www.cureus.com/articles/541840-hepatosplenic-schistosomiasis-presenting-approximately-50-years-after-probable-exposure",
    "src": "Cureus",
@@ -7922,9 +7944,9 @@
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMHlQZE1pSUxYanU4bUVHVTVOUUhnUXoyNU1Tb1FnRmwxV3VZVjR3am01Tmx3VVhDOU01TXNRMW9uM1RnbEhVdlVOemxOZmZtMjhxeXgxRVNLYkVLeG4zc1BiZGxiWlR4d2NwM0ozaHFMckNpR2lBcWM5UHZkTC1IZ1NhUW1vdHd2bzVEYTJ1cFh5Si1jUW1VR0QyVk83Ulg1eVE?oc=5"
     },
     {
-     "src": "Yahoo Finance",
+     "src": "GlobeNewswire",
      "title": "Basilea and CARB-X enter strategic collaboration framework to strengthen antibiotic innovation",
-     "url": "https://finance.yahoo.com/healthcare/articles/basilea-carb-x-enter-strategic-060000300.html"
+     "url": "https://www.globenewswire.com/news-release/2026/12/15/3421292/0/en/basilea-and-carb-x-enter-strategic-collaboration-framework-to-strengthen-antibiotic-innovation.html"
     }
    ],
    "outlets": 5
@@ -8261,16 +8283,16 @@
   },
   {
    "title": "Basilea and CARB-X enter strategic collaboration framework to strengthen antibiotic innovation",
-   "url": "https://finance.yahoo.com/healthcare/articles/basilea-carb-x-enter-strategic-060000300.html",
-   "src": "Yahoo Finance",
+   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421292/0/en/basilea-and-carb-x-enter-strategic-collaboration-framework-to-strengthen-antibiotic-innovation.html",
+   "src": "GlobeNewswire",
    "feed": "Antibiotic R&D (GARDP, CARB-X)",
    "cat": "amr",
    "date": "2026-12-15T06:00:00+00:00",
-   "summary": "Basilea and CARB-X enter strategic collaboration framework to strengthen antibiotic innovation Yahoo Finance",
-   "domain": "finance.yahoo.com",
+   "summary": "Basilea and CARB-X enter strategic collaboration framework to strengthen antibiotic innovation GlobeNewswire",
+   "domain": "globenewswire.com",
    "inhoud": 0,
    "score": -1,
-   "gnews": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQXJWb1BndUFQc0NQQ3NQUE5VU3F3NmZUY0hPMXE3M1N0T0c3Y3JHY25ienVfdE9RQVVob2xSQUoyT2NPa1ZxMk5hZE9JcjFhMzNjOVVJMHhuYnZVZWxQaVpHYW5jTmYwMmxObVRoZmt4LVNyX2ZzbVhPVVRzZEUyS3ZkaHNmNl9nZFQ5LXJfY3QwdHZLV0E?oc=5",
+   "gnews": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNcndxZ2doRHVrYVF3RmpvOVltRG0xcEVhUVViVGd0R3ljcHRmd1pjYkN2R2k0NzhVU0d0b0QwOTViTWdYOGc5R2o3VzEtYXJFMnVtcThfUUN3cnRHbDFUSGVUUFNNcEpLS1oxSGUzbVlGOFZPZFlNcTJXYUlXRFV3ekdYYUNGa2lKbFVlX0J0SS1yeUppbDZ2Y0prbWRKZFA4UG5od2QzVm5ubWZSYzYzNlRtUV9nU19vZkZ1S2lTckwzOHNUV3Y2bnBLSngyTGZvSDJpR1o4QWNCWTZHZEhqN2k3emd4X29QRS0yYW05UmdMLUpUN0Y0N1dR?oc=5",
    "lead": "https://www.manilatimes.net/2026/12/17/tmt-newswire/globenewswire/basilea-announces-in-licensing-of-a-preclinical-program-for-a-novel-broad-spectrum-antibiotic-from-oxford-drug-design-with-related-funding-by-carb-x/2493223"
   },
   {
@@ -9302,22 +9324,6 @@
    ]
   },
   {
-   "title": "Tunisia leishmaniasis: 1 new crisis cell as cases rise",
-   "url": "https://africa.dailynewsegypt.com/tunisia-leishmaniasis/",
-   "src": "DNE Africa",
-   "feed": "NTD news",
-   "cat": "ntd",
-   "date": "2026-12-05T22:55:00+00:00",
-   "summary": "Tunisia leishmaniasis: 1 new crisis cell as cases rise DNE Africa",
-   "domain": "africa.dailynewsegypt.com",
-   "inhoud": 0,
-   "score": 2,
-   "gnews": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9OM3FvSDR0ZlNOOGFfTkxWSlZSY3Q5UlB6YmlwZUFtRFFmWU5OVmZJLU5FTnkyRGgwU050ZU4yR1E5ek9OLTRpbTBMLTdVRWNPb2pqdllEWGt4Y054UVV1NVB6bE81Sms?oc=5",
-   "topics": [
-    "leishmaniasi"
-   ]
-  },
-  {
    "title": "PJ.2.1 Variant: What It Is and How International Health Law Responds",
    "url": "https://www.diplomacyandlaw.com/post/pj21-variant",
    "src": "Diplomacy and Law",
@@ -9342,6 +9348,20 @@
    "fallback": true,
    "inhoud": 0,
    "score": 5
+  },
+  {
+   "title": "Employment, Social Policy, Health and Consumer Affairs Council - Public session - morning - 2026-12-07",
+   "url": "https://video.consilium.europa.eu/event/en/28810",
+   "src": "Council Live",
+   "feed": "Council of the EU (health)",
+   "cat": "eu",
+   "date": "2026-12-04T16:17:44+00:00",
+   "summary": "Employment, Social Policy, Health and Consumer Affairs Council - Public session - morning - 2026-12-07 Council Live",
+   "domain": "video.consilium.europa.eu",
+   "fallback": true,
+   "inhoud": 0,
+   "score": 5,
+   "gnews": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16ZC0wMWlUcDRHczg2QnFFUlYtWjhrNDBhUTc1VXB3SXJ2OGt2emlPZzB0R3lKbUlGcUxCeGJBME1IYjNIT01Oa3BqT2R6TmpJc2p4eHFLbjR4R3pY?oc=5"
   },
   {
    "title": "Kabinet op stoom met uitvoering Werkagenda VN-verdrag Handicap 2025-2030",
@@ -9623,8 +9643,8 @@
    "gnews": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMjZpS3g3OHZkaXctdlNhYlo1UXdpWW1pcWRrYjA1NGZ2RVRHajA0ZHgyamZqNGVIVlphTEpUM3FoTDlYQXcwQVczMGxEZVVscFAtd0Q2MlB5SWIwVWJnWEQ4UmNLRU9zUHhXOEg4Q01ET2dBOTFyckxnbnlQQzRDSGNYcFJiLU5lZWI3RVFn?oc=5"
   },
   {
-   "title": "“My arms are the only place where I feel she is safe”",
-   "url": "https://www.unfpa.org/stories/%E2%80%9Cmy-arms-are-only-place-where-i-feel-she-safe%E2%80%9D",
+   "title": "Painting our futures: Murals with a message",
+   "url": "https://www.unfpa.org/stories/painting-our-futures-murals-message",
    "src": "UNFPA",
    "feed": "UNFPA",
    "cat": "srhr",
@@ -9635,8 +9655,8 @@
    "score": 3
   },
   {
-   "title": "Painting our futures: Murals with a message",
-   "url": "https://www.unfpa.org/stories/painting-our-futures-murals-message",
+   "title": "“My arms are the only place where I feel she is safe”",
+   "url": "https://www.unfpa.org/stories/%E2%80%9Cmy-arms-are-only-place-where-i-feel-she-safe%E2%80%9D",
    "src": "UNFPA",
    "feed": "UNFPA",
    "cat": "srhr",
@@ -10174,19 +10194,6 @@
    "score": 13,
    "gnews": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMDZYODZmS00ycFBoVHhkUm55aEh6b2d0TTRJa3FnaXpXYWE2NS1hVExxV05PbnhLLUpibHBsNzQ3SS1iYWdDRWRqZVRlTklFendzVFZrNmI5Z2tFZlB1OEl5TWV5QVpwSnFkZGxURDh5a2R5SHJrTmZ2eGZmOURrMU05bTAyWUQ5ZWJVakZoeW40MXR3TDFjMHRYYXU1SzVYeGdlV05pRk1jUHRaYmstTk9Eck5heWxvcFlsaHVqWjd1cm5xUUp6WQ?oc=5",
    "lead": "https://www.phcc.org.nz/briefing/global-health-security-why-nz-needs-re-engage"
-  },
-  {
-   "title": "India Pushes for Resilient Health Systems, Global Action on Pandemic Preparedness",
-   "url": "https://ddnews.gov.in/en/india-pushes-for-resilient-health-systems-global-action-on-pandemic-preparedness/",
-   "src": "DD News",
-   "feed": "PABS / IGWG",
-   "cat": "pandemic",
-   "date": "2026-10-31T00:00:00+00:00",
-   "summary": "India Pushes for Resilient Health Systems, Global Action on Pandemic Preparedness DD News",
-   "domain": "ddnews.gov.in",
-   "inhoud": 2,
-   "score": 6,
-   "gnews": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc3JrZTY2ZUlxdDJDR3BMTGxwRllPVGp1bGIyaU1Kc0JlUjVWRG12Vm85UXRGTTcwX0ZHZ1Z3U1lhbEkzQ1JiU29iUUM3bFRtTExmQ3lUSHhxR2xUUmtaaGVSSl9mSEdfNlJ2NUozWTE4Qm91QXVMclNXZlZfNTBFQVZLQlEzNmh1NUE0UVYxRXl5MU96M2tlSGFkWWR6SVZZdlBSV2ZXMl9sQQ?oc=5"
   }
  ]
 }
