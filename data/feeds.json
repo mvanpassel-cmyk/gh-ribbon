@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T18:41:35+00:00",
+ "generated": "2026-12-31T00:11:55+00:00",
  "feeds_ok": 62,
  "feeds_tot": 62,
  "status": {
@@ -65,7 +65,7 @@
    "cat": "promed",
    "via": 2,
    "fallback": true,
-   "newest": "2026-12-25",
+   "newest": "2026-12-29",
    "errors": "[1] HTTPError: HTTP Error 403: Forbidden"
   },
   "CIDRAP Pandemic Influenza": {
@@ -87,11 +87,13 @@
   },
   "WOAH": {
    "ok": true,
-   "msg": "10 items",
+   "msg": "9 items (via kandidaat 2)",
    "cat": "promed",
-   "via": 1,
-   "fallback": false,
-   "newest": "2026-12-17"
+   "via": 2,
+   "fallback": true,
+   "newest": "2026-03-26",
+   "stale": true,
+   "errors": "[1] HTTPError: HTTP Error 502: Bad Gateway"
   },
   "Health Emergency": {
    "ok": true,
@@ -334,7 +336,7 @@
    "cat": "ntd",
    "via": 1,
    "fallback": false,
-   "newest": "2026-12-29"
+   "newest": "2026-12-30"
   },
   "NTD news": {
    "ok": true,
@@ -448,7 +450,7 @@
    "cat": "journal",
    "via": 1,
    "fallback": false,
-   "newest": "2026-12-29"
+   "newest": "2026-12-30"
   },
   "Health Policy Watch": {
    "ok": true,
@@ -526,6 +528,116 @@
   }
  },
  "items": [
+  {
+   "title": "The Long Road to Recovery: Saving Palestinians in Gaza Remains Key",
+   "url": "https://arabcenterdc.org/resource/the-long-road-to-recovery-saving-palestinians-in-gaza-remains-key/",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-30T22:51:51+00:00",
+   "summary": "The World Health Organization (WHO) warned that without sufficient “nutritious food, clean water, and access to health care, an entire generation ...",
+   "domain": "arabcenterdc.org",
+   "inhoud": 4,
+   "score": 4
+  },
+  {
+   "title": "Our Favorite Foreign Policy Charts and Maps of 2026",
+   "url": "https://www.cfr.org/articles/our-favorite-foreign-policy-charts-and-maps-of-2026",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2026-12-30T22:04:58+00:00",
+   "summary": "Table of Contents. War and Conflict; The U.S. Role in the World; Humanitarian Crises and Repression; Global Health . The ...",
+   "domain": "cfr.org",
+   "inhoud": 4,
+   "score": 4
+  },
+  {
+   "title": "Nearly 1 in 4 young US adults believe antibiotics needed to treat common cold",
+   "url": "https://www.cidrap.umn.edu/antimicrobial-resistance-and-stewardship/nearly-1-4-young-us-adults-believe-antibiotics-needed",
+   "src": "CIDRAP",
+   "feed": "AMR policy & research",
+   "cat": "amr",
+   "date": "2026-12-30T21:06:00+00:00",
+   "summary": "Nearly 1 in 4 young US adults believe antibiotics needed to treat common cold CIDRAP",
+   "domain": "cidrap.umn.edu",
+   "inhoud": 10,
+   "score": 15,
+   "gnews": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaDhfRnI5U2ZNbEZpZDdkNUxfcEhoWHRVVkppUGpUMFVUbDAxdThOMmhQOTlHeTZpdmtOVEV0MkVzNGp1NjBackIwcDlyVUNMaWVxWDl5WnNtUnBUX0kyWTljZFpjWWFVdzVwQVZDa2QyMDJxbER5NFZDWEpIWldsU0pfbFNoWklrbUNZR3JySlJ4LWNZS0VRTVJuWUtHV3l6M3V3WldQcDU2UEhJd1VOc3d1aElTcDBrZkNqNmVn?oc=5"
+  },
+  {
+   "title": "Third Indiana infant dies from measles, state death toll rises to four",
+   "url": "https://www.kentucky.com/news/nation-world/national/article318799844.html",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-30T19:54:45+00:00",
+   "summary": "In November, the World Health Organization dropped the U.S. from a list of countries that have eliminated the virus. Measles is a viral disease ...",
+   "domain": "kentucky.com",
+   "inhoud": 9,
+   "score": 9,
+   "topics": [
+    "measle"
+   ]
+  },
+  {
+   "title": "OSU researcher lands $2.5M to map global leishmaniasis hotspots",
+   "url": "https://www.cleveland.com/healthfit/2026/12/osu-researcher-lands-25m-to-map-global-leishmaniasis-hotspots.html",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2026-12-30T19:48:44+00:00",
+   "summary": "The research will help focus vaccination efforts and guide public health strategies, said Dr. Abhay Satoskar, a professor of pathology at Ohio State's ...",
+   "domain": "cleveland.com",
+   "inhoud": 6,
+   "score": 6,
+   "topics": [
+    "leishmaniasi"
+   ]
+  },
+  {
+   "title": "As Mpox Clade Ib Cases Rise in the USA, Treatment With NV-387 Oral Gummies Shows ...",
+   "url": "https://www.reuters.com/press-releases/nanoviricides-mpox-clade-ib-nv-387-oral-gummies-phase-2-trial-2026-12-30/",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2026-12-30T18:59:16+00:00",
+   "summary": "API stands for \"Active Pharmaceutical Ingredient.\" WHO is the World Health Organization . ... world's media organizations, industry events and directly ...",
+   "domain": "reuters.com",
+   "inhoud": 4,
+   "score": 9,
+   "topics": [
+    "mpox"
+   ]
+  },
+  {
+   "title": "Cholera outbreak kills at least 9, infects over 700 in northern Mozambique",
+   "url": "https://abcnews.com/International/wireStory/cholera-outbreak-kills-9-infects-700-northern-mozambique-139266654",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2026-12-30T18:48:27+00:00",
+   "summary": "The World Health Organization has reported a wider surge in cholera cases across Africa, with a total of 160,799 cases and 2,466 deaths reported ...",
+   "domain": "abcnews.com",
+   "inhoud": 13,
+   "score": 13,
+   "topics": [
+    "cholera"
+   ]
+  },
+  {
+   "title": "RNA therapy approach could treat drug-resistant epilepsy",
+   "url": "https://www.drugdiscoverynews.com/rna-therapy-approach-could-treat-drug-resistant-epilepsy-17751",
+   "src": "Drug Discovery News",
+   "feed": "AMR policy & research",
+   "cat": "amr",
+   "date": "2026-12-30T17:45:14+00:00",
+   "summary": "RNA therapy approach could treat drug-resistant epilepsy Drug Discovery News",
+   "domain": "drugdiscoverynews.com",
+   "inhoud": 0,
+   "score": 2,
+   "gnews": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSFdoekVnVmdRX1Y1R2gwYmZpZFh6MWNHbVk1NEVNU0kzUzU5aXJtVUw5ZVlPZmJvQW9KMzY1TlJ2dFFMeUJzOGoyUWVYOEVBMkYweDlYaDZjdW0xLXJyS2g5V0c5bmRNNXJqZVJ5WDRZdU1zMFAyZnE2VFBHb1lod0ItMEt6cnJLQWtsRnFLRThMQUlNdEdBSFRfVmY?oc=5"
+  },
   {
    "title": "Yemen: Airstrikes near Mokha General hospital damage facility",
    "url": "https://www.msf.org/yemen-airstrikes-near-mokha-general-hospital-damage-facility",
@@ -609,21 +721,6 @@
    "gnews": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSlBVSXhYUmJMZ0t6NnFxTHFidlNXLUc1eVhrc2Z2RjY3WDlCclh5RmNKMm92bEVDX3FaNHlLbC1wZV9PS0s2WFF2X0hSdWtZZ3hDd2xhLWgzMkMydnhOaEtSRlpoOUs2ZXNvcXFpaWJoYWNHS2hYblVQSTh4b2JzR25qV1pmOUNKZVlGb2YwRnZMdXVoT19VQlFfbHY0czcyb1RzZ2FVeU5ObkxicVVxT3JmUQ?oc=5"
   },
   {
-   "title": "OSU researcher lands $2.5M to map global leishmaniasis hotspots",
-   "url": "https://www.cleveland.com/healthfit/2026/12/osu-researcher-lands-25m-to-map-global-leishmaniasis-hotspots.html",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-30T15:20:19+00:00",
-   "summary": "Satoskar has focused his career on raising awareness of the disease that the World Health Organization lists as one of the most neglected in the world ...",
-   "domain": "cleveland.com",
-   "inhoud": 6,
-   "score": 6,
-   "topics": [
-    "leishmaniasi"
-   ]
-  },
-  {
    "title": "Re-engineering a Frontline Health Workforce",
    "url": "https://www.jsi.org/insights/ethiopia-frontline-health-workforce/",
    "src": "Global Health",
@@ -686,19 +783,6 @@
    "outlets": 2
   },
   {
-   "title": "RNA therapy approach could treat drug-resistant epilepsy",
-   "url": "https://www.drugdiscoverynews.com/rna-therapy-approach-could-treat-drug-resistant-epilepsy-17751",
-   "src": "Drug Discovery News",
-   "feed": "AMR policy & research",
-   "cat": "amr",
-   "date": "2026-12-30T14:48:02+00:00",
-   "summary": "RNA therapy approach could treat drug-resistant epilepsy Drug Discovery News",
-   "domain": "drugdiscoverynews.com",
-   "inhoud": 0,
-   "score": 2,
-   "gnews": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSFdoekVnVmdRX1Y1R2gwYmZpZFh6MWNHbVk1NEVNU0kzUzU5aXJtVUw5ZVlPZmJvQW9KMzY1TlJ2dFFMeUJzOGoyUWVYOEVBMkYweDlYaDZjdW0xLXJyS2g5V0c5bmRNNXJqZVJ5WDRZdU1zMFAyZnE2VFBHb1lod0ItMEt6cnJLQWtsRnFLRThMQUlNdEdBSFRfVmY?oc=5"
-  },
-  {
    "title": "North Kivu Response Used Data to Structure Communication",
    "url": "https://bioengineer.org/north-kivu-response-used-data-to-structure-communication/",
    "src": "WHO Alert",
@@ -709,6 +793,96 @@
    "domain": "bioengineer.org",
    "inhoud": 4,
    "score": -2
+  },
+  {
+   "title": "Refinement of a machine learning model for the detection of trachoma in previously unseen populations using diverse datasets",
+   "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014946",
+   "src": "PLOS NTDs",
+   "feed": "PLOS NTDs",
+   "cat": "ntd",
+   "date": "2026-12-30T14:00:00+00:00",
+   "summary": "by Emmanuel Dodson, R. Chase Cockrell, Damien Socia, Eshetu Sata, Fisseha Admassu, Sheila K. West, Scott D. Nash, Christopher J. Brady Background Trachoma is the leading cause of infectious blindness worldwide. To successfully eliminate the disease, novel methods of detection and management are need",
+   "domain": "journals.plos.org",
+   "inhoud": 7,
+   "score": 9,
+   "topics": [
+    "trachoma"
+   ]
+  },
+  {
+   "title": "Simplifying taeniid diagnostics from genus screening to species resolution: A two-step copro-qPCR approach for African Echinococcus species detection",
+   "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014732",
+   "src": "PLOS NTDs",
+   "feed": "PLOS NTDs",
+   "cat": "ntd",
+   "date": "2026-12-30T14:00:00+00:00",
+   "summary": "by Sonja Dumendiak, Ortwin Aschenborn, Alessandro Massolo, Emily L. Pascoe, Lungowe M. Sibalatani, Leandra van Zyl, Laura Radovic, Lea Scheying, Ute Mackenstedt, Thomas Romig, Marion Wassermann Understanding the distribution and transmission dynamics of Echinococcus and other taeniid parasites requi",
+   "domain": "journals.plos.org",
+   "inhoud": 0,
+   "score": 2
+  },
+  {
+   "title": "Seroprevalence of Hepatitis B and C viruses and associated sociodemographic factors among liver cancer patients in a resource-limited setting",
+   "url": "https://journals.plos.org/globalpublichealth/article?id=10.1371/journal.pgph.0007725",
+   "src": "PLOS Global Public Health",
+   "feed": "PLOS Global Public Health",
+   "cat": "journal",
+   "date": "2026-12-30T14:00:00+00:00",
+   "summary": "by Patrick Okoti Aluora, Samoel A. Khamadi, George Gachara Hepatocellular carcinoma (HCC), is a major public health concern in sub-Saharan Africa, where hepatitis B virus (HBV) and hepatitis C virus (HCV) infections are endemic. Evidence on the burden of these infections among liver cancer patients ",
+   "domain": "journals.plos.org",
+   "inhoud": 0,
+   "score": 3,
+   "topics": [
+    "hepatiti"
+   ]
+  },
+  {
+   "title": "Understanding Kenya’s Community Health Promoter system: Stakeholder perspectives and a qualitative systems model",
+   "url": "https://journals.plos.org/globalpublichealth/article?id=10.1371/journal.pgph.0007723",
+   "src": "PLOS Global Public Health",
+   "feed": "PLOS Global Public Health",
+   "cat": "journal",
+   "date": "2026-12-30T14:00:00+00:00",
+   "summary": "by Christopher Khayeka-Wandabwa, Joseph K. Choge, Willis Simon Akhwale, Sabella Kiprono, Annette Okoth, Shuai Shao, Maureen Nyambura Kimani, Claire F. Brereton Kenya’s transition from Community Health Volunteers to remunerated Community Health Promoters (CHPs) represents a major primary healthcare r",
+   "domain": "journals.plos.org",
+   "inhoud": 0,
+   "score": 3
+  },
+  {
+   "title": "Priority-setting in strengthening multi-sectoral action to improve preparedness and response for public health emergencies in Sri Lanka",
+   "url": "https://journals.plos.org/globalpublichealth/article?id=10.1371/journal.pgph.0007720",
+   "src": "PLOS Global Public Health",
+   "feed": "PLOS Global Public Health",
+   "cat": "journal",
+   "date": "2026-12-30T14:00:00+00:00",
+   "summary": "by Suriyakumar Mahendra Arnold, Pasyodun Koralage Buddhika Mahesh, Dakshila Indikadahena Galappatti, Asela Gunawardena Public Health Emergencies (PHEs) threaten the routine functioning of health systems. Strengthening multisectoral action in PHEs will help in minimizing their impacts. In Sri Lanka, ",
+   "domain": "journals.plos.org",
+   "inhoud": 10,
+   "score": 13
+  },
+  {
+   "title": "Long-term Annonaceae fruit consumption is associated with poorer cognition and lower grey matter volume in adults of tropical origin",
+   "url": "https://journals.plos.org/globalpublichealth/article?id=10.1371/journal.pgph.0007193",
+   "src": "PLOS Global Public Health",
+   "feed": "PLOS Global Public Health",
+   "cat": "journal",
+   "date": "2026-12-30T14:00:00+00:00",
+   "summary": "by Samuel Cattan, Manon Gomes, Aimée Petit, Blanche Bapst, Philippe Remy, Anne-Catherine Bachoud-Lévi, Laurent Cleret de Langavant Background Annonaceae fruits including soursop ( Annona muricata ) and sugar apple ( Annona squamosa ) are widely consumed across tropical regions and contain acetogenin",
+   "domain": "journals.plos.org",
+   "inhoud": 0,
+   "score": 3
+  },
+  {
+   "title": "Occupational health outcomes among shipbreaking industry workers: A systematic review",
+   "url": "https://journals.plos.org/globalpublichealth/article?id=10.1371/journal.pgph.0006935",
+   "src": "PLOS Global Public Health",
+   "feed": "PLOS Global Public Health",
+   "cat": "journal",
+   "date": "2026-12-30T14:00:00+00:00",
+   "summary": "by Abdur Rahman, Md Tarekul Islam, Munia Afroz, Tahmid Hussain, Upal Das, Afra Adiba Islam, Emon Das, Md. Mahfuzur Rahman, Mohammad Abrarul Karim, Mohammad Meherab Hosen, Noshin Fariha Haque, Mahia Huda, Narayan Datta, Md. Ha-mim Chy Shipbreaking workers are exposed to multiple occupational hazards,",
+   "domain": "journals.plos.org",
+   "inhoud": -8,
+   "score": -5
   },
   {
    "title": "World must be ready to respond to next pandemic: WHO chief",
@@ -989,14 +1163,14 @@
    "title": "2 more US children die of influenza as viral activity ramps up",
    "url": "https://www.cidrap.umn.edu/influenza-general/2-more-us-children-die-influenza-viral-activity-ramps",
    "src": "CIDRAP",
-   "feed": "CIDRAP Pandemic Influenza",
+   "feed": "CIDRAP Public Health",
    "cat": "promed",
    "date": "2026-12-29T21:07:00+00:00",
    "summary": "2 more US children die of influenza as viral activity ramps up CIDRAP",
    "domain": "cidrap.umn.edu",
    "fallback": true,
-   "inhoud": 0,
-   "score": 4,
+   "inhoud": 4,
+   "score": 8,
    "gnews": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdVU1NElJWlBCWmI3OGl2NlV6MUdZV2lOTFVlZjdac1A4R0dvMDFqMDV4MzktNjJRUG5fdE1xdWxwRUR5SjVJY2Y5ekVQUDJST0UxNXRsZGE4VnRTQmZRblVsUnQwU0QyYkkwRVpNS2JZX0JCWXptT0I3ajB4NFNlSFl0YWFLQXFwTUV1TWZLc0xaLXloWjFqcmdvdGg4VE0?oc=5",
    "topics": [
     "influenza"
@@ -1761,21 +1935,6 @@
    "score": 22
   },
   {
-   "title": "Pennsylvania measles cases rise to 2,040 this year, state health department says",
-   "url": "https://www.reuters.com/legal/litigation/pennsylvania-measles-cases-rise-2040-this-year-state-health-department-says-2026-12-28/",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-28T21:14:22+00:00",
-   "summary": "Pan American Health Organization . Follow. Dec 28 (Reuters) - The ... world's media organizations , industry events and directly to consumers.",
-   "domain": "reuters.com",
-   "inhoud": 4,
-   "score": 9,
-   "topics": [
-    "measle"
-   ]
-  },
-  {
    "title": "CARE International warns of humanitarian risks amid military escalation in Cuba",
    "url": "https://www.care.org/media-and-press/care-international-warns-of-humanitarian-risks-amid-military-escalation-in-cuba/",
    "src": "Global Health",
@@ -1799,18 +1958,6 @@
    "inhoud": 0,
    "score": 2,
    "gnews": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMllvUHlVR3NRZ1JfQUMwbWdQc21xWGhTbjlsanRSTlRHcmN0RklrNTVpMHd1LXNyZGdaNWZIaDAyZUhqbFJtM182RnhCa0JxTFVzSzloSldMUU1fbzFKaFc2bURkTFoxaXd5bU1oM1JhRDJ6Qm41TExJOUxoN0xVbUhOMndZQWMzdll2WGJzRU1IRkg5aWxiZVBrRnJ5dTJoWkptZjhPcXAyUGpfQkQwSk0wZk9iUmI1MTcxNTVNaVl4dEQ5R001Um42NjBMQldoeDExd2xOcEt1anVxeXR2Rg?oc=5"
-  },
-  {
-   "title": "Why Epidemic Preparedness Is a Critical Funding Priority for NGOs and Developing Countries",
-   "url": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/why-epidemic-preparedness-is-a-critical-funding-priority-for-ngos-and-developing-countries/",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-28T20:49:00+00:00",
-   "summary": "These interconnected drivers create a fertile ground for the emergence and rapid spread of novel pathogens. The World Health Organization (WHO) ...",
-   "domain": "www2.fundsforngos.org",
-   "inhoud": 10,
-   "score": 10
   },
   {
    "title": "Michigan measles cases double in 2 weeks, setting 36-year record",
@@ -2784,30 +2931,6 @@
    "gnews": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM0poNW11a0trOWpEMXdLYjU1RHJDaEdQcHJaRHF0a1VWaEF2U3drWU9oaE94R285eW8xWW1USi10b21yelpQMk4tU0dwMXFBWjZYNmVTWVF2a1RWRGlaMDU4RnRMY2UzMWtsU25sTUJTcUptb0Y0UXNueFFwa2ZTekZtdjlEUE1icnMzSTdWa1dBMFRVN0FCdEk5ZWVYNFpBTi1jS1dyNWVGY3RmckIzZjl0cE1oUVAyOTRBZmtB?oc=5"
   },
   {
-   "title": "IRC aims to expand aid in Gaza",
-   "url": "https://www.rescue.org/press-release/irc-aims-expand-aid-gaza",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-26T20:57:59+00:00",
-   "summary": "Humanitarian needs in Gaza remain immense. IRC and our partner organizations have so far provided health care, clean water and sanitation, early ...",
-   "domain": "rescue.org",
-   "inhoud": 10,
-   "score": 10
-  },
-  {
-   "title": "Linking Climate Variability and Progress Toward the Sustainable Development Goals",
-   "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/sd.72054",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-26T19:28:06+00:00",
-   "summary": "Linking Climate Variability and Progress Toward the Sustainable Development Goals: A Global Dynamic Panel Analysis (2000–2022) ... health ; and ...",
-   "domain": "onlinelibrary.wiley.com",
-   "inhoud": 4,
-   "score": 7
-  },
-  {
    "title": "Orlando Health Cyberattack Disrupts Patient Services As Hospital System Battles AI-Enabled Threat",
    "url": "https://www.caribbeannationalweekly.com/posts/orlando-health-cyberattack-disrupts-patient-services-as-hospital-system-battles-ai-enabled-threat",
    "src": "Health Emergency",
@@ -2856,18 +2979,6 @@
    "topics": [
     "mpox"
    ]
-  },
-  {
-   "title": "New heart disease guidelines: How you can lower your risk",
-   "url": "https://www.cnn.com/2026/12/26/health/heart-disease-risk-conversation-partner",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-26T18:38:42+00:00",
-   "summary": "Here is what the changes mean for people at different life stages and how they might influence health decisions. ... Global Privacy Control (GPC) ...",
-   "domain": "cnn.com",
-   "inhoud": 4,
-   "score": 4
   },
   {
    "title": "AI Guardrails in Healthcare : Safety Layers, Human Review",
@@ -4793,7 +4904,7 @@
    "feed": "PLOS NTDs",
    "cat": "ntd",
    "date": "2026-12-22T14:00:00+00:00",
-   "summary": "by Calson Ambomatei, Andre Domche, Kongnyu G. Njamnshi, Samuel A. Angwafor, Germaine L. Mbange, Nchunu S. Leyuga, Julius N. Taryunyu Njamnshi, Nolbertine Bela B. Ndomo, Madiha Hanif, Wepnyu Y. Njamnshi, Robert Colebunders, Alfred K. Njamnshi, Joseph Nelson Siewe Fodjo Background Onchocerciasis, caus",
+   "summary": "by Calson Ambomatei, Andre Domche, Kongnyu G. Njamnshi, Samuel A. Angwafor, Germaine L. Mbange, Leyuga S. Nchunu, Julius N. Taryunyu Njamnshi, Nolbertine Bela B. Ndomo, Madiha Hanif, Wepnyu Y. Njamnshi, Robert Colebunders, Alfred K. Njamnshi, Joseph Nelson Siewe Fodjo Background Onchocerciasis, caus",
    "domain": "journals.plos.org",
    "inhoud": 0,
    "score": 2,
@@ -6731,23 +6842,6 @@
    ]
   },
   {
-   "title": "GAO highlights data supporting hepatitis B vaccine birth dose",
-   "url": "https://www.cidrap.umn.edu/childhood-vaccines/gao-highlights-data-supporting-hepatitis-b-vaccine-birth-dose",
-   "src": "CIDRAP",
-   "feed": "CIDRAP Public Health",
-   "cat": "promed",
-   "date": "2026-12-18T20:03:00+00:00",
-   "summary": "GAO highlights data supporting hepatitis B vaccine birth dose CIDRAP",
-   "domain": "cidrap.umn.edu",
-   "fallback": true,
-   "inhoud": 4,
-   "score": 8,
-   "gnews": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYm1LRnI1RXJoU3JKaHpnWWFTOUQ5bjhPMUdvdUJLRE1xRmkzSjR0aFV5NnRWSGFMckJndHh2SGtGbk5NMmdQMWZfZ2haN25Pb1NGa0VPMnFhUW96NE01MldZODhxRUkxWnhaekJIZjMwb1pxbDlGWV81cWVhbkdqdWp1N0NwT2tkTURWVGloOHdNLTJoYzRCQ1FsZWJwQjh5Qk9SckJfV0hXc3c?oc=5",
-   "topics": [
-    "hepatiti"
-   ]
-  },
-  {
    "title": "Scoping Review Finds Uneven Integration in Post-Elimination Trachoma Surveillance",
    "url": "https://bioengineer.org/scoping-review-finds-uneven-integration-in-post-elimination-trachoma-surveillance/",
    "src": "Bioengineer.org",
@@ -7347,6 +7441,19 @@
    "score": 5
   },
   {
+   "title": "Participants in TATFAR",
+   "url": "https://www.cdc.gov/tatfar/php/members/index.html",
+   "src": "Centers for Disease Control and Prevention | CDC (.gov)",
+   "feed": "EU health policy",
+   "cat": "eu",
+   "date": "2026-12-18T08:00:00+00:00",
+   "summary": "Participants in TATFAR Centers for Disease Control and Prevention | CDC (.gov)",
+   "domain": "cdc.gov",
+   "inhoud": -20,
+   "score": -15,
+   "gnews": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fZm5HRi1oYUJmUjE4dlBGVmJMSVRVVDZtNnB3ZUJZOVcyeWdGN040c0JGR00tUHp4TWIzZTVmQ1kySWZBZ0o0SmhzUWFxUzNYYlF1QnZqclRvQTBHYlE?oc=5"
+  },
+  {
    "title": "Commission provides additional €3.4 million to World Health Organization to tackle Ebola and strengthen preparedness for future outbreaks",
    "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/commission-provides-additional-eur34-million-world-health-organization-tackle-ebola-and-strengthen-2026-12-18_en",
    "src": "European Civil Protection and Humanitarian Aid Operations",
@@ -7618,30 +7725,6 @@
    "score": 8
   },
   {
-   "title": "A day in the life of an animal health worker: WOAH launches a six-part documentary series",
-   "url": "https://www.woah.org/en/a-day-in-the-life-of-an-animal-health-worker-woah-launches-a-six-part-documentary-series/",
-   "src": "WOAH",
-   "feed": "WOAH",
-   "cat": "promed",
-   "date": "2026-12-17T16:58:32+00:00",
-   "summary": "Not many could successfully describe what constitutes a day in the life of an animal health worker. A day spent examining the pets in a neighbourhood in a busy clinic at the city? A day spent on the farm vaccinating farm animals? That’s likely where most of our imaginations come to pause. And yet, v",
-   "domain": "woah.org",
-   "inhoud": 6,
-   "score": 9
-  },
-  {
-   "title": "The people behind the animals",
-   "url": "https://www.woah.org/en/the-people-behind-the-animals/",
-   "src": "WOAH",
-   "feed": "WOAH",
-   "cat": "promed",
-   "date": "2026-12-17T16:58:32+00:00",
-   "summary": "Not many could successfully describe what constitutes a day in the life of an animal health worker. A day spent examining the pets in a neighbourhood in a busy clinic at the city? A day spent on the farm vaccinating farm animals? That’s likely where most of our imaginations come to pause. And yet, v",
-   "domain": "woah.org",
-   "inhoud": 0,
-   "score": 3
-  },
-  {
    "title": "“The dismantling of a generation’s future”: As child marriage rates rise in Gaza, calls mount to ensure girls’ rights and choices",
    "url": "https://www.unfpa.org/news/%E2%80%9C-dismantling-generation%E2%80%99s-future%E2%80%9D-child-marriage-rates-rise-gaza-calls-mount-ensure-girls%E2%80%99",
    "src": "UNFPA",
@@ -7652,45 +7735,6 @@
    "domain": "unfpa.org",
    "inhoud": 0,
    "score": 3
-  },
-  {
-   "title": "Kenya’s medicines regulator reaches WHO Maturity Level 3, a milestone for Kenyan-made medicines",
-   "url": "https://www.afro.who.int/countries/kenya/news/kenyas-medicines-regulator-reaches-who-maturity-level-3-milestone-kenyan-made-medicines",
-   "src": "WHO Africa",
-   "feed": "WHO Africa",
-   "cat": "who",
-   "date": "2026-12-17T16:42:09+00:00",
-   "summary": "Kenya’s medicines regulator reaches WHO Maturity Level 3, a milestone for Kenyan-made medicines printg@who.int Thu, 17/12/2026 - 17:42 17 December 2026",
-   "domain": "afro.who.int",
-   "inhoud": 8,
-   "score": 11
-  },
-  {
-   "title": "A day in the life of the Gorilla Doctor",
-   "url": "https://www.woah.org/en/article/a-day-in-the-life-of-the-gorilla-doctor/",
-   "src": "WOAH - World Organisation for Animal Health",
-   "feed": "WOAH",
-   "cat": "promed",
-   "date": "2026-12-17T16:14:08+00:00",
-   "summary": "A day in the life of the Gorilla Doctor WOAH - World Organisation for Animal Health",
-   "domain": "woah.org",
-   "fallback": true,
-   "inhoud": 3,
-   "score": 8,
-   "gnews": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8xT3kyNlNuRFN1SXVQbDVTYm1UVk1TNXNOQXkwLXRYY2RfTTczZG5FaTFaS1dVT0JpNHZYMjdmS3BDT1FuVFY5N1dyQ1k3X2dmLW42RnZOajgtZzRJVzI1ZzZ4aW5aWDRGX2duaVFyM0dfTlRFQjdWMHo4SWc?oc=5"
-  },
-  {
-   "title": "Translating AMR governance in Brazil",
-   "url": "https://www.lshtm.ac.uk/newsevents/events/translating-amr-governance-brazil",
-   "src": "The London School of Hygiene & Tropical Medicine",
-   "feed": "AMR policy & research",
-   "cat": "amr",
-   "date": "2026-12-17T15:55:39+00:00",
-   "summary": "Translating AMR governance in Brazil The London School of Hygiene & Tropical Medicine",
-   "domain": "lshtm.ac.uk",
-   "inhoud": 10,
-   "score": 12,
-   "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONU10dEVWUkRTOGJ2LXBEazNrTFJhOU96dUZvbWFsMm9lU1ZwOVhDWVpCT1NheF9pVG5xVW54WktuX1dVUWR4X0hqYVhlZHBXSWpBYy1XanJOSjFlVUhqdG1XeWIxRVNVd0hTMkRTN1NxeXY5d0VrSkFDME11VU04YQ?oc=5"
   },
   {
    "title": "Global meeting charts the next phase of leishmaniasis control and elimination",
@@ -8239,21 +8283,6 @@
    ]
   },
   {
-   "title": "Perspectives of veterinarians on dog ecology and rabies control in Bangalore, India",
-   "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014852",
-   "src": "PLOS NTDs",
-   "feed": "PLOS NTDs",
-   "cat": "ntd",
-   "date": "2026-12-15T14:00:00+00:00",
-   "summary": "by Nadja Vögtli, Utpal Tatu, Neela Tatu, Frederic Lohr, Balaji Chandrashekar, Andrew D. Gibson, Sonja Hartnack Responsible for approximately 59,000 human fatalities per year globally, rabies remains a major public health concern, particularly in India. Despite the availability of effective vaccines ",
-   "domain": "journals.plos.org",
-   "inhoud": 2,
-   "score": 4,
-   "topics": [
-    "rabie"
-   ]
-  },
-  {
    "title": "Silent Suffering: The hidden toll of lymphatic filariasis",
    "url": "https://blogs.bcm.edu/2026/12/15/silent-suffering-the-hidden-toll-of-lymphatic-filariasis/",
    "src": "Baylor College of Medicine Blog Network -",
@@ -8381,18 +8410,6 @@
    "date": "2026-12-14T14:19:13+00:00",
    "summary": "Een deel van de vrouwen met siliconen borstimplantaten heeft last van gezondheidsklachten. De afgelopen jaren is vanuit verschillende invalshoeken onderzoek gedaan naar de vraag of deze klachten komen door de implantaten. Het RIVM was coördinator van dit onderzoeksprogramma en concludeert dat de res",
    "domain": "rivm.nl",
-   "inhoud": 0,
-   "score": 2
-  },
-  {
-   "title": "Evidence of ongoing transmission of the lung fluke Paragonimus uterobilateralis in Gabon: A freshwater crab and snail survey",
-   "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014628",
-   "src": "PLOS NTDs",
-   "feed": "PLOS NTDs",
-   "cat": "ntd",
-   "date": "2026-12-14T14:00:00+00:00",
-   "summary": "by Stefan Fabian Weber, Muriel Rabone, Jonathan D. Ablett, Anne Glaser, Bayodé Roméo Adegbite, Paul A. Nguema Moure, Jenny Mouloungui-Mavoungou, Stravensky Terence Boussougou-Sambe, Guy Arnault Rogue Mfoumbi Ibinda, Sarah Colombe Backanot, N’da Angbeletchi David Aka, Michael Lanzer, Claudia M. Denki",
-   "domain": "journals.plos.org",
    "inhoud": 0,
    "score": 2
   },
@@ -8985,19 +9002,6 @@
    "topics": [
     "filariasi"
    ]
-  },
-  {
-   "title": "EU bans black mass waste exports beyond OECD over health, environment fears",
-   "url": "https://www.brusselstimes.com/eu-affairs/2442746/eu-bans-black-mass-waste-exports-beyond-oecd-over-health-environment-fears",
-   "src": "The Brussels Times",
-   "feed": "EU health policy",
-   "cat": "eu",
-   "date": "2026-12-09T00:00:00+00:00",
-   "summary": "EU bans black mass waste exports beyond OECD over health, environment fears The Brussels Times",
-   "domain": "brusselstimes.com",
-   "inhoud": 0,
-   "score": 3,
-   "gnews": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYzlhM0pHWVdhOWFqOXR3S01NMHVsWmhfQ2dPNHJPMlZUYjhXcDd4TWUyT2dPbEwzM3B0RkFBUG1ZZVJ4dnlyNlFad2gwX1BNZElzSXotX0xOUGthSlhqXzItTTFLRW9fc0Z0T2pkZ0VncnlfbDR2Ymc2ZXg5VGpGZU9mNklDb2FsekpuNWY5eDd6U3hwcC02bjBNb3pwSXdldUEzRFY3YzBZazZiYTN3X2J2U3hjbXpXOUU3OGh2ZEM?oc=5"
   },
   {
    "title": "Neglected Tropical Diseases Diagnosis Market Size & Growth, 2027-2036",
@@ -9633,8 +9637,8 @@
    "gnews": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMjZpS3g3OHZkaXctdlNhYlo1UXdpWW1pcWRrYjA1NGZ2RVRHajA0ZHgyamZqNGVIVlphTEpUM3FoTDlYQXcwQVczMGxEZVVscFAtd0Q2MlB5SWIwVWJnWEQ4UmNLRU9zUHhXOEg4Q01ET2dBOTFyckxnbnlQQzRDSGNYcFJiLU5lZWI3RVFn?oc=5"
   },
   {
-   "title": "“My arms are the only place where I feel she is safe”",
-   "url": "https://www.unfpa.org/stories/%E2%80%9Cmy-arms-are-only-place-where-i-feel-she-safe%E2%80%9D",
+   "title": "Painting our futures: Murals with a message",
+   "url": "https://www.unfpa.org/stories/painting-our-futures-murals-message",
    "src": "UNFPA",
    "feed": "UNFPA",
    "cat": "srhr",
@@ -9645,8 +9649,8 @@
    "score": 3
   },
   {
-   "title": "Painting our futures: Murals with a message",
-   "url": "https://www.unfpa.org/stories/painting-our-futures-murals-message",
+   "title": "“My arms are the only place where I feel she is safe”",
+   "url": "https://www.unfpa.org/stories/%E2%80%9Cmy-arms-are-only-place-where-i-feel-she-safe%E2%80%9D",
    "src": "UNFPA",
    "feed": "UNFPA",
    "cat": "srhr",
