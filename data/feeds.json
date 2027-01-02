@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-02T00:11:05+00:00",
- "feeds_ok": 37,
+ "generated": "2027-01-02T05:58:59+00:00",
+ "feeds_ok": 62,
  "feeds_tot": 62,
  "status": {
   "WHO News": {
@@ -52,19 +52,30 @@
    "newest": "2026-12-29"
   },
   "WHO Europe": {
-   "ok": false,
-   "msg": "RuntimeError: [1] HTTPError: HTTP Error 503: Service Unavailable",
-   "cat": "who"
+   "ok": true,
+   "msg": "12 items",
+   "cat": "who",
+   "via": 1,
+   "fallback": true,
+   "newest": "2026-12-14"
   },
   "CIDRAP Public Health": {
-   "ok": false,
-   "msg": "RuntimeError: [1] HTTPError: HTTP Error 403: Forbidden | [2] HTTPError: HTTP Error 503: Service Unavailable",
-   "cat": "promed"
+   "ok": true,
+   "msg": "11 items (via kandidaat 2)",
+   "cat": "promed",
+   "via": 2,
+   "fallback": true,
+   "newest": "2026-12-31",
+   "errors": "[1] HTTPError: HTTP Error 403: Forbidden"
   },
   "CIDRAP Pandemic Influenza": {
-   "ok": false,
-   "msg": "RuntimeError: [1] HTTPError: HTTP Error 403: Forbidden | [2] HTTPError: HTTP Error 503: Service Unavailable",
-   "cat": "promed"
+   "ok": true,
+   "msg": "2 items (via kandidaat 2)",
+   "cat": "promed",
+   "via": 2,
+   "fallback": true,
+   "newest": "2026-12-29",
+   "errors": "[1] HTTPError: HTTP Error 403: Forbidden"
   },
   "Eurosurveillance": {
    "ok": true,
@@ -88,12 +99,16 @@
    "cat": "emerg",
    "via": 1,
    "fallback": false,
-   "newest": "2027-01-01"
+   "newest": "2027-01-02"
   },
   "ReliefWeb Health": {
-   "ok": false,
-   "msg": "RuntimeError: [1] ValueError: geen RELIEFWEB_APPNAME | [2] HTTPError: HTTP Error 503: Service Unavailable",
-   "cat": "emerg"
+   "ok": true,
+   "msg": "10 items (via kandidaat 2)",
+   "cat": "emerg",
+   "via": 2,
+   "fallback": true,
+   "newest": "2026-12-31",
+   "errors": "[1] ValueError: geen RELIEFWEB_APPNAME"
   },
   "MSF": {
    "ok": true,
@@ -109,7 +124,7 @@
    "cat": "global",
    "via": 1,
    "fallback": false,
-   "newest": "2027-01-01"
+   "newest": "2027-01-02"
   },
   "ECDC": {
    "ok": true,
@@ -152,14 +167,21 @@
    "newest": "2026-12-28"
   },
   "Think Global Health": {
-   "ok": false,
-   "msg": "RuntimeError: [1] HTTPError: HTTP Error 503: Service Unavailable",
-   "cat": "global"
+   "ok": true,
+   "msg": "11 items",
+   "cat": "global",
+   "via": 1,
+   "fallback": true,
+   "newest": "2026-12-28"
   },
   "Gavi / Global Fund / CEPI": {
-   "ok": false,
-   "msg": "RuntimeError: [1] HTTPError: HTTP Error 503: Service Unavailable",
-   "cat": "global"
+   "ok": true,
+   "msg": "12 items",
+   "cat": "global",
+   "via": 1,
+   "fallback": false,
+   "search": true,
+   "newest": "2026-12-17"
   },
   "UNAIDS": {
    "ok": true,
@@ -178,14 +200,23 @@
    "newest": "2026-11-23"
   },
   "WHO financing & reform": {
-   "ok": false,
-   "msg": "RuntimeError: [1] HTTPError: HTTP Error 503: Service Unavailable",
-   "cat": "global"
+   "ok": true,
+   "msg": "12 items",
+   "cat": "global",
+   "via": 1,
+   "fallback": false,
+   "search": true,
+   "newest": "2026-10-11",
+   "stale": true
   },
   "Local manufacturing": {
-   "ok": false,
-   "msg": "RuntimeError: [1] HTTPError: HTTP Error 503: Service Unavailable",
-   "cat": "global"
+   "ok": true,
+   "msg": "12 items",
+   "cat": "global",
+   "via": 1,
+   "fallback": false,
+   "search": true,
+   "newest": "2026-12-15"
   },
   "UNFPA": {
    "ok": true,
@@ -203,19 +234,30 @@
    "newest": "2026-12-15"
   },
   "SRHR news": {
-   "ok": false,
-   "msg": "RuntimeError: [1] HTTPError: HTTP Error 503: Service Unavailable",
-   "cat": "srhr"
+   "ok": true,
+   "msg": "12 items",
+   "cat": "srhr",
+   "via": 1,
+   "fallback": false,
+   "search": true,
+   "newest": "2026-12-29"
   },
   "EU health policy": {
-   "ok": false,
-   "msg": "RuntimeError: [1] HTTPError: HTTP Error 503: Service Unavailable",
-   "cat": "eu"
+   "ok": true,
+   "msg": "12 items",
+   "cat": "eu",
+   "via": 1,
+   "fallback": false,
+   "search": true,
+   "newest": "2026-12-28"
   },
   "Council of the EU (health)": {
-   "ok": false,
-   "msg": "RuntimeError: [1] HTTPError: HTTP Error 503: Service Unavailable",
-   "cat": "eu"
+   "ok": true,
+   "msg": "6 items",
+   "cat": "eu",
+   "via": 1,
+   "fallback": true,
+   "newest": "2026-12-20"
   },
   "Rijksoverheid VWS": {
    "ok": true,
@@ -234,9 +276,13 @@
    "newest": "2026-12-30"
   },
   "CIDRAP Stewardship": {
-   "ok": false,
-   "msg": "RuntimeError: [1] HTTPError: HTTP Error 403: Forbidden | [2] HTTPError: HTTP Error 503: Service Unavailable",
-   "cat": "amr"
+   "ok": true,
+   "msg": "2 items (via kandidaat 2)",
+   "cat": "amr",
+   "via": 2,
+   "fallback": true,
+   "newest": "2027-01-01",
+   "errors": "[1] HTTPError: HTTP Error 403: Forbidden"
   },
   "AMR Industry / news": {
    "ok": true,
@@ -247,24 +293,40 @@
    "newest": "2026-12-24"
   },
   "AMR policy & research": {
-   "ok": false,
-   "msg": "RuntimeError: [1] HTTPError: HTTP Error 503: Service Unavailable",
-   "cat": "amr"
+   "ok": true,
+   "msg": "12 items",
+   "cat": "amr",
+   "via": 1,
+   "fallback": false,
+   "search": true,
+   "newest": "2027-01-02"
   },
   "AMR global governance": {
-   "ok": false,
-   "msg": "RuntimeError: [1] HTTPError: HTTP Error 503: Service Unavailable",
-   "cat": "amr"
+   "ok": true,
+   "msg": "12 items",
+   "cat": "amr",
+   "via": 1,
+   "fallback": false,
+   "search": true,
+   "newest": "2026-12-17"
   },
   "Antibiotic R&D (GARDP, CARB-X)": {
-   "ok": false,
-   "msg": "RuntimeError: [1] HTTPError: HTTP Error 503: Service Unavailable",
-   "cat": "amr"
+   "ok": true,
+   "msg": "12 items",
+   "cat": "amr",
+   "via": 1,
+   "fallback": false,
+   "search": true,
+   "newest": "2026-12-16"
   },
   "ReAct": {
-   "ok": false,
-   "msg": "RuntimeError: [1] HTTPError: HTTP Error 503: Service Unavailable",
-   "cat": "amr"
+   "ok": true,
+   "msg": "10 items",
+   "cat": "amr",
+   "via": 1,
+   "fallback": true,
+   "newest": "2024-10-24",
+   "stale": true
   },
   "PLOS NTDs": {
    "ok": true,
@@ -275,14 +337,22 @@
    "newest": "2026-12-31"
   },
   "NTD news": {
-   "ok": false,
-   "msg": "RuntimeError: [1] HTTPError: HTTP Error 503: Service Unavailable",
-   "cat": "ntd"
+   "ok": true,
+   "msg": "12 items",
+   "cat": "ntd",
+   "via": 1,
+   "fallback": false,
+   "search": true,
+   "newest": "2027-01-01"
   },
   "WHO NTDs": {
-   "ok": false,
-   "msg": "RuntimeError: [1] HTTPError: HTTP Error 503: Service Unavailable",
-   "cat": "ntd"
+   "ok": true,
+   "msg": "12 items",
+   "cat": "ntd",
+   "via": 1,
+   "fallback": false,
+   "search": true,
+   "newest": "2026-12-02"
   },
   "DNDi": {
    "ok": true,
@@ -293,29 +363,52 @@
    "newest": "2026-12-21"
   },
   "Uniting to Combat NTDs": {
-   "ok": false,
-   "msg": "RuntimeError: [1] HTTPError: HTTP Error 503: Service Unavailable",
-   "cat": "ntd"
+   "ok": true,
+   "msg": "6 items",
+   "cat": "ntd",
+   "via": 1,
+   "fallback": true,
+   "newest": "2026-07-07",
+   "stale": true
   },
   "Pandemic Agreement": {
-   "ok": false,
-   "msg": "RuntimeError: [1] HTTPError: HTTP Error 503: Service Unavailable",
-   "cat": "pandemic"
+   "ok": true,
+   "msg": "12 items",
+   "cat": "pandemic",
+   "via": 1,
+   "fallback": false,
+   "search": true,
+   "newest": "2026-12-30"
   },
   "PABS / IGWG": {
-   "ok": false,
-   "msg": "RuntimeError: [1] HTTPError: HTTP Error 503: Service Unavailable",
-   "cat": "pandemic"
+   "ok": true,
+   "msg": "12 items",
+   "cat": "pandemic",
+   "via": 1,
+   "fallback": false,
+   "search": true,
+   "newest": "2026-11-13",
+   "stale": true
   },
   "IHR amendments": {
-   "ok": false,
-   "msg": "RuntimeError: [1] HTTPError: HTTP Error 503: Service Unavailable",
-   "cat": "pandemic"
+   "ok": true,
+   "msg": "12 items",
+   "cat": "pandemic",
+   "via": 1,
+   "fallback": false,
+   "search": true,
+   "newest": "2026-11-03",
+   "stale": true
   },
   "Pandemic Fund & financing": {
-   "ok": false,
-   "msg": "RuntimeError: [1] HTTPError: HTTP Error 503: Service Unavailable",
-   "cat": "pandemic"
+   "ok": true,
+   "msg": "12 items",
+   "cat": "pandemic",
+   "via": 1,
+   "fallback": false,
+   "search": true,
+   "newest": "2026-10-13",
+   "stale": true
   },
   "The Lancet": {
    "ok": true,
@@ -383,9 +476,13 @@
    "newest": "2026-12-30"
   },
   "Politico EU Health": {
-   "ok": false,
-   "msg": "RuntimeError: [1] HTTPError: HTTP Error 403: Forbidden | [2] HTTPError: HTTP Error 503: Service Unavailable",
-   "cat": "policy"
+   "ok": true,
+   "msg": "11 items (via kandidaat 2)",
+   "cat": "policy",
+   "via": 2,
+   "fallback": true,
+   "newest": "2027-01-01",
+   "errors": "[1] HTTPError: HTTP Error 403: Forbidden"
   },
   "Rapporteur (ex-Euractiv)": {
    "ok": true,
@@ -420,12 +517,44 @@
    "newest": "2026-12-11"
   },
   "Grand Challenges": {
-   "ok": false,
-   "msg": "RuntimeError: [1] HTTPError: HTTP Error 503: Service Unavailable | [2] HTTPError: HTTP Error 503: Service Unavailable",
-   "cat": "news"
+   "ok": true,
+   "msg": "7 items",
+   "cat": "news",
+   "via": 1,
+   "fallback": true,
+   "newest": "2026-08-18",
+   "stale": true
   }
  },
  "items": [
+  {
+   "title": "Outrage of the Month: The Urgency of Controlling Measles in the United States",
+   "url": "https://www.citizen.org/news/outrage-of-the-month-the-urgency-of-controlling-measles-in-the-united-states/",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2027-01-02T04:31:32+00:00",
+   "summary": "Read what Public Citizen has to say about the biggest blunders and outrageous offenses in the world of public health , published monthly in Health ...",
+   "domain": "citizen.org",
+   "inhoud": 4,
+   "score": 4,
+   "topics": [
+    "measle"
+   ]
+  },
+  {
+   "title": "How sewage viruses are saving limbs from superbugs",
+   "url": "https://www.thestar.com.my/lifestyle/health/2027/01/02/how-sewage-viruses-are-saving-limbs-from-superbugs",
+   "src": "The Star",
+   "feed": "AMR policy & research",
+   "cat": "amr",
+   "date": "2027-01-02T02:00:00+00:00",
+   "summary": "How sewage viruses are saving limbs from superbugs The Star",
+   "domain": "thestar.com.my",
+   "inhoud": 4,
+   "score": 6,
+   "gnews": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVUh0V3B2VVNTZHE5WHVuZGVvbllOdUtjeElWdmF5WDFETEFlaGhZR1NiMjl0TWktT19TMWY3LTVBQTNqTGZ0WmZfN0szc0VtSjQwamk1Zk9HRG41MTRqZkNWY3hrOGJRczRuZDhvTU8wWWpXdms1TURyaG1vYl9yb1RKTFY1al9zRlRZMU9sR1A3VnRpSWVtYVJRamEwOFRxY0ZmdUpzUzE?oc=5"
+  },
   {
    "title": "DR Congo: UN chief urges all sides to honour one-month 'humanitarian pause' | UN News",
    "url": "https://news.un.org/en/story/2027/01/1169099",
@@ -447,6 +576,18 @@
    "outlets": 2
   },
   {
+   "title": "AMR officially takes over advanced life support calls in New Haven",
+   "url": "https://www.wtnh.com/news/connecticut/new-haven/amr-officially-takes-over-advanced-life-support-calls-in-new-haven/",
+   "src": "Health Emergency",
+   "feed": "Health Emergency",
+   "cat": "emerg",
+   "date": "2027-01-01T23:24:18+00:00",
+   "summary": "American Medical Response (AMR) has officially taken over advanced life support emergency calls from the New Haven Fire Department.",
+   "domain": "wtnh.com",
+   "inhoud": 12,
+   "score": 12
+  },
+  {
    "title": "Summer launch expected for new response to mental health crises - WBAL-TV",
    "url": "https://www.wbaltv.com/article/baltimore-expanded-911-response-mental-health-calls/74827451",
    "src": "Health Emergency",
@@ -457,6 +598,22 @@
    "domain": "wbaltv.com",
    "inhoud": 4,
    "score": 4
+  },
+  {
+   "title": "Genital schistosomiasis: 94 of 261 Kenyan women tested",
+   "url": "https://africa.dailynewsegypt.com/kenya-genital-schistosomiasis/",
+   "src": "DNE Africa",
+   "feed": "NTD news",
+   "cat": "ntd",
+   "date": "2027-01-01T22:54:34+00:00",
+   "summary": "Genital schistosomiasis: 94 of 261 Kenyan women tested DNE Africa",
+   "domain": "africa.dailynewsegypt.com",
+   "inhoud": 0,
+   "score": 2,
+   "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uZGp0WkJtOFFmSHlNUXR3ZFItbURQemxXbzBIRjVWU2RPU21QeEx1OWUyQU1FNXFFUEFEU3BIVngyd3JhRUk3VGs0MkZZNGppbjBySkRrZVJqQWNJczAyOVFlTUpwbmw1QW9UZ1hvNDB2Zw?oc=5",
+   "topics": [
+    "schistosomiasi"
+   ]
   },
   {
    "title": "As medical leaders step up on digital health and AI, community engagement is critical",
@@ -635,22 +792,6 @@
    "domain": "thinkglobalhealth.org",
    "inhoud": 19,
    "score": 25
-  },
-  {
-   "title": "Genital schistosomiasis: 94 of 261 Kenyan women tested",
-   "url": "https://africa.dailynewsegypt.com/kenya-genital-schistosomiasis/",
-   "src": "DNE Africa",
-   "feed": "NTD news",
-   "cat": "ntd",
-   "date": "2027-01-01T12:32:15+00:00",
-   "summary": "Genital schistosomiasis: 94 of 261 Kenyan women tested DNE Africa",
-   "domain": "africa.dailynewsegypt.com",
-   "inhoud": 0,
-   "score": 2,
-   "gnews": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uZGp0WkJtOFFmSHlNUXR3ZFItbURQemxXbzBIRjVWU2RPU21QeEx1OWUyQU1FNXFFUEFEU3BIVngyd3JhRUk3VGs0MkZZNGppbjBySkRrZVJqQWNJczAyOVFlTUpwbmw1QW9UZ1hvNDB2Zw?oc=5",
-   "topics": [
-    "schistosomiasi"
-   ]
   },
   {
    "title": "South Sudan's cholera outbreak reaches 114 721 cumulative cases and 1736 deaths, with ...",
@@ -950,6 +1091,20 @@
    ]
   },
   {
+   "title": "New report highlights US reliance on foreign manufacturers for essential generic drugs",
+   "url": "https://www.cidrap.umn.edu/resilient-drug-supply/new-report-highlights-us-reliance-foreign-manufacturers-essential-generic",
+   "src": "CIDRAP",
+   "feed": "CIDRAP Public Health",
+   "cat": "promed",
+   "date": "2026-12-31T19:17:00+00:00",
+   "summary": "New report highlights US reliance on foreign manufacturers for essential generic drugs CIDRAP",
+   "domain": "cidrap.umn.edu",
+   "fallback": true,
+   "inhoud": 0,
+   "score": 4,
+   "gnews": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdTFJX1hxeVk2SXRPbThVUUwzNk5vRHJZampTNE1QdnVSMjlKQl81SVBQLTdvenpOVjgtbVNrWjlvVTJfSGxXd3I4OWJLdTRuU3BrdjA5SDNKbFRFb0NvYkxWWlZsSGZCZXdkTkNhSWR5YkRoMEZHb1hWMkVKS1h4Sm9oTlJLbFhZc094WGFlQndwUmVrRHhHd1JhWGJKWk85WWNzN0JkSnMwSFZ1OFE4c01nbkY5cldYQ2RjUEhjWQ?oc=5"
+  },
+  {
    "title": "AAD Reading Room | The Global Impacts of Climate Change on Skin Health",
    "url": "https://www.medpagetoday.com/reading-room/aad/dei/124459",
    "src": "Global Health",
@@ -996,6 +1151,24 @@
    "domain": "globalsouthopportunities.com",
    "inhoud": 6,
    "score": 6
+  },
+  {
+   "title": "Quick takes: FDA probes Listeria outbreak, NIH to begin vaccine-injury study enrollment, WHO releases MERS details",
+   "url": "https://www.cidrap.umn.edu/foodborne-disease/quick-takes-fda-probes-listeria-outbreak-nih-begin-vaccine-injury-study",
+   "src": "CIDRAP",
+   "feed": "CIDRAP Public Health",
+   "cat": "promed",
+   "date": "2026-12-31T18:20:00+00:00",
+   "summary": "Quick takes: FDA probes Listeria outbreak, NIH to begin vaccine-injury study enrollment, WHO releases MERS details CIDRAP",
+   "domain": "cidrap.umn.edu",
+   "fallback": true,
+   "inhoud": 16,
+   "score": 20,
+   "gnews": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYzdfVjZacnAzb0NIcllYZG5ieHFuQklmQmNVMnJnYUJNNnFkMFdsWDdjc1I1ME9QRlpTMHVQUmJiclZpUEVtaDhyRzJXaEE2Tl9EbGJGOXBNRHZmak9ZLXJCTWxhczk4bmJFZGJEakVXdVVIbmpNVWV6cm9tTVV6T1lLOU44UkRrTm1ucUUzQ21yZUV0SUliTG4yeVpnN3Q5cjZiX0pjdE5xc2x3NWphTFA5X3F1RmM?oc=5",
+   "topics": [
+    "listeria",
+    "mers"
+   ]
   },
   {
    "title": "Report of the nineteenth meeting of the Strategic and Technical Advisory Group for ...",
@@ -1602,6 +1775,20 @@
    "score": 18
   },
   {
+   "title": "Now for the real awards",
+   "url": "https://www.politico.eu/newsletter/london-playbook/now-for-the-real-awards/",
+   "src": "politico.eu",
+   "feed": "Politico EU Health",
+   "cat": "policy",
+   "date": "2026-12-31T07:00:00+00:00",
+   "summary": "Now for the real awards politico.eu",
+   "domain": "politico.eu",
+   "fallback": true,
+   "inhoud": 0,
+   "score": 4,
+   "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNek01RGd4eGM5czVfcGJTUnJXV2xwZUR5SUVzbDNMY3JhTnUtRERIaGI5eDc0WFdCal9hdmJvRHdjZk1ISTBxTUowRWJyYXduazY4RDF4OU11R2QwM0pvREZJenFtdVdQb25PUXhTaTd2TlQ2V1plREdHWjl3V2VOZw?oc=5"
+  },
+  {
    "title": "12 Digital Health Takeaways for 2026: Where Experts Agree and Questions Remain",
    "url": "https://www.medscape.com/viewarticle/12-digital-health-takeaways-2026-where-experts-agree-and-2026a1001efg",
    "src": "Global Health",
@@ -1760,13 +1947,14 @@
    "title": "Nearly 1 in 4 young US adults believe antibiotics needed to treat common cold",
    "url": "https://www.cidrap.umn.edu/antimicrobial-resistance-and-stewardship/nearly-1-4-young-us-adults-believe-antibiotics-needed",
    "src": "CIDRAP",
-   "feed": "AMR policy & research",
-   "cat": "amr",
+   "feed": "CIDRAP Public Health",
+   "cat": "promed",
    "date": "2026-12-30T21:06:00+00:00",
    "summary": "Nearly 1 in 4 young US adults believe antibiotics needed to treat common cold CIDRAP",
    "domain": "cidrap.umn.edu",
+   "fallback": true,
    "inhoud": 10,
-   "score": 15,
+   "score": 14,
    "gnews": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaDhfRnI5U2ZNbEZpZDdkNUxfcEhoWHRVVkppUGpUMFVUbDAxdThOMmhQOTlHeTZpdmtOVEV0MkVzNGp1NjBackIwcDlyVUNMaWVxWDl5WnNtUnBUX0kyWTljZFpjWWFVdzVwQVZDa2QyMDJxbER5NFZDWEpIWldsU0pfbFNoWklrbUNZR3JySlJ4LWNZS0VRTVJuWUtHV3l6M3V3WldQcDU2UEhJd1VOc3d1aElTcDBrZkNqNmVn?oc=5"
   },
   {
@@ -2129,20 +2317,6 @@
    "score": 10
   },
   {
-   "title": "Communications Manager (f/m/x) - Italy",
-   "url": "https://reliefweb.int/job/4244794/communications-manager-fmx-italy",
-   "src": "ReliefWeb",
-   "feed": "ReliefWeb Health",
-   "cat": "emerg",
-   "date": "2026-12-30T13:05:46+00:00",
-   "summary": "Communications Manager (f/m/x) - Italy ReliefWeb",
-   "domain": "reliefweb.int",
-   "fallback": true,
-   "inhoud": -20,
-   "score": -16,
-   "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1xb0thY2pUTWJlWkpCVG11b3g5aHZ3Z0NTU1FaX2lzaWs2dEpRREF2c0tYOGR3dnhJb2FuME54c1laSXZGNE5Henl0Zm1KV21xZlhNOE05U1ZIMEVqZGlfNkZaaHI4MUpRVHQ4UjFLMTFXUl9M?oc=5"
-  },
-  {
    "title": "Sudan: MSF concludes activities at Bashair teaching hospital in Khartoum",
    "url": "https://www.msf.org/sudan-msf-concludes-activities-bashair-teaching-hospital-khartoum",
    "src": "MSF",
@@ -2153,6 +2327,20 @@
    "domain": "msf.org",
    "inhoud": 6,
    "score": 8
+  },
+  {
+   "title": "Communications Manager (f/m/x) - Italy",
+   "url": "https://reliefweb.int/job/4244794/communications-manager-fmx-italy",
+   "src": "ReliefWeb",
+   "feed": "ReliefWeb Health",
+   "cat": "emerg",
+   "date": "2026-12-30T12:58:35+00:00",
+   "summary": "Communications Manager (f/m/x) - Italy ReliefWeb",
+   "domain": "reliefweb.int",
+   "fallback": true,
+   "inhoud": -20,
+   "score": -16,
+   "gnews": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1xb0thY2pUTWJlWkpCVG11b3g5aHZ3Z0NTU1FaX2lzaWs2dEpRREF2c0tYOGR3dnhJb2FuME54c1laSXZGNE5Henl0Zm1KV21xZlhNOE05U1ZIMEVqZGlfNkZaaHI4MUpRVHQ4UjFLMTFXUl9M?oc=5"
   },
   {
    "title": "Minder luchtvervuiling tijdens de jaarwisseling",
@@ -2758,18 +2946,6 @@
    "gnews": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYRVJjbGVjb0JkMnNQTUdhSmxrRWJxblo5MjVteExyNVdvUE50S09LYTVqYjU4WFdjbzRGRW5FLVBRUTN3ZENnUzdJYlQ4SVRjc0xFUEhSYm1LcWVoLXI3Q0l3NlBkaExYOExueWhWam00S292Q0Q0UkRFNTY?oc=5"
   },
   {
-   "title": "Uncoordinated AI deployment could add to healthcare's admin burden",
-   "url": "https://www.mobihealthnews.com/news/uncoordinated-ai-deployment-could-add-healthcares-admin-burden",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-29T15:19:20+00:00",
-   "summary": "Add MobiHealthNews to your network. Facebook · Linkedin. April 5-8, 2027 | Chicago, IL. HIMSS Global Health Conference & Exhibition. HIMSS27 will ...",
-   "domain": "mobihealthnews.com",
-   "inhoud": 4,
-   "score": 4
-  },
-  {
    "title": "Gaza death toll passes 75,000, Health Ministry says",
    "url": "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
    "src": "Health Emergency",
@@ -3058,19 +3234,6 @@
    "score": 20
   },
   {
-   "title": "Survey: Antimicrobial stewardship programs in US, Canada may be understaffed",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOLVhJSXNiMmRsMnhQRW5kNURnUG1hRkFQSTJQMUhiWG1FWjV3aDJYZjBwcU94aDh5V3g5TG41YlA4c21hdHBzNHNfcFQ5SWZxNVlTTWZkQktsX1lSb3djVVJGLUFzWnF3WkRzQVdsbEJ3cVZwalhtbnM1SXhHQjAwWnNidVAwSzRwSlpxVy12T0daZmpKU0ZsMlVEZkd6V29qcTZocjN1OWdsRjNvX2VuQTVMYmhoaGtYVU1UYlg2cloyZw?oc=5",
-   "src": "CIDRAP",
-   "feed": "CIDRAP Public Health",
-   "cat": "promed",
-   "date": "2026-12-28T23:11:30+00:00",
-   "summary": "Survey: Antimicrobial stewardship programs in US, Canada may be understaffed CIDRAP",
-   "domain": "cidrap.umn.edu",
-   "fallback": true,
-   "inhoud": 4,
-   "score": 8
-  },
-  {
    "title": "EU health card offers urgent care abroad, but limits catch many unprepared",
    "url": "https://www.brusselstimes.com/eu-affairs/2466012/eu-health-card-offers-urgent-care-abroad-but-limits-catch-many-unprepared",
    "src": "The Brussels Times",
@@ -3082,6 +3245,20 @@
    "inhoud": 0,
    "score": 3,
    "gnews": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRFVHc2I5aU1faUk1cEc0UFZrQmNzT0p5TkdvREE0dnVVUnJ5dDJDbzZMbFk3ZlFQX25SWFhsamtHeDFWYnBQYlBoTnFJS3ltRXM4YVVtNlhNdnJYbVNSd2VVZkNrTHJFbTVVb3hnbXhGZ1NfXzRQNnZ0VkJ4azc4bHI0UHZ4VGJZOEhMdTM0OEZ5amdCLV9Ga1NwMEpQcUdIVDhGX09PLXo0R3NFZ3djTXlxOEp4OTJhN2I5UkhMaw?oc=5"
+  },
+  {
+   "title": "Best of 2026: A Year of Global Health Analyses",
+   "url": "https://www.thinkglobalhealth.org/article/best-of-2026-a-year-of-global-health-analyses",
+   "src": "Think Global Health",
+   "feed": "Think Global Health",
+   "cat": "global",
+   "date": "2026-12-28T21:56:47+00:00",
+   "summary": "Best of 2026: A Year of Global Health Analyses Think Global Health",
+   "domain": "thinkglobalhealth.org",
+   "fallback": true,
+   "inhoud": 8,
+   "score": 12,
+   "gnews": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSGFvaUxteUxqNWxiQk1mSGlHemlTbmpxWFNOaWFJWHZvb2ZjY0tpbV9maWZPaGV1dFRZcTcwN29zQXItaGFzNUNSS1BjRUtLd3ZDZnZNYnZYRGpwSTRuT1NtUmNUZ2tsUVRmSF9jNFI1bnBzem1sLUZaVXZfQ1Z0NHA4X2poaXNGQ2w3TXBCdW0?oc=5"
   },
   {
    "title": "Maryland family planning services secured. Federal court blocks Trump administration rules. What does this mean for your healthcare access? Read More at https://radiofreehubcity.co",
@@ -3706,6 +3883,19 @@
    "gnews": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYUphdmhLWGhROW1oTXlvdVVZeGVuNm1mWkltWmtuaG1icWJxWjBXZUdlSlhIMDJjUHZoc0JWeGZJeTZXUnFhQUNlakhUQmRnX1FNUTVLaVZ5cTkwQVNQVWRLN0ZoaUZZRjJuVklGSG1ycUNEeUs0MEJXajA2Q0lHN3hCOVpraVd0eElYTWtxTzB3MWlzUzJob2VIc2hpOG1WLXoxUEt2R0FoajkxYUxxNkZkR2paOTA?oc=5"
   },
   {
+   "title": "Survey: Antimicrobial stewardship programs in US, Canada may be understaffed",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOLVhJSXNiMmRsMnhQRW5kNURnUG1hRkFQSTJQMUhiWG1FWjV3aDJYZjBwcU94aDh5V3g5TG41YlA4c21hdHBzNHNfcFQ5SWZxNVlTTWZkQktsX1lSb3djVVJGLUFzWnF3WkRzQVdsbEJ3cVZwalhtbnM1SXhHQjAwWnNidVAwSzRwSlpxVy12T0daZmpKU0ZsMlVEZkd6V29qcTZocjN1OWdsRjNvX2VuQTVMYmhoaGtYVU1UYlg2cloyZw?oc=5",
+   "src": "CIDRAP",
+   "feed": "CIDRAP Public Health",
+   "cat": "promed",
+   "date": "2026-12-28T00:00:00+00:00",
+   "summary": "Survey: Antimicrobial stewardship programs in US, Canada may be understaffed CIDRAP",
+   "domain": "cidrap.umn.edu",
+   "fallback": true,
+   "inhoud": 4,
+   "score": 8
+  },
+  {
    "title": "Trachoma: Namibia’s search for patients hidden from view",
    "url": "https://laclepublique.fr/en/dossiers/les-cles-de-l-annee/2026/sante/trachoma-namibia/",
    "src": "laclepublique.fr",
@@ -4054,18 +4244,6 @@
    "inhoud": 0,
    "score": 4,
    "gnews": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeWdhOTFMOHpndmpJV1JrNk04WkFYMlg1UXN6V28yWkhVNFVrY0E2Q2hHaDQwUm1SWm44aXUwTVFaYXp6SEM3dC1JdWV3WHdzX2EwaUZiVFBXMkpxaDVNWmowWkxhUXdESEVvSFlEeVZkTWpNQmpCNHVfSHRwVjZtSWpVamxtQQ?oc=5"
-  },
-  {
-   "title": "Mental health emergency reported near Mason St, Toledo OH",
-   "url": "https://www.newsbreak.com/toledo-oh/crime/4239-10440_1798244905_emootslq-mental-health-emergency-reported-near-mason-st",
-   "src": "Health Emergency",
-   "feed": "Health Emergency",
-   "cat": "emerg",
-   "date": "2026-12-26T00:36:45+00:00",
-   "summary": "As discussed during the dispatch call, dispatch reports a possible mental health emergency involving a woman at a residence on Mason Street, ...",
-   "domain": "newsbreak.com",
-   "inhoud": 4,
-   "score": 1
   },
   {
    "title": "CHILE: Environmental Emergency – Los Bronces Mine, Chile - Situation Report N°2",
@@ -5289,20 +5467,6 @@
    "score": 7
   },
   {
-   "title": "A fistful of gifts for the EU bubble",
-   "url": "https://www.politico.eu/newsletter/brussels-playbook/a-fistful-of-gifts-for-the-eu-bubble/",
-   "src": "POLITICO.eu",
-   "feed": "Politico EU Health",
-   "cat": "policy",
-   "date": "2026-12-23T05:45:00+00:00",
-   "summary": "A fistful of gifts for the EU bubble POLITICO.eu",
-   "domain": "politico.eu",
-   "fallback": true,
-   "inhoud": 0,
-   "score": 4,
-   "gnews": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV05vSGkydFZNVGdJQUI3TnBFQnVxQ1ZmbzhLVDJzMWFITTFRampqVVkyQ3c0Qm96azQyY21zZlhXQU9nV0IwYUpjQWFwamZYUVRscXMzd3lka09iVEJoaU9lU3Y0Njl4YnJfSXRWLW5nZjFtUTRZY2szUUZPY2V4U1VaZExsTDZIQUZfY3hYVk5mcUN1?oc=5"
-  },
-  {
    "title": "US WHO Exit Raises Risks for Surveillance and Global Health Governance",
    "url": "https://bioengineer.org/us-who-exit-raises-risks-for-surveillance-and-global-health-governance/",
    "src": "Bioengineer.org",
@@ -5518,20 +5682,6 @@
    "score": 18
   },
   {
-   "title": "Deaths from pathogens have fallen since 1990, global analysis finds",
-   "url": "https://www.cidrap.umn.edu/antimicrobial-stewardship/deaths-pathogens-have-fallen-1990-global-analysis-finds",
-   "src": "CIDRAP",
-   "feed": "CIDRAP Public Health",
-   "cat": "promed",
-   "date": "2026-12-22T17:18:00+00:00",
-   "summary": "Deaths from pathogens have fallen since 1990, global analysis finds CIDRAP",
-   "domain": "cidrap.umn.edu",
-   "fallback": true,
-   "inhoud": 2,
-   "score": 6,
-   "gnews": "https://news.google.com/rss/articles/CBMirAFBVV95cUxON2d5bnkxX3dFbjloYnlFVUpyOGY2MlNBV2JMM3Rpakp6RmJiRldNUTRRNl9DQ0hteVgtcEJXR0hPQy1uR0RCU2NNdVIyT3g1NlRwWGE1eEhvQlIzVUdwS1ZlT05XUGlNRS1wbTYyZ1JJMGdDVnA5eldvY3l4clk3R2o4ZjFRdXUtZFkwZUg0bTRBZUNiNTUwSEJYeC1tVlBQX0lXeEVTWmVrdWVT?oc=5"
-  },
-  {
    "title": "Devex Invested: Halfway to 1.5 billion — inside the World Bank's health push",
    "url": "https://www.devex.com/news/devex-invested-halfway-to-1-5-billion-inside-the-world-bank-s-health-push-114145",
    "src": "Devex Global Health",
@@ -5580,23 +5730,6 @@
    "score": 7
   },
   {
-   "title": "Losing Max: A family shares how measles took their son's life, years after his infection",
-   "url": "https://www.cidrap.umn.edu/measles/losing-max-family-shares-how-measles-took-their-sons-life-years-after-his-infection",
-   "src": "CIDRAP",
-   "feed": "CIDRAP Public Health",
-   "cat": "promed",
-   "date": "2026-12-22T15:45:00+00:00",
-   "summary": "Losing Max: A family shares how measles took their son's life, years after his infection CIDRAP",
-   "domain": "cidrap.umn.edu",
-   "fallback": true,
-   "inhoud": -2,
-   "score": 2,
-   "gnews": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVHl3WnBoQWVxX3BXYWlEemliWVZsS0ItMGluTnN6aGRndHRWczAxVlRpQ1plZWR6SHJhVXJzVXktYjhwcDlYNzZTd1N1aHl6Wmp0Z3RyNnhTR3RxcnRaM3NzZ0ZsaTU0X1FzTlNTRlJvYnhBNGU0RGt5R1UtOTVpTlM0V2VEQnRETWZqd2Rva09CSFZKQ3lVaFVJM3FFVVJ5ZFFZWUdsRVhIaHhueW9GWUVIWUZ3Zk9yVVE?oc=5",
-   "topics": [
-    "measle"
-   ]
-  },
-  {
    "title": "Almost half of UTIs in elderly are caused by superbugs, study suggests",
    "url": "https://www.cidrap.umn.edu/antimicrobial-stewardship/almost-half-utis-elderly-are-caused-superbugs-study-suggests",
    "src": "CIDRAP",
@@ -5622,23 +5755,6 @@
    "score": 7,
    "topics": [
     "ebola"
-   ]
-  },
-  {
-   "title": "New Public Health Alerts report highlights 2 MERS cases in France",
-   "url": "https://www.cidrap.umn.edu/mers-cov/new-public-health-alerts-report-highlights-2-mers-cases-france",
-   "src": "CIDRAP",
-   "feed": "CIDRAP Public Health",
-   "cat": "promed",
-   "date": "2026-12-22T15:02:00+00:00",
-   "summary": "New Public Health Alerts report highlights 2 MERS cases in France CIDRAP",
-   "domain": "cidrap.umn.edu",
-   "fallback": true,
-   "inhoud": 0,
-   "score": 4,
-   "gnews": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYWFhalRvTXlxRVZveTZfbkl3THhnRE4xRmhtZkg1cXkxT2dzRzB3RjVZMWlTQnNHYlVUbkVWZDhWRVRjWjhhX1djQ2lqeXB3SWlENDYzeFBWYTQzMHRMUVVTeTN0LUU0N0pfMi1URHlWWkRNSHE4NjlIS09SM0ZpT3ZKVktfUFhZSlpSMTRJV2JMLV9RNjV6NWFWYmM0Zjg?oc=5",
-   "topics": [
-    "mers"
    ]
   },
   {
@@ -5701,21 +5817,6 @@
    "domain": "devex.com",
    "inhoud": 7,
    "score": 12
-  },
-  {
-   "title": "How Namibia’s communities helped eliminate trachoma as a public health problem",
-   "url": "https://www.afro.who.int/countries/namibia/news/how-namibias-communities-helped-eliminate-trachoma-public-health-problem",
-   "src": "WHO Africa",
-   "feed": "WHO Africa",
-   "cat": "who",
-   "date": "2026-12-22T14:01:48+00:00",
-   "summary": "How Namibia’s communities helped eliminate trachoma as a public health problem kaunatjikec@who.int Tue, 22/12/2026 - 15:01 22 December 2026",
-   "domain": "afro.who.int",
-   "inhoud": 8,
-   "score": 11,
-   "topics": [
-    "trachoma"
-   ]
   },
   {
    "title": "Total oxidant status and superoxide dismutase activity as differentiating biomarkers between the heart disease and indeterminate forms of Chagas disease in South American migrants ",
