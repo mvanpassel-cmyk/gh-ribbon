@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-01T18:10:55+00:00",
- "feeds_ok": 62,
+ "generated": "2027-01-02T00:11:05+00:00",
+ "feeds_ok": 37,
  "feeds_tot": 62,
  "status": {
   "WHO News": {
@@ -52,30 +52,19 @@
    "newest": "2026-12-29"
   },
   "WHO Europe": {
-   "ok": true,
-   "msg": "12 items",
-   "cat": "who",
-   "via": 1,
-   "fallback": true,
-   "newest": "2026-12-14"
+   "ok": false,
+   "msg": "RuntimeError: [1] HTTPError: HTTP Error 503: Service Unavailable",
+   "cat": "who"
   },
   "CIDRAP Public Health": {
-   "ok": true,
-   "msg": "11 items (via kandidaat 2)",
-   "cat": "promed",
-   "via": 2,
-   "fallback": true,
-   "newest": "2026-12-31",
-   "errors": "[1] HTTPError: HTTP Error 403: Forbidden"
+   "ok": false,
+   "msg": "RuntimeError: [1] HTTPError: HTTP Error 403: Forbidden | [2] HTTPError: HTTP Error 503: Service Unavailable",
+   "cat": "promed"
   },
   "CIDRAP Pandemic Influenza": {
-   "ok": true,
-   "msg": "4 items (via kandidaat 2)",
-   "cat": "promed",
-   "via": 2,
-   "fallback": true,
-   "newest": "2026-12-29",
-   "errors": "[1] HTTPError: HTTP Error 403: Forbidden"
+   "ok": false,
+   "msg": "RuntimeError: [1] HTTPError: HTTP Error 403: Forbidden | [2] HTTPError: HTTP Error 503: Service Unavailable",
+   "cat": "promed"
   },
   "Eurosurveillance": {
    "ok": true,
@@ -102,13 +91,9 @@
    "newest": "2027-01-01"
   },
   "ReliefWeb Health": {
-   "ok": true,
-   "msg": "10 items (via kandidaat 2)",
-   "cat": "emerg",
-   "via": 2,
-   "fallback": true,
-   "newest": "2026-12-31",
-   "errors": "[1] ValueError: geen RELIEFWEB_APPNAME"
+   "ok": false,
+   "msg": "RuntimeError: [1] ValueError: geen RELIEFWEB_APPNAME | [2] HTTPError: HTTP Error 503: Service Unavailable",
+   "cat": "emerg"
   },
   "MSF": {
    "ok": true,
@@ -167,22 +152,14 @@
    "newest": "2026-12-28"
   },
   "Think Global Health": {
-   "ok": true,
-   "msg": "11 items",
-   "cat": "global",
-   "via": 1,
-   "fallback": true,
-   "newest": "2026-08-19",
-   "stale": true
+   "ok": false,
+   "msg": "RuntimeError: [1] HTTPError: HTTP Error 503: Service Unavailable",
+   "cat": "global"
   },
   "Gavi / Global Fund / CEPI": {
-   "ok": true,
-   "msg": "12 items",
-   "cat": "global",
-   "via": 1,
-   "fallback": false,
-   "search": true,
-   "newest": "2026-12-17"
+   "ok": false,
+   "msg": "RuntimeError: [1] HTTPError: HTTP Error 503: Service Unavailable",
+   "cat": "global"
   },
   "UNAIDS": {
    "ok": true,
@@ -201,22 +178,14 @@
    "newest": "2026-11-23"
   },
   "WHO financing & reform": {
-   "ok": true,
-   "msg": "12 items",
-   "cat": "global",
-   "via": 1,
-   "fallback": false,
-   "search": true,
-   "newest": "2026-11-27"
+   "ok": false,
+   "msg": "RuntimeError: [1] HTTPError: HTTP Error 503: Service Unavailable",
+   "cat": "global"
   },
   "Local manufacturing": {
-   "ok": true,
-   "msg": "12 items",
-   "cat": "global",
-   "via": 1,
-   "fallback": false,
-   "search": true,
-   "newest": "2026-12-15"
+   "ok": false,
+   "msg": "RuntimeError: [1] HTTPError: HTTP Error 503: Service Unavailable",
+   "cat": "global"
   },
   "UNFPA": {
    "ok": true,
@@ -234,30 +203,19 @@
    "newest": "2026-12-15"
   },
   "SRHR news": {
-   "ok": true,
-   "msg": "12 items",
-   "cat": "srhr",
-   "via": 1,
-   "fallback": false,
-   "search": true,
-   "newest": "2026-12-29"
+   "ok": false,
+   "msg": "RuntimeError: [1] HTTPError: HTTP Error 503: Service Unavailable",
+   "cat": "srhr"
   },
   "EU health policy": {
-   "ok": true,
-   "msg": "12 items",
-   "cat": "eu",
-   "via": 1,
-   "fallback": false,
-   "search": true,
-   "newest": "2026-12-28"
+   "ok": false,
+   "msg": "RuntimeError: [1] HTTPError: HTTP Error 503: Service Unavailable",
+   "cat": "eu"
   },
   "Council of the EU (health)": {
-   "ok": true,
-   "msg": "6 items",
-   "cat": "eu",
-   "via": 1,
-   "fallback": true,
-   "newest": "2026-12-20"
+   "ok": false,
+   "msg": "RuntimeError: [1] HTTPError: HTTP Error 503: Service Unavailable",
+   "cat": "eu"
   },
   "Rijksoverheid VWS": {
    "ok": true,
@@ -276,13 +234,9 @@
    "newest": "2026-12-30"
   },
   "CIDRAP Stewardship": {
-   "ok": true,
-   "msg": "2 items (via kandidaat 2)",
-   "cat": "amr",
-   "via": 2,
-   "fallback": true,
-   "newest": "2027-01-01",
-   "errors": "[1] HTTPError: HTTP Error 403: Forbidden"
+   "ok": false,
+   "msg": "RuntimeError: [1] HTTPError: HTTP Error 403: Forbidden | [2] HTTPError: HTTP Error 503: Service Unavailable",
+   "cat": "amr"
   },
   "AMR Industry / news": {
    "ok": true,
@@ -293,40 +247,24 @@
    "newest": "2026-12-24"
   },
   "AMR policy & research": {
-   "ok": true,
-   "msg": "12 items",
-   "cat": "amr",
-   "via": 1,
-   "fallback": false,
-   "search": true,
-   "newest": "2027-01-01"
+   "ok": false,
+   "msg": "RuntimeError: [1] HTTPError: HTTP Error 503: Service Unavailable",
+   "cat": "amr"
   },
   "AMR global governance": {
-   "ok": true,
-   "msg": "12 items",
-   "cat": "amr",
-   "via": 1,
-   "fallback": false,
-   "search": true,
-   "newest": "2026-12-17"
+   "ok": false,
+   "msg": "RuntimeError: [1] HTTPError: HTTP Error 503: Service Unavailable",
+   "cat": "amr"
   },
   "Antibiotic R&D (GARDP, CARB-X)": {
-   "ok": true,
-   "msg": "12 items",
-   "cat": "amr",
-   "via": 1,
-   "fallback": false,
-   "search": true,
-   "newest": "2026-12-16"
+   "ok": false,
+   "msg": "RuntimeError: [1] HTTPError: HTTP Error 503: Service Unavailable",
+   "cat": "amr"
   },
   "ReAct": {
-   "ok": true,
-   "msg": "8 items",
-   "cat": "amr",
-   "via": 1,
-   "fallback": true,
-   "newest": "2024-10-24",
-   "stale": true
+   "ok": false,
+   "msg": "RuntimeError: [1] HTTPError: HTTP Error 503: Service Unavailable",
+   "cat": "amr"
   },
   "PLOS NTDs": {
    "ok": true,
@@ -337,22 +275,14 @@
    "newest": "2026-12-31"
   },
   "NTD news": {
-   "ok": true,
-   "msg": "12 items",
-   "cat": "ntd",
-   "via": 1,
-   "fallback": false,
-   "search": true,
-   "newest": "2027-01-01"
+   "ok": false,
+   "msg": "RuntimeError: [1] HTTPError: HTTP Error 503: Service Unavailable",
+   "cat": "ntd"
   },
   "WHO NTDs": {
-   "ok": true,
-   "msg": "12 items",
-   "cat": "ntd",
-   "via": 1,
-   "fallback": false,
-   "search": true,
-   "newest": "2026-12-02"
+   "ok": false,
+   "msg": "RuntimeError: [1] HTTPError: HTTP Error 503: Service Unavailable",
+   "cat": "ntd"
   },
   "DNDi": {
    "ok": true,
@@ -363,52 +293,29 @@
    "newest": "2026-12-21"
   },
   "Uniting to Combat NTDs": {
-   "ok": true,
-   "msg": "6 items",
-   "cat": "ntd",
-   "via": 1,
-   "fallback": true,
-   "newest": "2026-07-07",
-   "stale": true
+   "ok": false,
+   "msg": "RuntimeError: [1] HTTPError: HTTP Error 503: Service Unavailable",
+   "cat": "ntd"
   },
   "Pandemic Agreement": {
-   "ok": true,
-   "msg": "12 items",
-   "cat": "pandemic",
-   "via": 1,
-   "fallback": false,
-   "search": true,
-   "newest": "2026-12-18"
+   "ok": false,
+   "msg": "RuntimeError: [1] HTTPError: HTTP Error 503: Service Unavailable",
+   "cat": "pandemic"
   },
   "PABS / IGWG": {
-   "ok": true,
-   "msg": "12 items",
-   "cat": "pandemic",
-   "via": 1,
-   "fallback": false,
-   "search": true,
-   "newest": "2026-11-13",
-   "stale": true
+   "ok": false,
+   "msg": "RuntimeError: [1] HTTPError: HTTP Error 503: Service Unavailable",
+   "cat": "pandemic"
   },
   "IHR amendments": {
-   "ok": true,
-   "msg": "12 items",
-   "cat": "pandemic",
-   "via": 1,
-   "fallback": false,
-   "search": true,
-   "newest": "2026-11-03",
-   "stale": true
+   "ok": false,
+   "msg": "RuntimeError: [1] HTTPError: HTTP Error 503: Service Unavailable",
+   "cat": "pandemic"
   },
   "Pandemic Fund & financing": {
-   "ok": true,
-   "msg": "12 items",
-   "cat": "pandemic",
-   "via": 1,
-   "fallback": false,
-   "search": true,
-   "newest": "2026-10-13",
-   "stale": true
+   "ok": false,
+   "msg": "RuntimeError: [1] HTTPError: HTTP Error 503: Service Unavailable",
+   "cat": "pandemic"
   },
   "The Lancet": {
    "ok": true,
@@ -476,13 +383,9 @@
    "newest": "2026-12-30"
   },
   "Politico EU Health": {
-   "ok": true,
-   "msg": "11 items (via kandidaat 2)",
-   "cat": "policy",
-   "via": 2,
-   "fallback": true,
-   "newest": "2027-01-01",
-   "errors": "[1] HTTPError: HTTP Error 403: Forbidden"
+   "ok": false,
+   "msg": "RuntimeError: [1] HTTPError: HTTP Error 403: Forbidden | [2] HTTPError: HTTP Error 503: Service Unavailable",
+   "cat": "policy"
   },
   "Rapporteur (ex-Euractiv)": {
    "ok": true,
@@ -517,16 +420,92 @@
    "newest": "2026-12-11"
   },
   "Grand Challenges": {
-   "ok": true,
-   "msg": "7 items",
-   "cat": "news",
-   "via": 1,
-   "fallback": true,
-   "newest": "2026-08-18",
-   "stale": true
+   "ok": false,
+   "msg": "RuntimeError: [1] HTTPError: HTTP Error 503: Service Unavailable | [2] HTTPError: HTTP Error 503: Service Unavailable",
+   "cat": "news"
   }
  },
  "items": [
+  {
+   "title": "DR Congo: UN chief urges all sides to honour one-month 'humanitarian pause' | UN News",
+   "url": "https://news.un.org/en/story/2027/01/1169099",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2027-01-01T23:29:25+00:00",
+   "summary": "Congolese health authorities ... All the latest infections are in Ituri, the epicentre, and North Kivu. In December, World Health Organization ...",
+   "domain": "news.un.org",
+   "inhoud": 6,
+   "score": 13,
+   "also": [
+    {
+     "src": "thevoiceofafrica.com",
+     "title": "DR Congo Humanitarian Pause: One-Month Agreement Offers a Lifeline to Ebola Response",
+     "url": "https://thevoiceofafrica.com/2027/01/01/drc-humanitarian-pause-ebola-response-2027/"
+    }
+   ],
+   "outlets": 2
+  },
+  {
+   "title": "Summer launch expected for new response to mental health crises - WBAL-TV",
+   "url": "https://www.wbaltv.com/article/baltimore-expanded-911-response-mental-health-calls/74827451",
+   "src": "Health Emergency",
+   "feed": "Health Emergency",
+   "cat": "emerg",
+   "date": "2027-01-01T23:20:46+00:00",
+   "summary": "Two examples of how the program could help people experiencing a mental health emergency include the case of a 70-year-old woman who was shot and ...",
+   "domain": "wbaltv.com",
+   "inhoud": 4,
+   "score": 4
+  },
+  {
+   "title": "As medical leaders step up on digital health and AI, community engagement is critical",
+   "url": "https://www.croakey.org/as-medical-leaders-step-up-on-digital-health-and-ai-community-engagement-is-critical-2/",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2027-01-01T22:02:57+00:00",
+   "summary": "The Royal Australasian College of Medical Administrators has begun work to establish a Faculty of Digital Health ... Global health matters. Global fuel ...",
+   "domain": "croakey.org",
+   "inhoud": 8,
+   "score": 8
+  },
+  {
+   "title": "Global Learning for Health Equity: Developing Innovative Solutions with Partners Around the World",
+   "url": "https://www.annalsofglobalhealth.org/collections/Global-learning-health-equity",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2027-01-01T20:23:58+00:00",
+   "summary": "As the current administration withdraws from the World Health Organization and international pandemic treaties, these papers show how crucial ...",
+   "domain": "annalsofglobalhealth.org",
+   "inhoud": 11,
+   "score": 14
+  },
+  {
+   "title": "U.K. bans tobacco sales to anyone born after 2008",
+   "url": "https://www.cbc.ca/player/play/video/9.7478948",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2027-01-01T18:37:18+00:00",
+   "summary": "The move was approved by Parliament in April. Related Stories. World Health Organization warns of probable cancer risk from smoking cannabis · More ...",
+   "domain": "cbc.ca",
+   "inhoud": 4,
+   "score": 7
+  },
+  {
+   "title": "Israeli Strikes Kill 14 People in Gaza, Health Officials Say - The New York Times",
+   "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+   "src": "Global Health",
+   "feed": "Global Health",
+   "cat": "global",
+   "date": "2027-01-01T17:51:11+00:00",
+   "summary": "Officials on Mr. Trump's Board of Peace, the international organization working to implement his 20-point plan, have said they want Israel to carry ...",
+   "domain": "nytimes.com",
+   "inhoud": 5,
+   "score": 10
+  },
   {
    "title": "Utah health officials declared the measles outbreak over. So why was another case just reported?",
    "url": "https://www.sltrib.com/news/2027/01/01/utah-measles-outbreak-new-case/",
@@ -541,6 +520,22 @@
    "topics": [
     "measle"
    ]
+  },
+  {
+   "title": "DR Congo Humanitarian Pause: One-Month Agreement Offers a Lifeline to Ebola Response",
+   "url": "https://thevoiceofafrica.com/2027/01/01/drc-humanitarian-pause-ebola-response-2027/",
+   "src": "WHO Alert",
+   "feed": "WHO Alert",
+   "cat": "who",
+   "date": "2027-01-01T17:08:18+00:00",
+   "summary": "... organizations. Why access matters for the Ebola response. On December 20, the World Health Organization reported 13,566 confirmed Ebola cases and ...",
+   "domain": "thevoiceofafrica.com",
+   "inhoud": 8,
+   "score": 8,
+   "topics": [
+    "ebola"
+   ],
+   "lead": "https://news.un.org/en/story/2027/01/1169099"
   },
   {
    "title": "Building a Stronger Future for Mental Health Care",
@@ -2423,18 +2418,6 @@
    "score": 14
   },
   {
-   "title": "UCL GBSH research draws on WHO–ITU initiative to identify key drivers for scaling digital health",
-   "url": "https://www.ucl.ac.uk/population-health-sciences/news/2027/jan/ucl-gbsh-research-draws-who-itu-initiative-identify-key-drivers-scaling-digital-health",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-30T01:50:18+00:00",
-   "summary": "... World Health Organization (WHO) and International Telecommunication Union (ITU)'s joint Be Healthy, Be Mobile programme. The initiative uses low ...",
-   "domain": "ucl.ac.uk",
-   "inhoud": 5,
-   "score": 8
-  },
-  {
    "title": "Secondary Spontaneous Pneumothorax Associated With Pulmonary Schistosomiasis: A Case Report",
    "url": "https://www.cureus.com/articles/559125-secondary-spontaneous-pneumothorax-associated-with-pulmonary-schistosomiasis-a-case-report",
    "src": "Cureus",
@@ -2461,21 +2444,6 @@
    "domain": "kcl.ac.uk",
    "inhoud": 6,
    "score": 9
-  },
-  {
-   "title": "US CDC reports 23rd measles-related death in 2026",
-   "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/us-cdc-reports-23-measles-related-deaths-2026-2026-12-29/",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-29T22:10:44+00:00",
-   "summary": "... World Health Organization's regional office for the Americas, revoked last month. ... world's media organizations, industry events and directly ...",
-   "domain": "reuters.com",
-   "inhoud": 7,
-   "score": 12,
-   "topics": [
-    "measle"
-   ]
   },
   {
    "title": "Bacterial Profiles, Antimicrobial Resistance Patterns, and the Association of Bacterial Culture Positivity With Clinical Outcomes Among Critically Ill Patients With COVID-19 at a R",
@@ -2511,18 +2479,6 @@
    ]
   },
   {
-   "title": "Cuba's Leading Neuroscientist on the Global Health Impacts of Trump's Blockade",
-   "url": "https://progressive.org/latest/cubas-leading-neuroscientist-on-the-global-health-impacts-of-trumps-blockade-escalante-122826/",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-29T21:10:37+00:00",
-   "summary": "In 2015, Cuba became the first country to be validated by the World Health Organization for eliminating mother-to-child transmission of both HIV and ...",
-   "domain": "progressive.org",
-   "inhoud": 10,
-   "score": 10
-  },
-  {
    "title": "2 more US children die of influenza as viral activity ramps up",
    "url": "https://www.cidrap.umn.edu/influenza-general/2-more-us-children-die-influenza-viral-activity-ramps",
    "src": "CIDRAP",
@@ -2556,18 +2512,6 @@
     "cholera",
     "ebola"
    ]
-  },
-  {
-   "title": "World News in Brief: More people displaced in Yemen, 'dire' conditions in rain-hit Gaza ...",
-   "url": "https://news.un.org/en/story/2026/12/1169087",
-   "src": "WHO Alert",
-   "feed": "WHO Alert",
-   "cat": "who",
-   "date": "2026-12-29T20:31:49+00:00",
-   "summary": "... health risks at displacement sites. Shortages of ... WHO reports funding crisis. A “deepening funding crisis” in the World Health Organization's ...",
-   "domain": "news.un.org",
-   "inhoud": 6,
-   "score": 13
   },
   {
    "title": "Progress Through Partnership: Operationalizing the 100 Days Mission for Global Health Security",
@@ -3045,30 +2989,6 @@
    "fallback": true,
    "inhoud": 0,
    "score": 4
-  },
-  {
-   "title": "Data Nerds Alert | The Year in Review - THE BRIEF",
-   "url": "https://theunbrief.substack.com/p/data-nerds-alert-the-year-in-review",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-29T07:06:10+00:00",
-   "summary": "WHO New Global Health Estimates: The Good, The Bad, and The “Wait, What About Women?”. The World Health Organization Global Health Estimates ...",
-   "domain": "theunbrief.substack.com",
-   "inhoud": 6,
-   "score": 6
-  },
-  {
-   "title": "100DM Exercises - CEPI Technical Resources",
-   "url": "https://cepi-tr.tghn.org/100-day-mission/100dm-exercises/",
-   "src": "Global Health",
-   "feed": "Global Health",
-   "cat": "global",
-   "date": "2026-12-29T06:16:58+00:00",
-   "summary": "The Global Health Network The Global Health Network WHO Collaborating Centre · www.tghn.org. Not a member? Find out what The Global Health Network ...",
-   "domain": "cepi-tr.tghn.org",
-   "inhoud": 9,
-   "score": 9
   },
   {
    "title": "Opinion: STAT+: Why I’m so hopeful about the future of dementia",
@@ -4146,18 +4066,6 @@
    "domain": "newsbreak.com",
    "inhoud": 4,
    "score": 1
-  },
-  {
-   "title": "AI in patient safety: Seeing harm was never the problem",
-   "url": "https://kevinmd.com/2026/12/ai-in-patient-safety-seeing-harm-was-never-the-problem.html",
-   "src": "Health Emergency",
-   "feed": "Health Emergency",
-   "cat": "emerg",
-   "date": "2026-12-25T23:04:15+00:00",
-   "summary": "He is the author of AI in Emergency Medicine: What All Healthcare Professionals ... Tagged as: Emergency Medicine, Health IT and AI in Medicine.",
-   "domain": "kevinmd.com",
-   "inhoud": 4,
-   "score": 4
   },
   {
    "title": "CHILE: Environmental Emergency – Los Bronces Mine, Chile - Situation Report N°2",
@@ -5793,6 +5701,21 @@
    "domain": "devex.com",
    "inhoud": 7,
    "score": 12
+  },
+  {
+   "title": "How Namibia’s communities helped eliminate trachoma as a public health problem",
+   "url": "https://www.afro.who.int/countries/namibia/news/how-namibias-communities-helped-eliminate-trachoma-public-health-problem",
+   "src": "WHO Africa",
+   "feed": "WHO Africa",
+   "cat": "who",
+   "date": "2026-12-22T14:01:48+00:00",
+   "summary": "How Namibia’s communities helped eliminate trachoma as a public health problem kaunatjikec@who.int Tue, 22/12/2026 - 15:01 22 December 2026",
+   "domain": "afro.who.int",
+   "inhoud": 8,
+   "score": 11,
+   "topics": [
+    "trachoma"
+   ]
   },
   {
    "title": "Total oxidant status and superoxide dismutase activity as differentiating biomarkers between the heart disease and indeterminate forms of Chagas disease in South American migrants ",
@@ -8099,6 +8022,18 @@
    "score": 3
   },
   {
+   "title": "MSF transitions activities to support sustainable care in Baalbek-Hermel",
+   "url": "https://www.msf.org/msf-transitions-activities-support-sustainable-care-baalbek-hermel",
+   "src": "MSF",
+   "feed": "MSF",
+   "cat": "emerg",
+   "date": "2026-12-17T15:24:30+00:00",
+   "summary": "In Baalbek-Hermel governorate, Lebanon, MSF has closed two long-running clinics. We are now working to open a new paediatric ward at Baalbek Governmental hospital.",
+   "domain": "msf.org",
+   "inhoud": 0,
+   "score": 2
+  },
+  {
    "title": "Global meeting charts the next phase of leishmaniasis control and elimination",
    "url": "https://dndi.org/news/2026/global-meeting-charts-the-next-phase-of-leishmaniasis-control-and-elimination/",
    "src": "DNDi",
@@ -9565,18 +9500,6 @@
    "score": 3
   },
   {
-   "title": "Despite awareness of drug resistance, misconceptions about antibiotic use remain",
-   "url": "https://www.cidrap.umn.edu/antimicrobial-stewardship/despite-awareness-drug-resistance-misconceptions-about-antibiotic-use",
-   "src": "CIDRAP Stewardship",
-   "feed": "CIDRAP Stewardship",
-   "cat": "amr",
-   "date": "2026-12-02T18:30:00+00:00",
-   "summary": "A survey finds that high levels of knowledge about antimicrobial resistance coexist with incorrect beliefs about illnesses that antibiotics can treat.",
-   "domain": "cidrap.umn.edu",
-   "inhoud": 7,
-   "score": 12
-  },
-  {
    "title": "Union Health Secretary Punya Salila Srivastava reaffirms India’s commitment to strengthening global pandemic preparedness and response at UN High-Level Meeting",
    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2315210",
    "src": "Press Information Bureau",
@@ -10087,22 +10010,6 @@
    "inhoud": 14,
    "score": 17,
    "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUVc0Zzl4MzJqbHpQVjF3TlJIaXhlT2lrTDU2V3Y2MlpuT1pGOS03MVg4UVZzcUZidTJfdTEwV2RJak9HNTNqT05KQTJ1RzY3Y0tsN2FydVA0eEdhMHRGTEttdW1QVFNNbGNEUWRPMWtZSi1IdDFvLWRFWEpVT0xKYTJnNVc?oc=5"
-  },
-  {
-   "title": "WHO recalls pandemic treaty as Ebola kills more than 5,300 in Africa",
-   "url": "https://guardian.ng/features/health/who-recalls-pandemic-treaty-as-ebola-kills-more-than-5300-in-africa/",
-   "src": "The Guardian Nigeria News",
-   "feed": "Pandemic Agreement",
-   "cat": "pandemic",
-   "date": "2026-11-03T00:00:00+00:00",
-   "summary": "WHO recalls pandemic treaty as Ebola kills more than 5,300 in Africa The Guardian Nigeria News",
-   "domain": "guardian.ng",
-   "score": 18,
-   "inhoud": 14,
-   "gnews": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOV09ibGNCLXF4ZkJIMXJiNTRqRVRYODgwRE93Q0IzejVOMklpc0VmWWYwVFI1ZjdIbm1yRUFOWkIyOVljeHhIOFktMl96SW1WUUV5YkNDNno1MC16dnFtTHlGcWVDellrc25tNzB4LUpKSlp3dV83SFlWbHo2OEUtNWtmakpUSUZiaS1hb2FvbXluWVJMTzNYU1ZSMWlJVXBPWERJZjJ2WQ?oc=5",
-   "topics": [
-    "ebola"
-   ]
   }
  ]
 }
